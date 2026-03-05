@@ -1,0 +1,6 @@
+digraph {
+    10 [ label = "(false, None, None)" ]
+    26 [ label = "(R_16, 0, n)" ]
+    10 -> 26 [ label = "(r_GEN_17, +, (?X_1, ))" ]
+    10 -> 26 [ label = "(r_GEN_17, +, (?X_2, ))" ]
+}

@@ -1,0 +1,12 @@
+digraph {
+    8 [ label = "(OperatorAt, 9, n)" ]
+    67 [ label = "(R_57, 9, n)" ]
+    136 [ label = "(c_24, \"str_22\", 10340761626893837032, c_19)" ]
+    178 [ label = "(9058569955803202785, c_77, \"str_32\", c_13)" ]
+    196 [ label = "(\"str_43\", \"str_17\", \"str_47\", 13556976538723263706)" ]
+    8 -> 67 [ label = "(r_GEN_58, +, (\"false\"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_2, ))" ]
+    8 -> 67 [ label = "(r_GEN_58, +, (?X_2, ?X_4, ))" ]
+    136 -> 67 [ label = "fact edge" ]
+    178 -> 67 [ label = "fact edge" ]
+    196 -> 67 [ label = "fact edge" ]
+}

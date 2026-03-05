@@ -1,0 +1,15 @@
+digraph {
+    1 [ label = "(AssignLocal, 12, n)" ]
+    21 [ label = "(R_11, 13, n)" ]
+    84 [ label = "(R_74, 9, n)" ]
+    93 [ label = "(R_83, 9, n)" ]
+    108 [ label = "(\"false\"^^<http://www.w3.org/2001/XMLSchema#boolean>, \"false\"^^<http://www.w3.org/2001/XMLSchema#boolean>, \"false\"^^<http://www.w3.org/2001/XMLSchema#boolean>, \"false\"^^<http://www.w3.org/2001/XMLSchema#boolean>, c_1, c_2)" ]
+    192 [ label = "(\"str_58\", c_40, \"str_42\", c_63, c_79, \"str_63\")" ]
+    195 [ label = "(c_48, c_30, c_92, c_93, c_73, c_10)" ]
+    1 -> 84 [ label = "(r_GEN_75, +, (?X_2, ?Y_1, ?X_2, ?Y_1_new_1, ?X_2, ))" ]
+    21 -> 93 [ label = "(r_GEN_84, +, (?X_5, \"false\"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_6, ?X_2, ?X_6_new_1, ?X_4, ))" ]
+    192 -> 21 [ label = "fact edge" ]
+    93 -> 84 [ label = "(r_GEN_75, +, (?X_2, ?Z_2, ?X_2, ?Z_3, ?Y_1_new_1, \"false\"^^<http://www.w3.org/2001/XMLSchema#boolean>, ))" ]
+    108 -> 93 [ label = "fact edge" ]
+    195 -> 21 [ label = "fact edge" ]
+}

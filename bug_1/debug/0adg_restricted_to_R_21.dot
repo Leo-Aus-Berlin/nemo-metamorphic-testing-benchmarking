@@ -1,0 +1,16 @@
+digraph {
+    10 [ label = "(false, 5, n)" ]
+    26 [ label = "(R_16, 5, n)" ]
+    31 [ label = "(R_21, 5, n)" ]
+    33 [ label = "(R_23, 5, n)" ]
+    63 [ label = "(R_53, 0, n)" ]
+    10 -> 26 [ label = "(r_GEN_17, +, (?X_1, ))" ]
+    10 -> 26 [ label = "(r_GEN_17, +, (?X_2, ))" ]
+    26 -> 31 [ label = "(r_GEN_22, +, (?X_3, ?X_4, ))" ]
+    26 -> 31 [ label = "(r_GEN_22, +, (\"false\"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_1, ))" ]
+    10 -> 33 [ label = "(r_GEN_24, +, (\"phi-assign\", ))" ]
+    10 -> 33 [ label = "(r_GEN_24, +, (?X_2, ))" ]
+    10 -> 33 [ label = "(r_GEN_24, +, (?X_1, ))" ]
+    33 -> 63 [ label = "(r_GEN_54, +, (\"false\"^^<http://www.w3.org/2001/XMLSchema#boolean>, \"false\"^^<http://www.w3.org/2001/XMLSchema#boolean>, \"false\"^^<http://www.w3.org/2001/XMLSchema#boolean>, ))" ]
+    63 -> 31 [ label = "(r_GEN_22, +, (?X_4, ))" ]
+}

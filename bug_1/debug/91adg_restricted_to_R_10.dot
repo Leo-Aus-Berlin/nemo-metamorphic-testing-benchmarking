@@ -1,0 +1,6 @@
+digraph {
+    6 [ label = "(ConstFolding, 8, ?)" ]
+    20 [ label = "(R_10, 6, n)" ]
+    6 -> 20 [ label = "(r_EQU_119, -, (c_11, ?X_1, ?X_4, ?X_2, ))" ]
+    6 -> 20 [ label = "(r_EQU_119, +, (c_11, ?X_1, ?X_4, ?X_2, ))" ]
+}

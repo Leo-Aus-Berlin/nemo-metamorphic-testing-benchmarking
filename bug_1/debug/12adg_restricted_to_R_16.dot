@@ -1,0 +1,8 @@
+digraph {
+    10 [ label = "(false, 4, n)" ]
+    26 [ label = "(R_16, 4, n)" ]
+    190 [ label = "(\"str_22\", c_21)" ]
+    10 -> 26 [ label = "(r_GEN_17, +, (?X_1, ))" ]
+    10 -> 26 [ label = "(r_GEN_17, +, (?X_2, ))" ]
+    190 -> 26 [ label = "fact edge" ]
+}

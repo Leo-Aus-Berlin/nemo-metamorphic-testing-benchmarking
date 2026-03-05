@@ -1,0 +1,9 @@
+digraph {
+    10 [ label = "(false, 4, n)" ]
+    33 [ label = "(R_23, 4, n)" ]
+    111 [ label = "(\"str_1\", \"false\"^^<http://www.w3.org/2001/XMLSchema#boolean>, 13444824233138637087)" ]
+    10 -> 33 [ label = "(r_GEN_24, +, (\"phi-assign\", ))" ]
+    10 -> 33 [ label = "(r_GEN_24, +, (?X_2, ))" ]
+    10 -> 33 [ label = "(r_GEN_24, +, (?X_1, ))" ]
+    111 -> 33 [ label = "fact edge" ]
+}

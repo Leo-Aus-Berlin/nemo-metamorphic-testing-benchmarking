@@ -1,0 +1,9 @@
+digraph {
+    21 [ label = "(R_11, 12, n)" ]
+    99 [ label = "(R_89, 9, n)" ]
+    192 [ label = "(\"str_58\", c_40, \"str_42\", c_63, c_79, \"str_63\")" ]
+    195 [ label = "(c_48, c_30, c_92, c_93, c_73, c_10)" ]
+    21 -> 99 [ label = "(r_GEN_90, +, (?X_4, \"phi-assign\", ?X_1, ?X_2, ?X_1, \"phi-assign\", ))" ]
+    192 -> 21 [ label = "fact edge" ]
+    195 -> 21 [ label = "fact edge" ]
+}

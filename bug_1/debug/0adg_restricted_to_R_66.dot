@@ -1,0 +1,12 @@
+digraph {
+    44 [ label = "(R_34, 0, n)" ]
+    55 [ label = "(R_45, 0, n)" ]
+    76 [ label = "(R_66, None, None)" ]
+    87 [ label = "(R_77, 0, n)" ]
+    87 -> 44 [ label = "(r_GEN_35, +, (?X_2, ?X_1, ?X_2, ))" ]
+    44 -> 55 [ label = "(r_GEN_46, +, (\"false\"^^<http://www.w3.org/2001/XMLSchema#boolean>, \"false\"^^<http://www.w3.org/2001/XMLSchema#boolean>, ))" ]
+    55 -> 76 [ label = "(r_GEN_67, +, (?X_1, ))" ]
+    55 -> 76 [ label = "(r_GEN_67, +, (\"false\"^^<http://www.w3.org/2001/XMLSchema#boolean>, ))" ]
+    55 -> 76 [ label = "(r_GEN_67, +, (?X_3, ))" ]
+    55 -> 76 [ label = "(r_GEN_67, +, (?X_4, ))" ]
+}

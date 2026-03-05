@@ -1,0 +1,204 @@
+false("false"^^<http://www.w3.org/2001/XMLSchema#boolean>).
+@import AssignNumConstant :- tsv{resource= "data/AssignNumConstant.tsv.gz"}.
+@import AssignLocal :- tsv{resource= "data/AssignLocal.tsv.gz"}.
+@import OperatorAt :- tsv{resource= "data/OperatorAt.tsv.gz"}.
+@import AssignUnop :- tsv{resource= "data/AssignUnop.tsv.gz"}.
+@import AssignBinop :- tsv{resource= "data/AssignBinop.tsv.gz"}.
+@import AssignOperFrom :- tsv{resource= "data/AssignOperFrom.tsv.gz"}.
+@import AssignOperFromConstant :- tsv{resource= "data/AssignOperFromConstant.tsv.gz"}.
+IntegerConstant(?var, ?val, ?meth) :- AssignNumConstant(_, _, ?val, ?var, ?meth) .
+IntegerConstant(?var_to, ?val, ?meth), ConstFolding(?ins, ?var_to, ?val, ?meth) :- AssignLocal(?ins, _, ?var_from, ?var_to, ?meth), false(CONTAINS(?ins, "phi-assign")), IntegerConstant(?var_from, ?val, ?meth) .
+IntegerConstant(?var, 0 - ?val1, ?meth), ConstFolding(?ins, ?var, 0 - ?val1, ?meth) :- AssignUnop(?ins, _, ?var, ?meth), OperatorAt(?ins, ?op), ?op = "~", AssignOperFrom(?ins, _, ?var1), IntegerConstant(?var1, ?val1, ?meth) .
+IntegerConstant(?var, 0 - ?val1, ?meth), ConstFolding(?ins, ?var, 0 - ?val1, ?meth) :- AssignUnop(?ins, _, ?var, ?meth), OperatorAt(?ins, ?op), ?op = "~", AssignOperFromConstant(?ins, _, ?val1) .
+IntegerConstant(?var, ?val1 + ?val2, ?meth), ConstFolding(?ins, ?var, ?val1 + ?val2, ?meth) :- AssignBinop(?ins, _, ?var, ?meth), OperatorAt(?ins, ?op), ?op = "+", AssignOperFromConstant(?ins, _, ?val1), AssignOperFrom(?ins, _, ?var2), IntegerConstant(?var2, ?val2, ?meth) .
+IntegerConstant(?var, ?val1 + ?val2, ?meth), ConstFolding(?ins, ?var, ?val1 + ?val2, ?meth) :- AssignBinop(?ins, _, ?var, ?meth), OperatorAt(?ins, ?op), ?op = "+", AssignOperFromConstant(?ins, ?pos1, ?val1), AssignOperFromConstant(?ins, ?pos2, ?val2), ?pos1 < ?pos2 .
+IntegerConstant(?var, ?val1 + ?val2, ?meth), ConstFolding(?ins, ?var, ?val1 + ?val2, ?meth) :- AssignBinop(?ins, _, ?var, ?meth), OperatorAt(?ins, ?op), ?op = "+", AssignOperFrom(?ins, ?pos1, ?var1), AssignOperFrom(?ins, ?pos2, ?var2), ?pos1 < ?pos2, IntegerConstant(?var1, ?val1, ?meth), IntegerConstant(?var2, ?val2, ?meth) .
+IntegerConstant(?var, ?val1 - ?val2, ?meth), ConstFolding(?ins, ?var, ?val1 - ?val2, ?meth) :- AssignBinop(?ins, _, ?var, ?meth), OperatorAt(?ins, ?op), ?op = "-", AssignOperFromConstant(?ins, ?pos1, ?val1), AssignOperFrom(?ins, ?pos2, ?var2), ?pos1 < ?pos2, IntegerConstant(?var2, ?val2, ?meth) .
+IntegerConstant(?var, ?val1 - ?val2, ?meth), ConstFolding(?ins, ?var, ?val1 - ?val2, ?meth) :- AssignBinop(?ins, _, ?var, ?meth), OperatorAt(?ins, ?op), ?op = "-", AssignOperFrom(?ins, ?pos1, ?var1), IntegerConstant(?var1, ?val1, ?meth), AssignOperFromConstant(?ins, ?pos2, ?val2), ?pos1 < ?pos2 .
+IntegerConstant(?var, ?val1 - ?val2, ?meth), ConstFolding(?ins, ?var, ?val1 - ?val2, ?meth) :- AssignBinop(?ins, _, ?var, ?meth), OperatorAt(?ins, ?op), ?op = "-", AssignOperFromConstant(?ins, ?pos1, ?val1), AssignOperFromConstant(?ins, ?pos2, ?val2), ?pos1 < ?pos2 .
+IntegerConstant(?var, ?val1 - ?val2, ?meth), ConstFolding(?ins, ?var, ?val1 - ?val2, ?meth) :- AssignBinop(?ins, _, ?var, ?meth), OperatorAt(?ins, ?op), ?op = "-", AssignOperFrom(?ins, ?pos1, ?var1), AssignOperFrom(?ins, ?pos2, ?var2), ?pos1 < ?pos2, IntegerConstant(?var1, ?val1, ?meth), IntegerConstant(?var2, ?val2, ?meth) .
+IntegerConstant(?var, ?val1 * ?val2, ?meth), ConstFolding(?ins, ?var, ?val1 * ?val2, ?meth) :- AssignBinop(?ins, _, ?var, ?meth), OperatorAt(?ins, ?op), ?op = "*", AssignOperFromConstant(?ins, _, ?val1), AssignOperFrom(?ins, _, ?var2), IntegerConstant(?var2, ?val2, ?meth) .
+IntegerConstant(?var, ?val1 * ?val2, ?meth), ConstFolding(?ins, ?var, ?val1 * ?val2, ?meth) :- AssignBinop(?ins, _, ?var, ?meth), OperatorAt(?ins, ?op), ?op = "*", AssignOperFromConstant(?ins, ?pos1, ?val1), AssignOperFromConstant(?ins, ?pos2, ?val2), ?pos1 < ?pos2 .
+IntegerConstant(?var, ?val1 * ?val2, ?meth), ConstFolding(?ins, ?var, ?val1 * ?val2, ?meth) :- AssignBinop(?ins, _, ?var, ?meth), OperatorAt(?ins, ?op), ?op = "*", AssignOperFrom(?ins, ?pos1, ?var1), AssignOperFrom(?ins, ?pos2, ?var2), ?pos1 < ?pos2, IntegerConstant(?var1, ?val1, ?meth), IntegerConstant(?var2, ?val2, ?meth) .
+IntegerConstant(?var, ?val1 / ?val2, ?meth), ConstFolding(?ins, ?var, ?val1 / ?val2, ?meth) :- AssignBinop(?ins, _, ?var, ?meth), OperatorAt(?ins, ?op), ?op = "/", AssignOperFromConstant(?ins, ?pos1, ?val1), AssignOperFrom(?ins, ?pos2, ?var2), ?pos1 < ?pos2, IntegerConstant(?var2, ?val2, ?meth) .
+IntegerConstant(?var, ?val1 / ?val2, ?meth), ConstFolding(?ins, ?var, ?val1 / ?val2, ?meth) :- AssignBinop(?ins, _, ?var, ?meth), OperatorAt(?ins, ?op), ?op = "/", AssignOperFrom(?ins, ?pos1, ?var1), IntegerConstant(?var1, ?val1, ?meth), AssignOperFromConstant(?ins, ?pos2, ?val2), ?pos1 < ?pos2 .
+IntegerConstant(?var, ?val1 / ?val2, ?meth), ConstFolding(?ins, ?var, ?val1 / ?val2, ?meth) :- AssignBinop(?ins, _, ?var, ?meth), OperatorAt(?ins, ?op), ?op = "/", AssignOperFromConstant(?ins, ?pos1, ?val1), AssignOperFromConstant(?ins, ?pos2, ?val2), ?pos1 < ?pos2 .
+IntegerConstant(?var, ?val1 / ?val2, ?meth), ConstFolding(?ins, ?var, ?val1 / ?val2, ?meth) :- AssignBinop(?ins, _, ?var, ?meth), OperatorAt(?ins, ?op), ?op = "/", AssignOperFrom(?ins, ?pos1, ?var1), AssignOperFrom(?ins, ?pos2, ?var2), ?pos1 < ?pos2, IntegerConstant(?var1, ?val1, ?meth), IntegerConstant(?var2, ?val2, ?meth) .
+@export R_OUT :- csv{}.
+R_OUT("phi-assign", ?X_2) :- OperatorAt("phi-assign", ?X_2) .
+R_3(?X_3, "phi-assign", ?X_5, ?X_6, ?X_1, ?X_4) :- R_88(?X_3, "phi-assign", ?X_5, ?X_6, ?X_1, ?X_4) .
+R_12(?X_4, ?X_6, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_5, ?X_3, ?X_1) :- R_95(?X_4, ?X_6, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_5, ?X_3, ?X_1) .
+R_13(?X_5, ?X_1, ?X_2, ?X_4, "phi-assign") :- R_16(?X_5, ?X_1), R_16(?X_2, ?X_2), R_16("phi-assign", ?X_4) .
+R_15(?X_2, ?X_1) :- R_48(?X_2, ?X_1, ?X_2) .
+R_16(?X_1, ?X_2) :- false(?X_1), false(?X_2) .
+R_23("phi-assign", ?X_2, ?X_1) :- false("phi-assign"), false(?X_2), false(?X_1) .
+R_25(?X_3, ?X_1, ?X_4, "phi-assign", ?X_6, ?X_5) :- R_91(?X_3, ?X_1, ?X_4, "phi-assign", ?X_6, ?X_5) .
+R_29(?X_4, ?X_2, ?X_3, ?X_1) :- AssignLocal(?X_4, ?X_2, ?X_3, ?X_1, ?X_1) .
+R_35(?X_1) :- R_54(?X_1, ?X_1) .
+R_38(?X_3, ?X_1, ?X_5, ?X_4, ?X_2, "phi-assign") :- R_7(?X_3, ?X_1, ?X_5, ?X_4, ?X_2, "phi-assign") .
+R_44(?X_2, ?X_5, ?X_1, ?X_3, ?X_2, ?X_4) :- R_18(?X_2, ?X_5), R_18(?X_1, ?X_3), R_18(?X_2, ?X_4) .
+R_53("false"^^<http://www.w3.org/2001/XMLSchema#boolean>) :- R_23("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>) .
+R_55(?X_1, "phi-assign", ?X_3) :- R_7(?X_3, ?X_1, ?X_3, ?X_3, ?X_1, "phi-assign") .
+R_57("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_2, ?X_2, ?X_4) :- OperatorAt("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_2), OperatorAt(?X_2, ?X_4) .
+R_66(?X_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_3, ?X_4) :- R_45(?X_1), R_45("false"^^<http://www.w3.org/2001/XMLSchema#boolean>), R_45(?X_3), R_45(?X_4) .
+R_69(?X_4, ?X_3, ?X_1, ?X_2) :- R_63(?X_4, ?X_3), R_63(?X_1, ?X_2) .
+R_78(?X_4, ?X_1, ?X_4, ?X_2) :- R_88(?X_4, ?X_1, ?X_4, ?X_2, ?X_1, ?X_2) .
+R_84(?X_5, ?X_2, ?X_3, ?X_6, ?X_1, ?X_3) :- R_55(?X_5, ?X_2, ?X_3), R_55(?X_6, ?X_1, ?X_3) .
+R_89(?X_4, "phi-assign", ?X_1, ?X_2) :- R_11(?X_4, "phi-assign", ?X_1, ?X_2, ?X_1, "phi-assign") .
+R_90("phi-assign", ?X_1, ?X_4, ?X_3) :- R_6("phi-assign", ?Y_1, ?X_4, ?X_3, ?X_1, ?Y_1) .
+R_92("phi-assign", ?X_2) :- R_37("phi-assign", ?X_2, ?Y_1, "phi-assign") .
+R_97("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_1, ?X_5, ?X_4, ?X_4, ?X_2) :- OperatorAt("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_1), OperatorAt(?X_5, ?X_4), OperatorAt(?X_4, ?X_2) .
+R_88("phi-assign", ?X_6, ?X_1, ?X_2, ?X_4, ?X_5) :- R_78("phi-assign", ?X_6, ?X_1, ?X_2), R_78("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_5, ?X_5, ?X_4), AssignOperFrom(?Z_4, ?X_2, ?X_1) .
+R_48(?X_1, "phi-assign", ?X_1) :- R_84(?X_1, "phi-assign", ?X_1, ?Y_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_1), ConstFolding(?Y_1, ?X_1, "phi-assign", ?X_1) .
+R_49(?X_1) :- R_69(?X_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?Y_1, ?Y_1), R_6(?Z_1, ?X_1, ?Y_1, "phi-assign", ?Y_1, ?Z_2) .
+R_95(?X_1, ?X_6, ?X_4, ?X_3, ?X_2, ?X_5) :- R_88(?X_1, ?X_6, ?X_4, ?X_3, ?X_2, ?X_5), R_7("phi-assign", ?Z_2, ?X_1, ?X_4, ?X_6, ?X_4) .
+R_75(?X_4, ?X_1, ?X_2, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>) :- R_90(?X_4, ?X_1, ?X_2, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>), R_13(?X_4, ?X_1, ?Z_1, ?X_4, ?X_2) .
+R_80("phi-assign", ?X_1, ?X_2, ?X_4, ?X_3) :- R_77("phi-assign", ?X_1, ?X_2), R_77(?X_4, ?X_3, ?X_4), ~R_18(?X_3, ?X_3) .
+R_42(?X_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_5, ?X_2, ?X_3, ?X_1) :- R_3(?X_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_5, ?X_2, ?X_3, ?X_1), R_23("phi-assign", ?X_5, ?X_2) .
+R_26("phi-assign", ?X_1) :- R_91(?Y_1, ?X_1, "phi-assign", "phi-assign", "phi-assign", "phi-assign"), ~R_27("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_1, ?Y_1, ?X_1, ?X_1) .
+R_50(?X_3, ?X_1, ?X_2, "phi-assign") :- R_10(?X_3, ?X_1, ?X_2, "phi-assign"), R_31(?X_2, ?Z_2, ?X_1, ?Z_1) .
+R_22("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_1) :- R_62("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_1), R_43(?Z_1, ?X_1, ?X_1, "phi-assign", "phi-assign", ?X_1) .
+R_71(?X_1) :- R_94(?X_1, "phi-assign", ?X_1), ~R_45(?X_1) .
+R_51(?X_4, ?X_3, ?X_3, ?X_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>) :- R_44(?X_4, ?X_3, ?X_3, ?X_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>), ~R_25(?X_3, ?X_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_3, ?X_1, ?X_4), R_48(?X_1, ?Z_1, ?X_4) .
+R_21(?X_3, ?X_4, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_1) :- R_16(?X_3, ?X_4), R_16("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_1), R_53(?X_4) .
+R_37(?X_4, ?X_3, ?X_1, "phi-assign") :- R_97(?X_4, ?X_3, "phi-assign", "phi-assign", ?Y_1, ?X_1), ~IntegerConstant(?X_4, ?X_4, ?X_1), R_58(?Z_2, ?X_4, ?X_3, ?Z_3) .
+R_28(?X_4, ?X_2, ?X_1, ?X_1) :- R_95(?Y_1, ?X_2, ?X_1, ?X_2, ?X_4, ?X_1), R_55(?Z_1, ?X_1, ?X_1), R_60(?X_1) .
+R_59("phi-assign", ?X_2, ?X_6, ?X_2, ?X_4, ?X_5) :- R_38("phi-assign", ?X_2, ?X_6, ?X_2, ?X_4, ?X_5), AssignUnop(?X_5, ?X_2, ?X_4, ?X_2), R_61(?X_2) .
+R_30(?X_2, ?X_3, ?X_2) :- R_29(?X_2, "phi-assign", ?X_2, ?X_3), ~R_15(?X_2, ?X_2), R_63("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?Z_1) .
+R_46(?X_2, ?X_3, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>) :- R_86(?X_2, ?X_3, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, "phi-assign", ?Y_1, ?X_2), R_66(?X_2, ?X_2, ?X_3, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>) .
+R_45("false"^^<http://www.w3.org/2001/XMLSchema#boolean>) :- R_34("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>), R_1("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, "phi-assign", "phi-assign", ?Z_1, "phi-assign", "phi-assign"), R_20("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?Z_2, ?Z_1, ?Z_1), R_67(?Z_1, ?Z_2, ?Z_1, ?Z_3) .
+R_73(?X_1, "phi-assign") :- R_45(?X_1), R_45("phi-assign"), ~R_35(?X_1), R_54(?Z_1, ?X_1), R_68(?Z_1, ?X_1, ?X_1) .
+R_43(?X_6, ?X_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_5, ?X_4, ?X_3) :- R_6(?X_6, ?X_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_5, ?X_4, ?X_3), ~R_57(?X_1, ?X_5, ?X_5, ?X_4), ~R_74(?X_3, ?X_1) .
+R_86(?X_4, ?X_1, ?X_3, ?X_5, ?X_2, ?X_6) :- R_63(?X_4, ?X_1), R_63(?X_3, ?X_5), R_63(?X_2, ?X_6), ~R_75("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_6, ?X_1, ?X_2) .
+R_70("phi-assign") :- R_34("phi-assign", "phi-assign"), R_34("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?Z_1), R_80("phi-assign", ?Z_2, ?Z_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?Z_1) .
+R_76(?X_4, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_3, ?X_4, ?X_1) :- R_82(?X_4, ?X_3, ?X_3, ?X_4, ?X_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>), R_82(?X_4, ?X_4, ?X_4, ?X_3, ?X_3, ?X_4) .
+R_91(?X_3, ?X_5, ?X_4, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_6, ?X_6) :- R_21(?X_3, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_4, ?Y_2), R_21(?X_6, ?X_6, ?X_5, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>), ~R_11(?X_5, ?X_6, ?X_4, ?X_5, ?X_6, ?X_6), R_90(?Z_6, ?Z_2, ?X_4, ?X_5) .
+R_2(?X_5, ?X_6, ?X_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_6, ?X_3) :- AssignUnop(?X_6, ?X_1, ?X_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>), AssignUnop(?X_6, ?X_3, ?X_5, ?X_6), R_5(?X_6, ?X_5, ?X_6), R_50(?Z_4, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_6, ?X_1), R_91(?X_5, ?Z_3, ?X_1, ?X_6, ?X_1, ?Z_8) .
+R_60(?X_1) :- R_87(?X_1, ?X_1, ?X_1, "phi-assign"), R_84(?X_1, ?X_1, ?X_1, ?Z_2, ?Z_1, ?X_1), ~R_95(?X_1, ?X_1, ?X_1, ?X_1, ?X_1, ?X_1) .
+R_67("phi-assign", ?X_3, ?X_2, ?X_2) :- R_19("phi-assign"), R_19(?X_3), R_19(?X_2), R_19(?X_2), R_97(?X_2, ?Z_2, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_2, ?X_2, ?X_3) .
+R_83("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, c_1, c_2).
+R_33(c_3, 5942805139002263082, c_2).
+R_36(5942805139002263082, "phi-assign", c_4, c_4).
+R_55(c_5, "phi-assign", 5942805139002263082).
+R_45("str_2").
+R_96(c_6, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, c_7, c_7).
+R_2(c_4, c_5, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, c_5, "str_2", "phi-assign").
+R_61(c_5).
+R_17(c_9, c_7, 1381492320630534425, "str_4", 8269053689872236255, "phi-assign").
+R_77(1381492320630534425, 12105786810131060953, c_10).
+R_46(c_6, c_1, c_11).
+R_53("str_5").
+R_OUT("str_6", "str_7").
+R_88(c_12, c_8, "str_1", "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, c_4, 6508105869388665387).
+R_7(c_13, "str_8", c_13, c_9, 279875226020636911, c_14).
+R_88(12105786810131060953, "str_9", c_15, "str_10", c_16, "str_7").
+R_43(c_17, c_18, c_19, "str_11", c_20, c_16).
+R_84("str_12", "str_13", "str_4", c_12, "str_6", 2253707289063559652).
+R_51(5942805139002263082, c_1, c_21, c_14, c_13).
+R_42("str_14", "str_9", c_22, 5942805139002263082, "str_15", 1417021445912141129).
+R_65(c_4, "str_2", c_23, c_22, "str_15", c_6).
+R_81(c_24, 11645952619562425315).
+R_12("str_18", "str_19", "str_20", 11645952619562425315, c_27, c_28).
+R_48("str_21", c_29, 13817837602211878408).
+R_57(c_24, "str_22", 10340761626893837032, c_19).
+R_56(4056967731917836724).
+R_22("str_23", c_5).
+R_22("str_12", "str_12").
+R_14(c_9, 13556976538723263706, c_17, c_11, c_30).
+R_6(c_31, "str_17", "str_18", c_1, c_32, c_33).
+R_33(c_34, c_35, 4056967731917836724).
+R_37("str_12", c_1, c_36, c_19).
+R_49(4056967731917836724).
+R_61(4056967731917836724).
+R_4(c_38, c_16, c_13, c_39, 11180809196014188203, c_40).
+R_93(c_3, c_41, 5942805139002263082, c_36).
+R_12(c_30, c_42, c_1, 13556976538723263706, c_2, c_24).
+R_18(2542982394981499277, c_30).
+R_27(1417021445912141129, "str_21", "str_25", c_44, "str_15").
+R_36("str_26", c_11, c_25, c_45).
+R_18(16727178631848027189, c_17).
+R_43(c_22, 14149330880740896222, c_38, c_46, c_47, 12003785719978257311).
+R_53(c_40).
+R_59(c_48, 16751331940190899589, c_20, c_27, 9300315840778896951, c_1).
+R_51(c_18, 13444824233138637087, c_49, 9383065464051971994, c_50).
+R_85(c_51, c_52, c_32, 13556976538723263706, 1417021445912141129).
+R_97("str_27", c_9, "str_28", "str_5", c_31, "str_7").
+R_14("str_24", "str_29", "phi-assign", c_53, c_54).
+R_87(c_55, c_49, 2236319695254678246, "str_6").
+R_97(c_56, "str_30", "str_31", c_57, "str_32", "str_33").
+R_56(1777483525323208129).
+R_94("str_28", c_23, 1417021445912141129).
+R_93(c_58, c_59, 9891681522566679016, c_60).
+R_64(c_61, "str_22", c_62, c_63).
+R_28(13817837602211878408, "str_34", c_64, c_18).
+R_56("str_35").
+R_96(c_65, c_2, c_66, c_67).
+R_79("str_24", c_68, c_69, 5942805139002263082, "str_36", "str_37").
+R_86(c_5, 15101694986567637164, 15101694986567637164, c_1, c_70, "str_28").
+R_85(c_23, c_71, c_72, 14718835325032462823, c_63).
+R_84(c_73, 11180809196014188203, c_74, c_36, "str_29", c_25).
+R_81("str_3", 8269053689872236255).
+R_13("str_31", c_75, "str_19", c_76, "str_38").
+R_57(9058569955803202785, c_77, "str_32", c_13).
+R_42(2236319695254678246, c_79, c_22, 14149330880740896222, "str_21", "str_39").
+R_36(c_33, "str_17", "str_5", "str_29").
+R_64(c_80, c_81, c_63, c_82).
+R_80(c_16, 4718859419716385302, 8269053689872236255, 8030878857575358840, c_83).
+R_39("str_40", 13920061547290709729, c_85, 7389316646152527174, 12722506931458053469, 3835168578103929795).
+R_45(c_7).
+R_93(1777483525323208129, "str_41", 1777483525323208129, "str_20").
+R_50(c_82, "str_42", c_86, "str_36").
+R_78(c_82, c_69, "str_43", "str_44").
+R_16("str_22", c_21).
+R_40("str_45", 7389316646152527174, c_87, c_88, c_6, c_59).
+R_39(c_89, 9300315840778896951, 15934856814343582054, c_46, 16433237192340179609, "str_18").
+R_95(c_90, "str_46", 12722506931458053469, "str_47", "str_43", c_80).
+R_43(c_35, "str_48", c_73, "str_49", c_91, c_21).
+R_11(c_48, c_30, c_92, c_93, c_73, c_10).
+R_20("str_50", c_16, "str_51", c_94).
+R_81(c_95, "str_52").
+R_95(c_40, c_92, c_96, "str_15", "str_38", "str_53").
+R_20(3835168578103929795, c_97, "str_54", "str_22").
+R_12("str_2", c_98, c_99, 9058569955803202785, c_100, 2616821950877740346).
+R_7("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, c_34, 18175317882156791988, c_101, "str_39", c_67).
+R_82(c_102, 3133856124367087420, "str_5", c_103, 13920061547290709729, c_104).
+R_1("str_55", 1840774382888635688, c_63, "str_56", "str_57", 279875226020636911).
+R_1(c_105, c_53, c_61, "str_53", "str_58", c_106).
+R_7(?X_4, ?X_1, ?X_5, ?X_6, ?X_3, ?X_2) :- R_17(?X_4, ?X_1, ?X_5, ?X_6, ?X_3, ?X_2), ~R_21("str_58", ?X_4, ?X_6, ?X_5) .
+R_1(?X_6, ?X_5, ?X_2, ?X_3, c_94, ?X_2) :- R_56(?X_6), R_37(?X_5, ?X_2, ?X_3, c_94), R_56(?X_2) .
+R_85(?X_5, ?X_2, ?X_4, ?X_3, ?X_1) :- R_28(?X_5, ?X_2, ?X_4, ?X_5), R_28(?X_1, ?X_1, ?Y_1, ?X_3), ~R_28(?Y_1, ?X_5, ?X_4, ?X_2), ~R_51(?Y_1, ?X_1, ?X_4, ?X_4, ?X_1) .
+R_42("str_61", 2236319695254678246, 14363113177929416155, 542063951651030911, c_84, 7389316646152527174).
+R_19(c_76) :- R_42("str_31", c_76, c_76, ?Y_1, "str_31", c_76), ~R_42("str_31", c_76, c_76, ?Y_1, "str_31", c_76) .
+R_68(?X_1, "phi-assign", ?X_3) :- R_89(?X_1, "phi-assign", ?X_3, "phi-assign"), ~R_2(?X_3, ?X_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_1, ?X_1, ?X_3), R_76(?X_1, ?Z_2_new_1, ?X_1, ?Z_3, "phi-assign"), R_79(?X_1, ?X_3, ?Z_1, ?Z_5, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?Z_2_new_1), R_88(?X_3, ?X_1, ?Z_2, ?Z_7, ?Z_8, ?X_1), R_92(?Z_15, ?X_1) .
+R_68("str_62", "str_61", 10416720445451757249).
+R_85(11180809196014188203, ?X_4, ?X_3, ?X_1, ?X_5) :- R_OUT(11180809196014188203, ?X_4), OperatorAt(?X_3, ?X_1), R_OUT(?X_5, c_88), ~R_97(c_88, ?X_1, ?X_4, ?X_4, c_88, ?X_1), ~R_88(?X_1, ?X_3, "str_45", ?X_1, 11180809196014188203, 11180809196014188203) .
+R_5(?X_3, c_25, ?X_1) :- R_19(?X_3), R_19(c_25), R_19(?X_1), ~R_19(?X_3) .
+R_79(?X_4, "phi-assign", ?X_5, ?X_1, ?X_6, ?X_2) :- AssignNumConstant(?X_4, ?X_2, ?Y_1, ?X_2, ?X_1), AssignNumConstant(?X_2, ?X_6, "phi-assign", ?X_5, ?X_1), R_17(?X_1, ?X_4, ?X_6, ?X_6, ?X_2, ?X_5), R_37(?X_1, ?Y_1, ?X_5, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>) .
+R_83(?X_5, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_6, ?X_2, ?X_6, ?X_4) :- R_11(?X_5, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_6, ?X_2, ?X_6_new_1, ?X_4) .
+R_76(?X_4, ?X_3, 13444824233138637087, ?X_1, ?X_5) :- R_26(?X_4, ?X_3), R_26(13444824233138637087, ?X_1), R_26(?X_5, "str_51"), ~R_26(?X_4, ?X_3) .
+R_11("str_58", c_40, "str_42", c_63, c_79, "str_63").
+R_54(?X_2, ?X_1) :- R_28(?X_2, ?X_1, ?X_2, c_58), ~R_28(?X_2, ?X_1, ?X_2, c_58) .
+R_81("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_2_new_1) :- R_86("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_2, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_2_new_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>), ~R_71(?X_2) .
+R_58(?X_4, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_4, ?X_1_new_1) :- R_95(?X_4_new_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_4_new_1, ?X_1, ?Y_1, ?X_1_new_1), AssignLocal(?X_1, ?X_1, ?X_4, "phi-assign", ?X_4), ~R_16(?X_4, ?X_4) .
+R_74(?X_2, ?X_2) :- AssignLocal(?X_2, ?Y_1, ?X_2, ?Y_1_new_1, ?X_2), R_83(?X_2, ?Z_2, ?X_2, ?Z_3, ?Y_1_new_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>) .
+R_61(?Z_1) :- R_87("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?Z_1, ?Y_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>), R_36(?Z_1, "phi-assign", ?Y_1, ?Z_1), ~R_94(?Z_1, "phi-assign", ?Z_1) .
+R_31(?X_4, ?X_3, ?X_1, ?X_1) :- R_85(?X_4, ?X_3, ?X_1, ?X_1, ?X_1), R_12(?X_3, ?X_4, ?X_4, ?X_1, ?X_1, ?X_4), R_87(?X_1, ?X_3, ?Z_5, ?Z_6) .
+R_OUT(?X_1, ?X_2) :- R_48(?X_1, ?X_2, ?Y_1), ~R_48(?X_1, ?X_2, ?Y_1) .
+R_14("phi-assign", ?X_3, ?X_2, ?X_1, ?X_4_new_1) :- OperatorAt("phi-assign", ?X_3), OperatorAt(?X_2, ?X_1), OperatorAt(?X_4, "phi-assign"), R_51(?X_1, ?X_1, ?X_4_new_1, ?X_3, ?X_4) .
+R_59("str_11", 16433237192340179609, c_78, "str_23", "str_64", "str_41").
+R_20(?X_2, ?X_2, ?X_2, ?X_3) :- R_78(?X_2, ?X_2, ?X_2, ?X_3), R_46(?Z_2, ?X_2, ?Z_1) .
+R_27(?X_5, "phi-assign", ?X_2, ?X_1, ?X_3) :- R_91(?X_5, "phi-assign", ?X_2, ?X_1, ?Y_1, ?X_3), R_38(?X_1, "phi-assign", ?X_5, ?X_1, ?X_2, ?Z_2), ~R_92(?X_1, ?X_1) .
+R_22(c_49, c_109).
+R_83(?X_4, ?X_2, ?X_6, ?X_1, ?X_3, 15934856814343582054) :- R_48(?X_4, ?X_2, ?Y_1), R_53(?X_1), R_48(?X_3, 15934856814343582054, ?X_6), ~R_100(15934856814343582054, ?X_2), ~R_29(?X_3, ?X_2, 15934856814343582054, 15934856814343582054), ~R_78(?X_1, ?X_6, ?X_2, ?X_1) .
+R_67(c_19, ?X_2, ?X_3, ?X_1) :- AssignOperFromConstant(c_39, ?X_2, ?X_3), R_63(?X_1, c_19), R_5(?X_1, ?X_1, c_19), false(?X_2), ~R_37(?X_1, ?X_3, ?X_2, ?X_1), ~R_35(?X_2), ~R_31(?X_1, c_35, c_19, ?X_3) .
+R_6("phi-assign", ?X_5, ?X_4, ?X_3, ?X_3, ?X_2) :- R_91("phi-assign", ?X_5, ?X_4, ?X_3, ?X_3, ?X_2) .
+R_34(?X_1, c_29) :- R_49(?X_1), R_49(c_29) .
+R_10(c_11, ?X_1, ?X_4, ?X_2) :- ConstFolding(c_11, ?X_1, ?X_4, ?X_2), ~ConstFolding(c_11, ?X_1, ?X_4, ?X_2) .
+R_82(?X_5, ?X_6, ?X_3, ?X_1, ?X_4, ?X_6) :- R_3(?X_5, ?X_6, ?X_3, ?X_1, ?X_4, ?X_6), R_73(?X_6, ?X_6), R_1(?X_6, ?X_3, "str_14", ?X_6, ?X_4, ?X_1) .
+R_47(c_103, "str_4", "str_1", c_110, c_111).
+R_79(?X_1, ?X_6, ?X_5, ?X_4, ?X_2, "str_44") :- R_29(?X_1, ?X_6, ?X_5, ?X_4), R_29(?X_4, c_25, "str_44", ?X_2), ~R_29(?X_1, ?X_6, ?X_5, ?X_4) .
+R_28(?X_3, ?X_1, ?X_2, "str_10") :- R_OUT(?X_3, ?X_1), R_53(?X_2), R_53("str_10"), ~R_37(?X_3, ?X_2, "str_24", ?X_3), ~R_64(?X_3, "str_10", ?X_2, ?X_2), ~R_22(?X_1, ?X_2) .
+R_62("phi-assign", ?X_2) :- R_10(?X_2, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_2, "phi-assign"), R_95(?X_2, ?X_2, 13444824233138637087, ?X_2, ?X_2, ?Z_1) .
+R_18("phi-assign", ?X_2) :- R_30(?X_2, ?X_2_new_1, ?X_2_new_1) .
+R_92(?X_1, ?X_2) :- false(?X_1), false(?X_2), ~false(?X_1) .
+R_76(6258835730456345467, 17488980218192684441, "str_40", c_8, "str_65").

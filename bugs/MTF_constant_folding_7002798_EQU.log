@@ -1,0 +1,2379 @@
+08:37:01 [INFO] ----------------------------------------------
+08:37:01 [INFO] Beginning transformation MTF_constant_folding_7002798_EQU
+                Oracle:     EQU          Number of T: 98
+                Debug Mode: false          u64 Seed:    7002798
+                Number of generating transformations: 98
+                Internal Seed:          [171, 93, 173, 123, 44, 171, 44, 203, 33, 45, 63, 219, 182, 119, 253, 135, 227, 1, 12, 15, 225, 105, 67, 210, 56, 33, 85, 37, 247, 216, 171, 60]
+                Seed File: "/home/leo_repp/masterthesis/nemo/nemo-metamorphic-testing/examples/constant-folding/constant-folding.rls"
+08:37:01 [INFO] ----------------------------------------------
+08:37:01 [INFO] -------------- Reading Seed File: ------------
+08:37:01 [INFO] "/home/leo_repp/masterthesis/nemo/nemo-metamorphic-testing/examples/constant-folding/constant-folding.rls"
+08:37:02 [INFO] Renaming of rules complete
+08:37:02 [INFO] --------- Finished Reading Seed file ---------
+08:37:02 [INFO] ----------------------------------------------
+08:37:02 [INFO] 
+08:37:02 [INFO] ----------------------------------------------
+08:37:02 [INFO] -------- Beginning Program Generation --------
+08:37:02 [INFO] ----------------------------------------------
+08:37:02 [INFO] 
+08:37:02 [INFO] Removing old export statements
+08:37:02 [INFO] Beginning inverse_stratum and ancestry computation starting at node R_OUT
+08:37:02 [INFO] Ancestry and Inverse Stratum computation complete.
+08:37:02 [INFO] Constructed lite ADG
+08:37:02 [INFO] Generating Program...
+08:37:02 [INFO] 
+08:37:02 [INFO] 1 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_1
+08:37:02 [INFO] 2 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_2
+08:37:02 [INFO] 3 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_3
+08:37:02 [INFO] 4 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_4
+08:37:02 [INFO] 5 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_5
+08:37:02 [INFO] 6 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_6
+08:37:02 [INFO] 7 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_7
+08:37:02 [INFO] 8 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_8
+08:37:02 [INFO] 9 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_9
+08:37:02 [INFO] 10 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_10
+08:37:02 [INFO] 11 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_11
+08:37:02 [INFO] 12 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_12
+08:37:02 [INFO] 13 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_13
+08:37:02 [INFO] 14 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_14
+08:37:02 [INFO] 15 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_15
+08:37:02 [INFO] 16 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_16
+08:37:02 [INFO] 17 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_17
+08:37:02 [INFO] 18 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_18
+08:37:02 [INFO] 19 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_19
+08:37:02 [INFO] 20 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_20
+08:37:02 [INFO] 21 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_21
+08:37:02 [INFO] 22 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_22
+08:37:02 [INFO] 23 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_23
+08:37:02 [INFO] 24 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_24
+08:37:02 [INFO] 25 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_25
+08:37:02 [INFO] 26 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_26
+08:37:02 [INFO] 27 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_27
+08:37:02 [INFO] 28 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_28
+08:37:02 [INFO] 29 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_29
+08:37:02 [INFO] 30 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_30
+08:37:02 [INFO] 31 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_31
+08:37:02 [INFO] 32 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_32
+08:37:02 [INFO] 33 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_33
+08:37:02 [INFO] 34 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_34
+08:37:02 [INFO] 35 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_35
+08:37:02 [INFO] 36 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_36
+08:37:02 [INFO] 37 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_37
+08:37:02 [INFO] 38 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_38
+08:37:02 [INFO] 39 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_39
+08:37:02 [INFO] 40 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_40
+08:37:02 [INFO] 41 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_41
+08:37:02 [INFO] 42 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_42
+08:37:02 [INFO] 43 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_43
+08:37:02 [INFO] 44 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_44
+08:37:02 [INFO] 45 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_45
+08:37:02 [INFO] 46 / 97
+08:37:02 [INFO]   I Add Relational Node
+08:37:02 [INFO]   Added new relation R_46
+08:37:03 [INFO] 47 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_47
+08:37:03 [INFO] 48 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_48
+08:37:03 [INFO] 49 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_49
+08:37:03 [INFO] 50 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_50
+08:37:03 [INFO] 51 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_51
+08:37:03 [INFO] 52 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_52
+08:37:03 [INFO] 53 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_53
+08:37:03 [INFO] 54 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_54
+08:37:03 [INFO] 55 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_55
+08:37:03 [INFO] 56 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_56
+08:37:03 [INFO] 57 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_57
+08:37:03 [INFO] 58 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_58
+08:37:03 [INFO] 59 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_59
+08:37:03 [INFO] 60 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_60
+08:37:03 [INFO] 61 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_61
+08:37:03 [INFO] 62 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_62
+08:37:03 [INFO] 63 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_63
+08:37:03 [INFO] 64 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_64
+08:37:03 [INFO] 65 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_65
+08:37:03 [INFO] 66 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_66
+08:37:03 [INFO] 67 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_67
+08:37:03 [INFO] 68 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_68
+08:37:03 [INFO] 69 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_69
+08:37:03 [INFO] 70 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_70
+08:37:03 [INFO] 71 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_71
+08:37:03 [INFO] 72 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_72
+08:37:03 [INFO] 73 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_73
+08:37:03 [INFO] 74 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_74
+08:37:03 [INFO] 75 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_75
+08:37:03 [INFO] 76 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_76
+08:37:03 [INFO] 77 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_77
+08:37:03 [INFO] 78 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_78
+08:37:03 [INFO] 79 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_79
+08:37:03 [INFO] 80 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_80
+08:37:03 [INFO] 81 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_81
+08:37:03 [INFO] 82 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_82
+08:37:03 [INFO] 83 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_83
+08:37:03 [INFO] 84 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_84
+08:37:03 [INFO] 85 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_85
+08:37:03 [INFO] 86 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_86
+08:37:03 [INFO] 87 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_87
+08:37:03 [INFO] 88 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_88
+08:37:03 [INFO] 89 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_89
+08:37:03 [INFO] 90 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_90
+08:37:03 [INFO] 91 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_91
+08:37:03 [INFO] 92 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_92
+08:37:03 [INFO] 93 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_93
+08:37:03 [INFO] 94 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_94
+08:37:03 [INFO] 95 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_95
+08:37:03 [INFO] 96 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_96
+08:37:03 [INFO] 97 / 97
+08:37:03 [INFO]   I Add Relational Node
+08:37:03 [INFO]   Added new relation R_97
+08:37:03 [INFO] 
+08:37:03 [INFO] Adding a new rule for each relation other than the seed relations
+08:37:03 [INFO] 
+08:37:03 [INFO] 1 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_OUT
+08:37:03 [INFO]   Assigned relation R_OUT the artiy 2
+08:37:03 [INFO]   Added new rule of name r_GEN_1
+08:37:03 [INFO]   R_OUT("phi-assign", ?X_2) :- OperatorAt("phi-assign", ?X_2) .
+08:37:03 [INFO] 2 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_1
+08:37:03 [INFO]   Assigned relation R_1 the artiy 6
+08:37:03 [INFO]   Assigned relation R_25 the artiy 6
+08:37:03 [INFO]   Added new rule of name r_GEN_2
+08:37:03 [INFO]   R_1(?X_5, ?X_6, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_4, ?X_1, ?X_2) :- R_25(?X_5, ?X_6, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_4, ?X_1, ?X_2) .
+08:37:03 [INFO] 3 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_2
+08:37:03 [INFO]   Assigned relation R_2 the artiy 6
+08:37:03 [INFO]   Added new rule of name r_GEN_3
+08:37:03 [INFO]   R_2(?X_5, ?X_6, ?X_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_6, ?X_3) :- AssignUnop(?X_6, ?X_1, ?X_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>), AssignUnop(?X_6, ?X_3, ?X_5, ?X_6) .
+08:37:03 [INFO] 4 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_3
+08:37:03 [INFO]   Assigned relation R_3 the artiy 6
+08:37:03 [INFO]   Assigned relation R_88 the artiy 6
+08:37:03 [INFO]   Added new rule of name r_GEN_4
+08:37:03 [INFO]   R_3(?X_3, "phi-assign", ?X_5, ?X_6, ?X_1, ?X_4) :- R_88(?X_3, "phi-assign", ?X_5, ?X_6, ?X_1, ?X_4) .
+08:37:03 [INFO] 5 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_4
+08:37:03 [INFO]   Assigned relation R_4 the artiy 6
+08:37:03 [INFO]   Assigned relation R_7 the artiy 6
+08:37:03 [INFO]   Added new rule of name r_GEN_5
+08:37:03 [INFO]   R_4("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_3, ?X_6, ?X_2, ?X_5, ?X_4) :- R_7("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_3, ?X_6, ?X_2, ?X_5, ?X_4) .
+08:37:03 [INFO] 6 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_5
+08:37:03 [INFO]   Assigned relation R_5 the artiy 3
+08:37:03 [INFO]   Assigned relation R_42 the artiy 6
+08:37:03 [INFO]   Added new rule of name r_GEN_6
+08:37:03 [INFO]   R_5(?X_3, ?X_3, ?X_1) :- R_42(?X_3, ?X_3, ?X_1, ?X_3, ?X_1, ?X_3) .
+08:37:03 [INFO] 7 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_6
+08:37:03 [INFO]   Assigned relation R_6 the artiy 6
+08:37:03 [INFO]   Assigned relation R_91 the artiy 6
+08:37:03 [INFO]   Added new rule of name r_GEN_7
+08:37:03 [INFO]   R_6("phi-assign", ?X_5, ?X_4, ?X_6, ?X_3, ?X_2) :- R_91("phi-assign", ?X_5, ?X_4, ?X_6, ?X_3, ?X_2) .
+08:37:03 [INFO] 8 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_7
+08:37:03 [INFO]   Assigned relation R_17 the artiy 6
+08:37:03 [INFO]   Added new rule of name r_GEN_8
+08:37:03 [INFO]   R_7(?X_4, ?X_1, ?X_5, ?X_6, ?X_3, ?X_2) :- R_17(?X_4, ?X_1, ?X_5, ?X_6, ?X_3, ?X_2) .
+08:37:03 [INFO] 9 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_8
+08:37:03 [INFO]   Assigned relation R_8 the artiy 1
+08:37:03 [INFO]   Assigned relation R_16 the artiy 2
+08:37:03 [INFO]   Added new rule of name r_GEN_9
+08:37:03 [INFO]   R_8(?X_1) :- R_16(?X_1, ?X_1) .
+08:37:03 [INFO] 10 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_9
+08:37:03 [INFO]   Assigned relation R_9 the artiy 5
+08:37:03 [INFO]   Assigned relation R_27 the artiy 5
+08:37:03 [INFO]   Added new rule of name r_GEN_10
+08:37:03 [INFO]   R_9(?X_4, ?X_2, ?X_5, ?X_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>) :- R_27(?X_4, ?X_2, ?X_5, ?X_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>) .
+08:37:03 [INFO] 11 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_10
+08:37:03 [INFO]   Assigned relation R_10 the artiy 4
+08:37:03 [INFO]   Added new rule of name r_GEN_11
+08:37:03 [INFO]   R_10(?X_1, "phi-assign", ?X_4, ?X_2) :- AssignUnop(?X_1, "phi-assign", ?X_4, ?X_2) .
+08:37:03 [INFO] 12 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_11
+08:37:03 [INFO]   Assigned relation R_11 the artiy 6
+08:37:03 [INFO]   Added new rule of name r_GEN_12
+08:37:03 [INFO]   R_11(?X_5, ?X_3, "phi-assign", ?X_2, ?X_4, ?X_4) :- R_8(?X_5), R_8(?X_3), R_8("phi-assign"), R_8(?X_2), R_8(?X_4), R_8(?X_4) .
+08:37:03 [INFO] 13 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_12
+08:37:03 [INFO]   Assigned relation R_12 the artiy 6
+08:37:03 [INFO]   Assigned relation R_95 the artiy 6
+08:37:03 [INFO]   Added new rule of name r_GEN_13
+08:37:03 [INFO]   R_12(?X_4, ?X_6, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_5, ?X_3, ?X_1) :- R_95(?X_4, ?X_6, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_5, ?X_3, ?X_1) .
+08:37:03 [INFO] 14 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_13
+08:37:03 [INFO]   Assigned relation R_13 the artiy 5
+08:37:03 [INFO]   Added new rule of name r_GEN_14
+08:37:03 [INFO]   R_13(?X_5, ?X_1, ?X_2, ?X_4, "phi-assign") :- R_16(?X_5, ?X_1), R_16(?X_2, ?X_2), R_16("phi-assign", ?X_4) .
+08:37:03 [INFO] 15 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_14
+08:37:03 [INFO]   Assigned relation R_14 the artiy 5
+08:37:03 [INFO]   Added new rule of name r_GEN_15
+08:37:03 [INFO]   R_14("phi-assign", ?X_3, ?X_2, ?X_1, ?X_4) :- OperatorAt("phi-assign", ?X_3), OperatorAt(?X_2, ?X_1), OperatorAt(?X_4, "phi-assign") .
+08:37:03 [INFO] 16 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_15
+08:37:03 [INFO]   Assigned relation R_15 the artiy 2
+08:37:03 [INFO]   Assigned relation R_48 the artiy 3
+08:37:03 [INFO]   Added new rule of name r_GEN_16
+08:37:03 [INFO]   R_15(?X_2, ?X_1) :- R_48(?X_2, ?X_1, ?X_2) .
+08:37:03 [INFO] 17 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_16
+08:37:03 [INFO]   Added new rule of name r_GEN_17
+08:37:03 [INFO]   R_16(?X_1, ?X_2) :- false(?X_1), false(?X_2) .
+08:37:03 [INFO] 18 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_17
+08:37:03 [INFO]   Assigned relation R_65 the artiy 6
+08:37:03 [INFO]   Added new rule of name r_GEN_18
+08:37:03 [INFO]   R_17(?X_3, "phi-assign", ?X_2, ?X_4, ?X_6, ?X_6) :- R_65(?X_3, "phi-assign", ?X_2, ?X_4, ?X_6, ?X_6) .
+08:37:03 [INFO] 19 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_18
+08:37:03 [INFO]   Assigned relation R_18 the artiy 2
+08:37:03 [INFO]   Assigned relation R_54 the artiy 2
+08:37:03 [INFO]   Added new rule of name r_GEN_19
+08:37:03 [INFO]   R_18("phi-assign", ?X_2) :- R_54("phi-assign", ?X_2) .
+08:37:03 [INFO] 20 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_19
+08:37:03 [INFO]   Assigned relation R_19 the artiy 1
+08:37:03 [INFO]   Assigned relation R_45 the artiy 1
+08:37:03 [INFO]   Added new rule of name r_GEN_20
+08:37:03 [INFO]   R_19(?X_1) :- R_45(?X_1) .
+08:37:03 [INFO] 21 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_20
+08:37:03 [INFO]   Assigned relation R_20 the artiy 4
+08:37:03 [INFO]   Assigned relation R_78 the artiy 4
+08:37:03 [INFO]   Added new rule of name r_GEN_21
+08:37:03 [INFO]   R_20(?X_4, ?X_2, ?X_1, ?X_3) :- R_78(?X_4, ?X_2, ?X_1, ?X_3) .
+08:37:03 [INFO] 22 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_21
+08:37:03 [INFO]   Assigned relation R_21 the artiy 4
+08:37:03 [INFO]   Added new rule of name r_GEN_22
+08:37:03 [INFO]   R_21(?X_3, ?X_4, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_1) :- R_16(?X_3, ?X_4), R_16("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_1) .
+08:37:03 [INFO] 23 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_22
+08:37:03 [INFO]   Assigned relation R_22 the artiy 2
+08:37:03 [INFO]   Assigned relation R_62 the artiy 2
+08:37:03 [INFO]   Added new rule of name r_GEN_23
+08:37:03 [INFO]   R_22("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_1) :- R_62("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_1) .
+08:37:03 [INFO] 24 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_23
+08:37:03 [INFO]   Assigned relation R_23 the artiy 3
+08:37:03 [INFO]   Added new rule of name r_GEN_24
+08:37:03 [INFO]   R_23("phi-assign", ?X_2, ?X_1) :- false("phi-assign"), false(?X_2), false(?X_1) .
+08:37:03 [INFO] 25 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_24
+08:37:03 [INFO]   Assigned relation R_24 the artiy 4
+08:37:03 [INFO]   Assigned relation R_43 the artiy 6
+08:37:03 [INFO]   Added new rule of name r_GEN_25
+08:37:03 [INFO]   R_24(?X_2, ?X_3, "phi-assign", ?X_1) :- R_43(?X_2, ?X_3, "phi-assign", ?X_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_1) .
+08:37:03 [INFO] 26 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_25
+08:37:03 [INFO]   Added new rule of name r_GEN_26
+08:37:03 [INFO]   R_25(?X_3, ?X_1, ?X_4, "phi-assign", ?X_6, ?X_5) :- R_91(?X_3, ?X_1, ?X_4, "phi-assign", ?X_6, ?X_5) .
+08:37:03 [INFO] 27 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_26
+08:37:03 [INFO]   Assigned relation R_26 the artiy 2
+08:37:03 [INFO]   Added new rule of name r_GEN_27
+08:37:03 [INFO]   R_26("phi-assign", ?X_1) :- R_91(?Y_1, ?X_1, "phi-assign", "phi-assign", "phi-assign", "phi-assign") .
+08:37:03 [INFO] 28 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_27
+08:37:03 [INFO]   Added new rule of name r_GEN_28
+08:37:03 [INFO]   R_27(?X_5, "phi-assign", ?X_2, ?X_1, ?X_3) :- R_91(?X_5, "phi-assign", ?X_2, ?X_1, ?Y_1, ?X_3) .
+08:37:03 [INFO] 29 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_28
+08:37:03 [INFO]   Assigned relation R_28 the artiy 4
+08:37:03 [INFO]   Added new rule of name r_GEN_29
+08:37:03 [INFO]   R_28(?X_4, ?X_2, ?X_1, ?X_1) :- R_95(?Y_1, ?X_2, ?X_1, ?X_2, ?X_4, ?X_1) .
+08:37:03 [INFO] 30 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_29
+08:37:03 [INFO]   Assigned relation R_29 the artiy 4
+08:37:03 [INFO]   Added new rule of name r_GEN_30
+08:37:03 [INFO]   R_29(?X_4, ?X_2, ?X_3, ?X_1) :- AssignLocal(?X_4, ?X_2, ?X_3, ?X_1, ?X_1) .
+08:37:03 [INFO] 31 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_30
+08:37:03 [INFO]   Assigned relation R_30 the artiy 3
+08:37:03 [INFO]   Added new rule of name r_GEN_31
+08:37:03 [INFO]   R_30(?X_2, ?X_3, ?X_2) :- R_29(?X_2, "phi-assign", ?X_2, ?X_3) .
+08:37:03 [INFO] 32 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_31
+08:37:03 [INFO]   Assigned relation R_31 the artiy 4
+08:37:03 [INFO]   Assigned relation R_85 the artiy 5
+08:37:03 [INFO]   Added new rule of name r_GEN_32
+08:37:03 [INFO]   R_31(?X_4, ?X_3, ?X_1, ?X_1) :- R_85(?X_4, ?X_3, ?X_1, ?X_1, ?X_1) .
+08:37:03 [INFO] 33 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_32
+08:37:03 [INFO]   Assigned relation R_32 the artiy 5
+08:37:03 [INFO]   Added new rule of name r_GEN_33
+08:37:03 [INFO]   R_32(?X_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_2, ?X_3, ?X_4) :- R_OUT(?X_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>), R_OUT(?X_4, ?X_3), R_OUT(?X_4, ?X_2) .
+08:37:03 [INFO] 34 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_33
+08:37:03 [INFO]   Assigned relation R_33 the artiy 3
+08:37:03 [INFO]   Assigned relation R_79 the artiy 6
+08:37:03 [INFO]   Added new rule of name r_GEN_34
+08:37:03 [INFO]   R_33(?X_2, ?X_3, "phi-assign") :- R_79(?X_2, "phi-assign", "phi-assign", ?X_3, ?Y_1, "phi-assign") .
+08:37:03 [INFO] 35 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_34
+08:37:03 [INFO]   Assigned relation R_34 the artiy 2
+08:37:03 [INFO]   Assigned relation R_77 the artiy 3
+08:37:03 [INFO]   Added new rule of name r_GEN_35
+08:37:03 [INFO]   R_34(?X_2, ?X_1) :- R_77(?X_2, ?X_1, ?X_2) .
+08:37:03 [INFO] 36 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_35
+08:37:03 [INFO]   Assigned relation R_35 the artiy 1
+08:37:03 [INFO]   Added new rule of name r_GEN_36
+08:37:03 [INFO]   R_35(?X_1) :- R_54(?X_1, ?X_1) .
+08:37:03 [INFO] 37 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_36
+08:37:03 [INFO]   Assigned relation R_36 the artiy 4
+08:37:03 [INFO]   Assigned relation R_41 the artiy 6
+08:37:03 [INFO]   Added new rule of name r_GEN_37
+08:37:03 [INFO]   R_36(?X_1, ?X_4, ?X_2, ?X_1) :- R_41(?X_1, ?X_4, ?X_2, ?X_1, ?X_1, ?Y_1) .
+08:37:03 [INFO] 38 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_37
+08:37:03 [INFO]   Assigned relation R_37 the artiy 4
+08:37:03 [INFO]   Assigned relation R_97 the artiy 6
+08:37:03 [INFO]   Added new rule of name r_GEN_38
+08:37:03 [INFO]   R_37(?X_4, ?X_3, ?X_1, "phi-assign") :- R_97(?X_4, ?X_3, "phi-assign", "phi-assign", ?Y_1, ?X_1) .
+08:37:03 [INFO] 39 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_38
+08:37:03 [INFO]   Assigned relation R_38 the artiy 6
+08:37:03 [INFO]   Added new rule of name r_GEN_39
+08:37:03 [INFO]   R_38(?X_3, ?X_1, ?X_5, ?X_4, ?X_2, "phi-assign") :- R_7(?X_3, ?X_1, ?X_5, ?X_4, ?X_2, "phi-assign") .
+08:37:03 [INFO] 40 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_39
+08:37:03 [INFO]   Assigned relation R_39 the artiy 6
+08:37:03 [INFO]   Added new rule of name r_GEN_40
+08:37:03 [INFO]   R_39(?X_1, ?X_3, ?X_2, ?X_5, ?X_4, ?X_1) :- R_20(?X_1, ?X_3, ?X_1, ?X_5), R_20(?X_4, ?X_1, ?X_5, ?X_2) .
+08:37:03 [INFO] 41 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_40
+08:37:03 [INFO]   Assigned relation R_40 the artiy 6
+08:37:03 [INFO]   Added new rule of name r_GEN_41
+08:37:03 [INFO]   R_40(?X_4, "phi-assign", ?X_2, ?X_3, ?X_5, ?X_1) :- R_36(?X_4, "phi-assign", "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_3), R_36(?X_5, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_1, ?X_2) .
+08:37:03 [INFO] 42 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_41
+08:37:03 [INFO]   Added new rule of name r_GEN_42
+08:37:03 [INFO]   R_41(?X_6, ?X_2, ?X_3, ?X_1, ?X_6, "phi-assign") :- R_91(?X_6, ?X_2, ?X_3, ?X_1, ?X_6, "phi-assign") .
+08:37:03 [INFO] 43 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_42
+08:37:03 [INFO]   Added new rule of name r_GEN_43
+08:37:03 [INFO]   R_42(?X_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_5, ?X_2, ?X_3, ?X_1) :- R_3(?X_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_5, ?X_2, ?X_3, ?X_1) .
+08:37:03 [INFO] 44 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_43
+08:37:03 [INFO]   Added new rule of name r_GEN_44
+08:37:03 [INFO]   R_43(?X_6, ?X_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_5, ?X_4, ?X_3) :- R_6(?X_6, ?X_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_5, ?X_4, ?X_3) .
+08:37:03 [INFO] 45 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_44
+08:37:03 [INFO]   Assigned relation R_44 the artiy 6
+08:37:03 [INFO]   Added new rule of name r_GEN_45
+08:37:03 [INFO]   R_44(?X_2, ?X_5, ?X_1, ?X_3, ?X_2, ?X_4) :- R_18(?X_2, ?X_5), R_18(?X_1, ?X_3), R_18(?X_2, ?X_4) .
+08:37:03 [INFO] 46 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_45
+08:37:03 [INFO]   Added new rule of name r_GEN_46
+08:37:03 [INFO]   R_45("false"^^<http://www.w3.org/2001/XMLSchema#boolean>) :- R_34("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>) .
+08:37:03 [INFO] 47 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_46
+08:37:03 [INFO]   Assigned relation R_46 the artiy 3
+08:37:03 [INFO]   Assigned relation R_86 the artiy 6
+08:37:03 [INFO]   Added new rule of name r_GEN_47
+08:37:03 [INFO]   R_46(?X_2, ?X_3, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>) :- R_86(?X_2, ?X_3, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, "phi-assign", ?Y_1, ?X_2) .
+08:37:03 [INFO] 48 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_47
+08:37:03 [INFO]   Assigned relation R_47 the artiy 3
+08:37:03 [INFO]   Added new rule of name r_GEN_48
+08:37:03 [INFO]   R_47("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_1, ?X_2) :- R_24(?Y_1, ?X_1, ?X_2, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>) .
+08:37:03 [INFO] 49 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_48
+08:37:03 [INFO]   Assigned relation R_84 the artiy 6
+08:37:03 [INFO]   Added new rule of name r_GEN_49
+08:37:03 [INFO]   R_48(?X_1, "phi-assign", ?X_1) :- R_84(?X_1, "phi-assign", ?X_1, ?Y_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_1) .
+08:37:03 [INFO] 50 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_49
+08:37:03 [INFO]   Assigned relation R_49 the artiy 1
+08:37:03 [INFO]   Assigned relation R_69 the artiy 4
+08:37:03 [INFO]   Added new rule of name r_GEN_50
+08:37:03 [INFO]   R_49(?X_1) :- R_69(?X_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?Y_1, ?Y_1) .
+08:37:03 [INFO] 51 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_50
+08:37:03 [INFO]   Assigned relation R_50 the artiy 4
+08:37:03 [INFO]   Added new rule of name r_GEN_51
+08:37:03 [INFO]   R_50(?X_3, ?X_1, ?X_2, "phi-assign") :- R_10(?X_3, ?X_1, ?X_2, "phi-assign") .
+08:37:03 [INFO] 52 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_51
+08:37:03 [INFO]   Assigned relation R_51 the artiy 5
+08:37:03 [INFO]   Added new rule of name r_GEN_52
+08:37:03 [INFO]   R_51(?X_4, ?X_3, ?X_3, ?X_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>) :- R_44(?X_4, ?X_3, ?X_3, ?X_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>) .
+08:37:03 [INFO] 53 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_52
+08:37:03 [INFO]   Assigned relation R_52 the artiy 6
+08:37:03 [INFO]   Added new rule of name r_GEN_53
+08:37:03 [INFO]   R_52(?X_4, "phi-assign", ?X_1, ?X_2, ?X_5, ?X_6) :- R_49(?X_4), R_49("phi-assign"), R_49(?X_1), R_49(?X_2), R_49(?X_5), R_49(?X_6) .
+08:37:03 [INFO] 54 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_53
+08:37:03 [INFO]   Assigned relation R_53 the artiy 1
+08:37:03 [INFO]   Added new rule of name r_GEN_54
+08:37:03 [INFO]   R_53("false"^^<http://www.w3.org/2001/XMLSchema#boolean>) :- R_23("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>) .
+08:37:03 [INFO] 55 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_54
+08:37:03 [INFO]   Assigned relation R_55 the artiy 3
+08:37:03 [INFO]   Added new rule of name r_GEN_55
+08:37:03 [INFO]   R_54(?X_2, ?X_2) :- R_55(?X_2, ?X_2, ?X_2) .
+08:37:03 [INFO] 56 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_55
+08:37:03 [INFO]   Added new rule of name r_GEN_56
+08:37:03 [INFO]   R_55(?X_1, "phi-assign", ?X_3) :- R_7(?X_3, ?X_1, ?X_3, ?X_3, ?X_1, "phi-assign") .
+08:37:03 [INFO] 57 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_56
+08:37:03 [INFO]   Assigned relation R_56 the artiy 1
+08:37:03 [INFO]   Added new rule of name r_GEN_57
+08:37:03 [INFO]   R_56("phi-assign") :- R_8("phi-assign") .
+08:37:03 [INFO] 58 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_57
+08:37:03 [INFO]   Assigned relation R_57 the artiy 4
+08:37:03 [INFO]   Added new rule of name r_GEN_58
+08:37:03 [INFO]   R_57("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_2, ?X_2, ?X_4) :- OperatorAt("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_2), OperatorAt(?X_2, ?X_4) .
+08:37:03 [INFO] 59 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_58
+08:37:03 [INFO]   Assigned relation R_58 the artiy 4
+08:37:03 [INFO]   Added new rule of name r_GEN_59
+08:37:03 [INFO]   R_58(?X_4, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_4, ?X_1) :- R_95(?X_4, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_4, ?X_1, ?Y_1, ?X_1) .
+08:37:03 [INFO] 60 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_59
+08:37:03 [INFO]   Assigned relation R_59 the artiy 6
+08:37:03 [INFO]   Added new rule of name r_GEN_60
+08:37:03 [INFO]   R_59("phi-assign", ?X_2, ?X_6, ?X_2, ?X_4, ?X_5) :- R_38("phi-assign", ?X_2, ?X_6, ?X_2, ?X_4, ?X_5) .
+08:37:03 [INFO] 61 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_60
+08:37:03 [INFO]   Assigned relation R_60 the artiy 1
+08:37:03 [INFO]   Assigned relation R_87 the artiy 4
+08:37:03 [INFO]   Added new rule of name r_GEN_61
+08:37:03 [INFO]   R_60(?X_1) :- R_87(?X_1, ?X_1, ?X_1, "phi-assign") .
+08:37:03 [INFO] 62 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_61
+08:37:03 [INFO]   Assigned relation R_61 the artiy 1
+08:37:03 [INFO]   Added new rule of name r_GEN_62
+08:37:03 [INFO]   R_61(?X_1) :- R_87("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_1, ?Y_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>) .
+08:37:03 [INFO] 63 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_62
+08:37:03 [INFO]   Added new rule of name r_GEN_63
+08:37:03 [INFO]   R_62("phi-assign", ?X_2) :- R_10(?X_2, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_2, "phi-assign") .
+08:37:03 [INFO] 64 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_63
+08:37:03 [INFO]   Assigned relation R_63 the artiy 2
+08:37:03 [INFO]   Added new rule of name r_GEN_64
+08:37:03 [INFO]   R_63(?X_1, ?X_1) :- R_52("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_1, ?X_1, ?Y_1, ?X_1, ?X_1) .
+08:37:03 [INFO] 65 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_64
+08:37:03 [INFO]   Assigned relation R_64 the artiy 4
+08:37:03 [INFO]   Added new rule of name r_GEN_65
+08:37:03 [INFO]   R_64(?X_1, "phi-assign", ?X_4, ?X_2) :- R_9(?X_1, "phi-assign", ?X_4, ?X_2, "phi-assign") .
+08:37:03 [INFO] 66 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_65
+08:37:03 [INFO]   Added new rule of name r_GEN_66
+08:37:03 [INFO]   R_65(?X_4, ?X_3, ?X_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_5, ?X_2) :- R_64(?X_4, ?X_2, ?X_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>), R_64(?X_5, ?X_2, ?X_4, ?X_3) .
+08:37:03 [INFO] 67 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_66
+08:37:03 [INFO]   Assigned relation R_66 the artiy 4
+08:37:03 [INFO]   Added new rule of name r_GEN_67
+08:37:03 [INFO]   R_66(?X_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_3, ?X_4) :- R_45(?X_1), R_45("false"^^<http://www.w3.org/2001/XMLSchema#boolean>), R_45(?X_3), R_45(?X_4) .
+08:37:03 [INFO] 68 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_67
+08:37:03 [INFO]   Assigned relation R_67 the artiy 4
+08:37:03 [INFO]   Added new rule of name r_GEN_68
+08:37:03 [INFO]   R_67("phi-assign", ?X_3, ?X_2, ?X_2) :- R_19("phi-assign"), R_19(?X_3), R_19(?X_2), R_19(?X_2) .
+08:37:03 [INFO] 69 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_68
+08:37:03 [INFO]   Assigned relation R_68 the artiy 3
+08:37:03 [INFO]   Assigned relation R_89 the artiy 4
+08:37:03 [INFO]   Added new rule of name r_GEN_69
+08:37:03 [INFO]   R_68(?X_1, "phi-assign", ?X_3) :- R_89(?X_1, "phi-assign", ?X_3, "phi-assign") .
+08:37:03 [INFO] 70 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_69
+08:37:03 [INFO]   Added new rule of name r_GEN_70
+08:37:03 [INFO]   R_69(?X_4, ?X_3, ?X_1, ?X_2) :- R_63(?X_4, ?X_3), R_63(?X_1, ?X_2) .
+08:37:03 [INFO] 71 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_70
+08:37:03 [INFO]   Assigned relation R_70 the artiy 1
+08:37:03 [INFO]   Added new rule of name r_GEN_71
+08:37:03 [INFO]   R_70("phi-assign") :- R_34("phi-assign", "phi-assign") .
+08:37:03 [INFO] 72 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_71
+08:37:03 [INFO]   Assigned relation R_71 the artiy 1
+08:37:03 [INFO]   Assigned relation R_94 the artiy 3
+08:37:03 [INFO]   Added new rule of name r_GEN_72
+08:37:03 [INFO]   R_71(?X_1) :- R_94(?X_1, "phi-assign", ?X_1) .
+08:37:03 [INFO] 73 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_72
+08:37:03 [INFO]   Assigned relation R_72 the artiy 2
+08:37:03 [INFO]   Added new rule of name r_GEN_73
+08:37:03 [INFO]   R_72(?X_1, ?X_2) :- R_42("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_2, ?X_1, ?X_2, ?X_2, ?X_1) .
+08:37:03 [INFO] 74 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_73
+08:37:03 [INFO]   Assigned relation R_73 the artiy 2
+08:37:03 [INFO]   Added new rule of name r_GEN_74
+08:37:03 [INFO]   R_73(?X_1, "phi-assign") :- R_45(?X_1), R_45("phi-assign") .
+08:37:03 [INFO] 75 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_74
+08:37:03 [INFO]   Assigned relation R_74 the artiy 2
+08:37:03 [INFO]   Added new rule of name r_GEN_75
+08:37:03 [INFO]   R_74(?X_2, ?X_2) :- AssignLocal(?X_2, ?Y_1, ?X_2, ?Y_1, ?X_2) .
+08:37:03 [INFO] 76 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_75
+08:37:03 [INFO]   Assigned relation R_75 the artiy 4
+08:37:03 [INFO]   Assigned relation R_90 the artiy 4
+08:37:03 [INFO]   Added new rule of name r_GEN_76
+08:37:03 [INFO]   R_75(?X_4, ?X_1, ?X_2, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>) :- R_90(?X_4, ?X_1, ?X_2, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>) .
+08:37:03 [INFO] 77 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_76
+08:37:03 [INFO]   Assigned relation R_76 the artiy 5
+08:37:03 [INFO]   Assigned relation R_82 the artiy 6
+08:37:03 [INFO]   Added new rule of name r_GEN_77
+08:37:03 [INFO]   R_76(?X_4, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_3, ?X_4, ?X_1) :- R_82(?X_4, ?X_3, ?X_3, ?X_4, ?X_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>) .
+08:37:03 [INFO] 78 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_77
+08:37:03 [INFO]   Added new rule of name r_GEN_78
+08:37:03 [INFO]   R_77(?X_3, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_1) :- R_63(?X_3, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>), R_63(?X_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>) .
+08:37:03 [INFO] 79 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_78
+08:37:03 [INFO]   Added new rule of name r_GEN_79
+08:37:03 [INFO]   R_78(?X_4, ?X_1, ?X_4, ?X_2) :- R_88(?X_4, ?X_1, ?X_4, ?X_2, ?X_1, ?X_2) .
+08:37:03 [INFO] 80 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_79
+08:37:03 [INFO]   Added new rule of name r_GEN_80
+08:37:03 [INFO]   R_79(?X_4, "phi-assign", ?X_5, ?X_1, ?X_6, ?X_2) :- AssignNumConstant(?X_4, ?Y_2, ?Y_1, ?X_2, ?X_1), AssignNumConstant(?X_2, ?X_6, "phi-assign", ?X_5, ?X_1) .
+08:37:03 [INFO] 81 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_80
+08:37:03 [INFO]   Assigned relation R_80 the artiy 5
+08:37:03 [INFO]   Added new rule of name r_GEN_81
+08:37:03 [INFO]   R_80("phi-assign", ?X_1, ?X_2, ?X_4, ?X_3) :- R_77("phi-assign", ?X_1, ?X_2), R_77(?X_4, ?X_3, ?X_4) .
+08:37:03 [INFO] 82 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_81
+08:37:03 [INFO]   Assigned relation R_81 the artiy 2
+08:37:03 [INFO]   Added new rule of name r_GEN_82
+08:37:03 [INFO]   R_81("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_2) :- R_86("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_2, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_2, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>) .
+08:37:03 [INFO] 83 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_82
+08:37:03 [INFO]   Added new rule of name r_GEN_83
+08:37:03 [INFO]   R_82(?X_5, ?X_6, ?X_3, ?X_1, ?X_4, ?X_6) :- R_3(?X_5, ?X_6, ?X_3, ?X_1, ?X_4, ?X_6) .
+08:37:03 [INFO] 84 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_83
+08:37:03 [INFO]   Assigned relation R_83 the artiy 6
+08:37:03 [INFO]   Added new rule of name r_GEN_84
+08:37:03 [INFO]   R_83(?X_5, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_6, ?X_2, ?X_6, ?X_4) :- R_11(?X_5, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_6, ?X_2, ?X_6, ?X_4) .
+08:37:03 [INFO] 85 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_84
+08:37:03 [INFO]   Added new rule of name r_GEN_85
+08:37:03 [INFO]   R_84(?X_5, ?X_2, ?X_3, ?X_6, ?X_1, ?X_3) :- R_55(?X_5, ?X_2, ?X_3), R_55(?X_6, ?X_1, ?X_3) .
+08:37:03 [INFO] 86 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_85
+08:37:03 [INFO]   Added new rule of name r_GEN_86
+08:37:03 [INFO]   R_85(?X_5, ?X_2, ?X_4, ?X_3, ?X_1) :- R_28(?X_5, ?X_2, ?X_4, ?X_5), R_28(?X_1, ?X_1, ?Y_1, ?X_3) .
+08:37:03 [INFO] 87 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_86
+08:37:03 [INFO]   Added new rule of name r_GEN_87
+08:37:03 [INFO]   R_86(?X_4, ?X_1, ?X_3, ?X_5, ?X_2, ?X_6) :- R_63(?X_4, ?X_1), R_63(?X_3, ?X_5), R_63(?X_2, ?X_6) .
+08:37:03 [INFO] 88 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_87
+08:37:03 [INFO]   Added new rule of name r_GEN_88
+08:37:03 [INFO]   R_87(?X_2, ?X_4, ?X_1, "phi-assign") :- R_89(?X_2, ?X_4, ?X_1, "phi-assign") .
+08:37:03 [INFO] 89 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_88
+08:37:03 [INFO]   Added new rule of name r_GEN_89
+08:37:03 [INFO]   R_88("phi-assign", ?X_6, ?X_1, ?X_2, ?X_4, ?X_5) :- R_78("phi-assign", ?X_6, ?X_1, ?X_2), R_78("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_5, ?X_5, ?X_4) .
+08:37:03 [INFO] 90 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_89
+08:37:03 [INFO]   Added new rule of name r_GEN_90
+08:37:03 [INFO]   R_89(?X_4, "phi-assign", ?X_1, ?X_2) :- R_11(?X_4, "phi-assign", ?X_1, ?X_2, ?X_1, "phi-assign") .
+08:37:03 [INFO] 91 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_90
+08:37:03 [INFO]   Added new rule of name r_GEN_91
+08:37:03 [INFO]   R_90("phi-assign", ?X_1, ?X_4, ?X_3) :- R_6("phi-assign", ?Y_1, ?X_4, ?X_3, ?X_1, ?Y_1) .
+08:37:03 [INFO] 92 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_91
+08:37:03 [INFO]   Added new rule of name r_GEN_92
+08:37:03 [INFO]   R_91(?X_3, ?X_5, ?X_4, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_6, ?X_6) :- R_21(?X_3, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_4, ?Y_2), R_21(?X_6, ?X_6, ?X_5, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>) .
+08:37:03 [INFO] 93 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_92
+08:37:03 [INFO]   Assigned relation R_92 the artiy 2
+08:37:03 [INFO]   Added new rule of name r_GEN_93
+08:37:03 [INFO]   R_92("phi-assign", ?X_2) :- R_37("phi-assign", ?X_2, ?Y_1, "phi-assign") .
+08:37:03 [INFO] 94 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_93
+08:37:03 [INFO]   Assigned relation R_93 the artiy 4
+08:37:03 [INFO]   Added new rule of name r_GEN_94
+08:37:03 [INFO]   R_93("phi-assign", ?X_3, ?X_1, ?X_3) :- R_90("phi-assign", ?X_3, ?X_1, ?X_3) .
+08:37:03 [INFO] 95 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_94
+08:37:03 [INFO]   Added new rule of name r_GEN_95
+08:37:03 [INFO]   R_94(?X_2, ?X_3, ?X_1) :- R_68(?X_2, ?X_3, ?X_1) .
+08:37:03 [INFO] 96 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_95
+08:37:03 [INFO]   Added new rule of name r_GEN_96
+08:37:03 [INFO]   R_95(?X_1, ?X_6, ?X_4, ?X_3, ?X_2, ?X_5) :- R_88(?X_1, ?X_6, ?X_4, ?X_3, ?X_2, ?X_5) .
+08:37:03 [INFO] 97 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_96
+08:37:03 [INFO]   Assigned relation R_96 the artiy 4
+08:37:03 [INFO]   Added new rule of name r_GEN_97
+08:37:03 [INFO]   R_96(?X_1, ?X_2, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_3) :- R_40(?X_1, ?X_2, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_1, ?Y_1, ?X_3) .
+08:37:03 [INFO] 98 / 98
+08:37:03 [INFO]   Generating new single body literal rule for R_97
+08:37:03 [INFO]   Added new rule of name r_GEN_98
+08:37:03 [INFO]   R_97("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_1, ?X_5, ?X_4, ?X_4, ?X_2) :- OperatorAt("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_1), OperatorAt(?X_5, ?X_4), OperatorAt(?X_4, ?X_2) .
+08:37:03 [INFO] 
+08:37:03 [INFO] Adding a outgoing relational edge for each relation other than R_OUT
+08:37:03 [INFO] 
+08:37:03 [INFO] 1 / 107
+08:37:03 [INFO]   Adding outgoing relational edge from AssignBinop for r_GEN_34
+08:37:03 [INFO]   Generated literal AssignBinop(?X_2, ?Y_1, ?X_3, ?X_3) for rule r_GEN_34
+08:37:03 [INFO] 2 / 107
+08:37:03 [INFO]   Adding outgoing relational edge from AssignLocal for r_GEN_59
+08:37:03 [INFO]   Generated literal AssignLocal(?X_1, ?X_1, ?X_4, "phi-assign", ?X_4) for rule r_GEN_59
+08:37:03 [INFO] 3 / 107
+08:37:03 [INFO]   Adding outgoing relational edge from AssignNumConstant for r_GEN_40
+08:37:03 [INFO]   Generated literal AssignNumConstant(?X_1, ?X_4, ?Z_5, ?X_2, ?X_3) for rule r_GEN_40
+08:37:03 [INFO] 4 / 107
+08:37:03 [INFO]   Adding outgoing relational edge from AssignOperFrom for r_GEN_89
+08:37:03 [INFO]   Generated literal AssignOperFrom(?Z_4, ?X_2, ?X_1) for rule r_GEN_89
+08:37:03 [INFO] 5 / 107
+08:37:03 [INFO]   Adding outgoing relational edge from AssignOperFromConstant for r_GEN_78
+08:37:03 [INFO]   Generated literal AssignOperFromConstant(?Z_1, ?X_3, ?Z_2) for rule r_GEN_78
+08:37:03 [INFO] 6 / 107
+08:37:03 [INFO]   Adding outgoing relational edge from AssignUnop for r_GEN_60
+08:37:03 [INFO]   Generated literal AssignUnop(?X_5, ?X_2, ?X_4, ?X_2) for rule r_GEN_60
+08:37:03 [INFO] 7 / 107
+08:37:03 [INFO]   Adding outgoing relational edge from ConstFolding for r_GEN_49
+08:37:03 [INFO]   Generated literal ConstFolding(?Y_1, ?X_1, "phi-assign", ?X_1) for rule r_GEN_49
+08:37:03 [INFO] 8 / 107
+08:37:03 [INFO]   Adding outgoing relational edge from IntegerConstant for r_GEN_38
+08:37:03 [INFO]   Generated literal ~IntegerConstant(?X_4, ?X_4, ?X_1) for rule r_GEN_38
+08:37:03 [INFO] 9 / 107
+08:37:03 [INFO]   Adding outgoing relational edge from OperatorAt for r_GEN_5
+08:37:03 [INFO]   Generated literal OperatorAt(?X_2, ?X_4) for rule r_GEN_5
+08:37:03 [INFO] 10 / 107
+08:37:03 [INFO]   Adding outgoing relational edge from false for r_GEN_18
+08:37:03 [INFO]   Generated literal false(?X_4) for rule r_GEN_18
+08:37:03 [INFO] 11 / 107
+08:37:03 [INFO]   Adding outgoing relational edge from R_1 for r_GEN_46
+08:37:03 [INFO]   Generated literal R_1("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, "phi-assign", "phi-assign", ?Z_1, "phi-assign", "phi-assign") for rule r_GEN_46
+08:37:03 [INFO] 12 / 107
+08:37:03 [INFO]   Adding outgoing relational edge from R_2 for r_GEN_69
+08:37:03 [INFO]   Generated literal ~R_2(?X_3, ?X_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_1, ?X_1, ?X_3) for rule r_GEN_69
+08:37:03 [INFO] 13 / 107
+08:37:03 [INFO]   Adding outgoing relational edge from R_3 for r_GEN_34
+08:37:03 [INFO]   Generated literal ~R_3(?X_2, ?X_3, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_3, ?Y_1, ?X_3) for rule r_GEN_34
+08:37:03 [INFO] 14 / 107
+08:37:03 [INFO]   Adding outgoing relational edge from R_4 for r_GEN_34
+08:37:03 [INFO]   Generated literal R_4(?X_2, ?Y_1, ?Y_1, ?Y_1, ?Z_3, ?X_3) for rule r_GEN_34
+08:37:03 [INFO] 15 / 107
+08:37:03 [INFO]   Adding outgoing relational edge from R_5 for r_GEN_3
+08:37:03 [INFO]   Generated literal R_5(?X_6, ?X_5, ?X_6) for rule r_GEN_3
+08:37:03 [INFO] 16 / 107
+08:37:03 [INFO]   Adding outgoing relational edge from R_6 for r_GEN_50
+08:37:03 [INFO]   Generated literal R_6(?Z_1, ?X_1, ?Y_1, "phi-assign", ?Y_1, ?Z_2) for rule r_GEN_50
+08:37:03 [INFO] 17 / 107
+08:37:03 [INFO]   Adding outgoing relational edge from R_7 for r_GEN_96
+08:37:03 [INFO]   Generated literal R_7("phi-assign", ?Z_2, ?X_1, ?X_4, ?X_6, ?X_4) for rule r_GEN_96
+08:37:03 [INFO] 18 / 107
+08:37:03 [INFO]   Adding outgoing relational edge from R_8 for r_GEN_78
+08:37:03 [INFO]   Generated literal R_8(?Z_1) for rule r_GEN_78
+08:37:03 [INFO] 19 / 107
+08:37:03 [INFO]   Adding outgoing relational edge from R_9 for r_GEN_34
+08:37:03 [INFO]   Generated literal R_9(?X_3, ?X_2, ?Z_8, ?Z_9, ?X_3) for rule r_GEN_34
+08:37:03 [INFO] 20 / 107
+08:37:03 [INFO]   Adding outgoing relational edge from R_10 for r_GEN_40
+08:37:03 [INFO]   Generated literal R_10(?X_3, ?Z_7, ?X_5, "phi-assign") for rule r_GEN_40
+08:37:03 [INFO] 21 / 107
+08:37:03 [INFO]   Adding outgoing relational edge from R_11 for r_GEN_92
+08:37:03 [INFO]   Generated literal ~R_11(?X_5, ?X_6, ?X_4, ?X_5, ?X_6, ?X_6) for rule r_GEN_92
+08:37:03 [INFO] 22 / 107
+08:37:03 [INFO]   Adding outgoing relational edge from R_12 for r_GEN_32
+08:37:03 [INFO]   Generated literal R_12(?X_3, ?X_4, ?X_4, ?X_1, ?X_1, ?X_4) for rule r_GEN_32
+08:37:03 [INFO] 23 / 107
+08:37:03 [INFO]   Adding outgoing relational edge from R_13 for r_GEN_76
+08:37:04 [INFO]   Generated literal R_13(?X_4, ?X_1, ?Z_1, ?X_4, ?X_2) for rule r_GEN_76
+08:37:04 [INFO] 24 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_14 for r_GEN_41
+08:37:04 [INFO]   Generated literal R_14(?Z_1, ?X_5, ?X_2, ?Z_4, ?X_1) for rule r_GEN_41
+08:37:04 [INFO] 25 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_15 for r_GEN_31
+08:37:04 [INFO]   Generated literal ~R_15(?X_2, ?X_2) for rule r_GEN_31
+08:37:04 [INFO] 26 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_16 for r_GEN_59
+08:37:04 [INFO]   Generated literal ~R_16(?X_4, ?X_4) for rule r_GEN_59
+08:37:04 [INFO] 27 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_17 for r_GEN_80
+08:37:04 [INFO]   Generated literal R_17(?X_1, ?X_4, ?X_6, ?X_6, ?X_2, ?X_5) for rule r_GEN_80
+08:37:04 [INFO] 28 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_18 for r_GEN_81
+08:37:04 [INFO]   Generated literal ~R_18(?X_3, ?X_3) for rule r_GEN_81
+08:37:04 [INFO] 29 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_19 for r_GEN_73
+08:37:04 [INFO]   Generated literal ~R_19(?X_1) for rule r_GEN_73
+08:37:04 [INFO] 30 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_20 for r_GEN_46
+08:37:04 [INFO]   Generated literal R_20("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?Z_2, ?Z_1, ?Z_1) for rule r_GEN_46
+08:37:04 [INFO] 31 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_21 for r_GEN_12
+08:37:04 [INFO]   Generated literal R_21(?X_4, ?X_2, ?X_3, ?X_3) for rule r_GEN_12
+08:37:04 [INFO] 32 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_22 for r_GEN_48
+08:37:04 [INFO]   Generated literal ~R_22(?X_1, ?Y_1) for rule r_GEN_48
+08:37:04 [INFO] 33 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_23 for r_GEN_43
+08:37:04 [INFO]   Generated literal R_23("phi-assign", ?X_5, ?X_2) for rule r_GEN_43
+08:37:04 [INFO] 34 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_24 for r_GEN_88
+08:37:04 [INFO]   Generated literal R_24(?X_2, ?X_4, ?Z_2, ?X_1) for rule r_GEN_88
+08:37:04 [INFO] 35 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_25 for r_GEN_52
+08:37:04 [INFO]   Generated literal ~R_25(?X_3, ?X_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_3, ?X_1, ?X_4) for rule r_GEN_52
+08:37:04 [INFO] 36 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_26 for r_GEN_57
+08:37:04 [INFO]   Generated literal R_26("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?Z_1) for rule r_GEN_57
+08:37:04 [INFO] 37 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_27 for r_GEN_27
+08:37:04 [INFO]   Generated literal ~R_27("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_1, ?Y_1, ?X_1, ?X_1) for rule r_GEN_27
+08:37:04 [INFO] 38 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_28 for r_GEN_86
+08:37:04 [INFO]   Generated literal ~R_28(?Y_1, ?X_5, ?X_4, ?X_2) for rule r_GEN_86
+08:37:04 [INFO] 39 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_29 for r_GEN_35
+08:37:04 [INFO]   Generated literal R_29("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_2, ?X_2, ?X_1) for rule r_GEN_35
+08:37:04 [INFO] 40 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_30 for r_GEN_19
+08:37:04 [INFO]   Generated literal R_30(?X_2, ?X_2, ?X_2) for rule r_GEN_19
+08:37:04 [INFO] 41 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_31 for r_GEN_51
+08:37:04 [INFO]   Generated literal R_31(?X_2, ?Z_2, ?X_1, ?Z_1) for rule r_GEN_51
+08:37:04 [INFO] 42 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_32 for r_GEN_11
+08:37:04 [INFO]   Generated literal R_32(?X_1, "phi-assign", ?X_4, ?Z_2, ?X_1) for rule r_GEN_11
+08:37:04 [INFO] 43 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_33 for r_GEN_64
+08:37:04 [INFO]   Generated literal R_33(?Z_3, ?X_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>) for rule r_GEN_64
+08:37:04 [INFO] 44 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_34 for r_GEN_71
+08:37:04 [INFO]   Generated literal R_34("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?Z_1) for rule r_GEN_71
+08:37:04 [INFO] 45 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_35 for r_GEN_74
+08:37:04 [INFO]   Generated literal ~R_35(?X_1) for rule r_GEN_74
+08:37:04 [INFO] 46 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_36 for r_GEN_62
+08:37:04 [INFO]   Generated literal R_36(?Z_1, "phi-assign", ?Y_1, ?X_1) for rule r_GEN_62
+08:37:04 [INFO] 47 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_37 for r_GEN_80
+08:37:04 [INFO]   Generated literal R_37(?X_1, ?Y_1, ?X_5, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>) for rule r_GEN_80
+08:37:04 [INFO] 48 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_38 for r_GEN_28
+08:37:04 [INFO]   Generated literal R_38(?X_1, "phi-assign", ?X_5, ?X_1, ?X_2, ?Z_2) for rule r_GEN_28
+08:37:04 [INFO] 49 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_39 for r_GEN_6
+08:37:04 [INFO]   Generated literal R_39(?Z_2, ?X_1, ?X_1, ?Z_1, ?X_3, ?X_3) for rule r_GEN_6
+08:37:04 [INFO] 50 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_40 for r_GEN_35
+08:37:04 [INFO]   Generated literal R_40(?X_1, ?X_1, ?X_2, ?Z_2, ?Z_3, "phi-assign") for rule r_GEN_35
+08:37:04 [INFO] 51 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_41 for r_GEN_95
+08:37:04 [INFO]   Generated literal R_41(?X_1, ?X_2, ?X_3, ?Z_2, ?X_2, ?Z_1) for rule r_GEN_95
+08:37:04 [INFO] 52 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_42 for r_GEN_10
+08:37:04 [INFO]   Generated literal ~R_42(?X_5, ?X_2, ?X_5, ?X_4, "phi-assign", ?X_4) for rule r_GEN_10
+08:37:04 [INFO] 53 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_43 for r_GEN_23
+08:37:04 [INFO]   Generated literal R_43(?Z_1, ?X_1, ?X_1, "phi-assign", "phi-assign", ?X_1) for rule r_GEN_23
+08:37:04 [INFO] 54 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_44 for r_GEN_53
+08:37:04 [INFO]   Generated literal R_44(?X_2, ?X_4, ?Z_1, ?X_6, ?X_5, ?X_1) for rule r_GEN_53
+08:37:04 [INFO] 55 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_45 for r_GEN_72
+08:37:04 [INFO]   Generated literal ~R_45(?X_1) for rule r_GEN_72
+08:37:04 [INFO] 56 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_46 for r_GEN_21
+08:37:04 [INFO]   Generated literal R_46(?Z_2, ?X_1, ?Z_1) for rule r_GEN_21
+08:37:04 [INFO] 57 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_47 for r_GEN_35
+08:37:04 [INFO]   Generated literal R_47(?Z_3, ?X_1, ?X_1) for rule r_GEN_35
+08:37:04 [INFO] 58 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_48 for r_GEN_52
+08:37:04 [INFO]   Generated literal R_48(?X_1, ?Z_1, ?X_4) for rule r_GEN_52
+08:37:04 [INFO] 59 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_49 for r_GEN_53
+08:37:04 [INFO]   Generated literal R_49(?X_5) for rule r_GEN_53
+08:37:04 [INFO] 60 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_50 for r_GEN_3
+08:37:04 [INFO]   Generated literal R_50(?Z_4, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_6, ?X_1) for rule r_GEN_3
+08:37:04 [INFO] 61 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_51 for r_GEN_15
+08:37:04 [INFO]   Generated literal R_51(?X_1, ?X_1, ?X_4, ?X_3, ?X_4) for rule r_GEN_15
+08:37:04 [INFO] 62 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_52 for r_GEN_11
+08:37:04 [INFO]   Generated literal ~R_52(?X_2, ?X_1, ?X_1, ?Z_2, ?X_2, ?X_4) for rule r_GEN_11
+08:37:04 [INFO] 63 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_53 for r_GEN_22
+08:37:04 [INFO]   Generated literal R_53(?X_4) for rule r_GEN_22
+08:37:04 [INFO] 64 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_54 for r_GEN_74
+08:37:04 [INFO]   Generated literal R_54(?Z_1, ?X_1) for rule r_GEN_74
+08:37:04 [INFO] 65 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_55 for r_GEN_29
+08:37:04 [INFO]   Generated literal R_55(?Z_1, ?X_1, ?X_1) for rule r_GEN_29
+08:37:04 [INFO] 66 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_56 for r_GEN_6
+08:37:04 [INFO]   Generated literal R_56(?Z_1) for rule r_GEN_6
+08:37:04 [INFO] 67 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_57 for r_GEN_44
+08:37:04 [INFO]   Generated literal ~R_57(?X_1, ?X_5, ?X_5, ?X_4) for rule r_GEN_44
+08:37:04 [INFO] 68 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_58 for r_GEN_38
+08:37:04 [INFO]   Generated literal R_58(?Z_2, ?X_4, ?X_3, ?Z_3) for rule r_GEN_38
+08:37:04 [INFO] 69 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_59 for r_GEN_94
+08:37:04 [INFO]   Generated literal ~R_59(?X_1, ?X_3, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_3, ?X_3, ?X_3) for rule r_GEN_94
+08:37:04 [INFO] 70 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_60 for r_GEN_29
+08:37:04 [INFO]   Generated literal R_60(?X_1) for rule r_GEN_29
+08:37:04 [INFO] 71 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_61 for r_GEN_60
+08:37:04 [INFO]   Generated literal R_61(?X_2) for rule r_GEN_60
+08:37:04 [INFO] 72 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_62 for r_GEN_42
+08:37:04 [INFO]   Generated literal R_62(?X_2, ?Z_2) for rule r_GEN_42
+08:37:04 [INFO] 73 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_63 for r_GEN_31
+08:37:04 [INFO]   Generated literal R_63("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?Z_1) for rule r_GEN_31
+08:37:04 [INFO] 74 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_64 for r_GEN_66
+08:37:04 [INFO]   Generated literal R_64(?Z_1, ?X_1, ?X_2, ?X_5) for rule r_GEN_66
+08:37:04 [INFO] 75 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_65 for r_GEN_20
+08:37:04 [INFO]   Generated literal R_65(?X_1, ?X_1, "phi-assign", "phi-assign", ?Z_1, ?X_1) for rule r_GEN_20
+08:37:04 [INFO] 76 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_66 for r_GEN_47
+08:37:04 [INFO]   Generated literal R_66(?X_2, ?X_2, ?X_3, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>) for rule r_GEN_47
+08:37:04 [INFO] 77 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_67 for r_GEN_46
+08:37:04 [INFO]   Generated literal R_67(?Z_1, ?Z_2, ?Z_1, ?Z_3) for rule r_GEN_46
+08:37:04 [INFO] 78 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_68 for r_GEN_74
+08:37:04 [INFO]   Generated literal R_68(?Z_1, ?X_1, ?X_1) for rule r_GEN_74
+08:37:04 [INFO] 79 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_69 for r_GEN_94
+08:37:04 [INFO]   Generated literal R_69(?X_3, "phi-assign", ?Z_3, ?X_3) for rule r_GEN_94
+08:37:04 [INFO] 80 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_70 for r_GEN_78
+08:37:04 [INFO]   Generated literal R_70(?X_3) for rule r_GEN_78
+08:37:04 [INFO] 81 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_71 for r_GEN_82
+08:37:04 [INFO]   Generated literal ~R_71(?X_2) for rule r_GEN_82
+08:37:04 [INFO] 82 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_72 for r_GEN_88
+08:37:04 [INFO]   Generated literal ~R_72(?X_2, ?X_2) for rule r_GEN_88
+08:37:04 [INFO] 83 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_73 for r_GEN_83
+08:37:04 [INFO]   Generated literal R_73(?X_6, ?X_6) for rule r_GEN_83
+08:37:04 [INFO] 84 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_74 for r_GEN_44
+08:37:04 [INFO]   Generated literal ~R_74(?X_3, ?X_1) for rule r_GEN_44
+08:37:04 [INFO] 85 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_75 for r_GEN_87
+08:37:04 [INFO]   Generated literal ~R_75("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_6, ?X_1, ?X_2) for rule r_GEN_87
+08:37:04 [INFO] 86 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_76 for r_GEN_69
+08:37:04 [INFO]   Generated literal R_76(?X_1, ?Z_2, ?X_1, ?Z_3, "phi-assign") for rule r_GEN_69
+08:37:04 [INFO] 87 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_77 for r_GEN_6
+08:37:04 [INFO]   Generated literal ~R_77(?Z_2, ?Z_2, ?Z_1) for rule r_GEN_6
+08:37:04 [INFO] 88 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_78 for r_GEN_88
+08:37:04 [INFO]   Generated literal R_78(?Z_4, ?X_2, ?X_4, ?Z_5) for rule r_GEN_88
+08:37:04 [INFO] 89 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_79 for r_GEN_69
+08:37:04 [INFO]   Generated literal R_79(?X_1, ?X_3, ?Z_1, ?Z_5, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?Z_2) for rule r_GEN_69
+08:37:04 [INFO] 90 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_80 for r_GEN_71
+08:37:04 [INFO]   Generated literal R_80("phi-assign", ?Z_2, ?Z_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?Z_1) for rule r_GEN_71
+08:37:04 [INFO] 91 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_81 for r_GEN_94
+08:37:04 [INFO]   Generated literal R_81(?X_1, ?X_3) for rule r_GEN_94
+08:37:04 [INFO] 92 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_82 for r_GEN_77
+08:37:04 [INFO]   Generated literal R_82(?X_4, ?X_4, ?X_4, ?X_3, ?X_3, ?X_4) for rule r_GEN_77
+08:37:04 [INFO] 93 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_83 for r_GEN_75
+08:37:04 [INFO]   Generated literal R_83(?X_2, ?Z_2, ?X_2, ?Z_3, ?Y_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>) for rule r_GEN_75
+08:37:04 [INFO] 94 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_84 for r_GEN_61
+08:37:04 [INFO]   Generated literal R_84(?X_1, ?X_1, ?X_1, ?Z_2, ?Z_1, ?X_1) for rule r_GEN_61
+08:37:04 [INFO] 95 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_85 for r_GEN_95
+08:37:04 [INFO]   Generated literal R_85(?X_2, ?X_1, "phi-assign", ?Z_3, ?X_3) for rule r_GEN_95
+08:37:04 [INFO] 96 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_86 for r_GEN_33
+08:37:04 [INFO]   Generated literal R_86(?X_1, ?X_4, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_3, ?Z_2, ?X_4) for rule r_GEN_33
+08:37:04 [INFO] 97 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_87 for r_GEN_32
+08:37:04 [INFO]   Generated literal R_87(?X_1, ?Z_4, ?Z_5, ?Z_6) for rule r_GEN_32
+08:37:04 [INFO] 98 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_88 for r_GEN_69
+08:37:04 [INFO]   Generated literal R_88(?X_3, ?X_1, ?Z_2, ?Z_7, ?Z_8, ?X_1) for rule r_GEN_69
+08:37:04 [INFO] 99 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_89 for r_GEN_55
+08:37:04 [INFO]   Generated literal R_89(?Z_2, ?X_2, ?X_2, ?X_2) for rule r_GEN_55
+08:37:04 [INFO] 100 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_90 for r_GEN_92
+08:37:04 [INFO]   Generated literal R_90(?Z_6, ?Z_2, ?X_4, ?X_5) for rule r_GEN_92
+08:37:04 [INFO] 101 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_91 for r_GEN_3
+08:37:04 [INFO]   Generated literal R_91(?X_5, ?Z_3, ?X_1, ?X_6, ?X_1, ?Z_8) for rule r_GEN_3
+08:37:04 [INFO] 102 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_92 for r_GEN_69
+08:37:04 [INFO]   Generated literal R_92(?Z_15, ?X_1) for rule r_GEN_69
+08:37:04 [INFO] 103 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_93 for r_GEN_97
+08:37:04 [INFO]   Generated literal ~R_93(?Y_1, ?X_2, ?X_1, ?X_3) for rule r_GEN_97
+08:37:04 [INFO] 104 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_94 for r_GEN_62
+08:37:04 [INFO]   Generated literal ~R_94(?X_1, "phi-assign", ?Z_1) for rule r_GEN_62
+08:37:04 [INFO] 105 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_95 for r_GEN_61
+08:37:04 [INFO]   Generated literal ~R_95(?X_1, ?X_1, ?X_1, ?X_1, ?X_1, ?X_1) for rule r_GEN_61
+08:37:04 [INFO] 106 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_96 for r_GEN_97
+08:37:04 [INFO]   Generated literal R_96(?X_1, ?X_1, ?X_3, ?X_3) for rule r_GEN_97
+08:37:04 [INFO] 107 / 107
+08:37:04 [INFO]   Adding outgoing relational edge from R_97 for r_GEN_68
+08:37:04 [INFO]   Generated literal R_97(?X_2, ?Z_2, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_2, ?X_2, ?X_3) for rule r_GEN_68
+08:37:04 [INFO] 
+08:37:04 [INFO] Adding gen. size facts
+08:37:04 [INFO] 
+08:37:04 [INFO] 1 / 98
+08:37:04 [INFO]   II Add Fact Node and Edge
+08:37:04 [INFO]   Added new fact R_83("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, c_1, c_2).
+08:37:04 [INFO] 2 / 98
+08:37:04 [INFO]   II Add Fact Node and Edge
+08:37:04 [INFO]   Added new fact R_33(c_3, 5942805139002263082, c_2).
+08:37:04 [INFO] 3 / 98
+08:37:04 [INFO]   II Add Fact Node and Edge
+08:37:04 [INFO]   Added new fact R_36(5942805139002263082, "phi-assign", c_4, c_4).
+08:37:04 [INFO] 4 / 98
+08:37:04 [INFO]   II Add Fact Node and Edge
+08:37:04 [INFO]   Added new fact R_23("str_1", "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, 13444824233138637087).
+08:37:04 [INFO] 5 / 98
+08:37:04 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_55(c_5, "phi-assign", 5942805139002263082).
+08:37:05 [INFO] 6 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_45("str_2").
+08:37:05 [INFO] 7 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_96(c_6, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, c_7, c_7).
+08:37:05 [INFO] 8 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_2(c_4, c_5, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, c_5, "str_2", "phi-assign").
+08:37:05 [INFO] 9 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_61(c_5).
+08:37:05 [INFO] 10 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_12(c_8, c_5, 13444824233138637087, "str_3", c_8, c_7).
+08:37:05 [INFO] 11 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_17(c_9, c_7, 1381492320630534425, "str_4", 8269053689872236255, "phi-assign").
+08:37:05 [INFO] 12 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_77(1381492320630534425, 12105786810131060953, c_10).
+08:37:05 [INFO] 13 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_46(c_6, c_1, c_11).
+08:37:05 [INFO] 14 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_53("str_5").
+08:37:05 [INFO] 15 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_OUT("str_6", "str_7").
+08:37:05 [INFO] 16 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_88(c_12, c_8, "str_1", "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, c_4, 6508105869388665387).
+08:37:05 [INFO] 17 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_7(c_13, "str_8", c_13, c_9, 279875226020636911, c_14).
+08:37:05 [INFO] 18 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_88(12105786810131060953, "str_9", c_15, "str_10", c_16, "str_7").
+08:37:05 [INFO] 19 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_43(c_17, c_18, c_19, "str_11", c_20, c_16).
+08:37:05 [INFO] 20 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_84("str_12", "str_13", "str_4", c_12, "str_6", 2253707289063559652).
+08:37:05 [INFO] 21 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_51(5942805139002263082, c_1, c_21, c_14, c_13).
+08:37:05 [INFO] 22 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_42("str_14", "str_9", c_22, 5942805139002263082, "str_15", 1417021445912141129).
+08:37:05 [INFO] 23 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_65(c_4, "str_2", c_23, c_22, "str_15", c_6).
+08:37:05 [INFO] 24 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_81(c_24, 11645952619562425315).
+08:37:05 [INFO] 25 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_91(c_9, 5942805139002263082, "str_16", c_25, c_26, c_15).
+08:37:05 [INFO] 26 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_15("str_17", c_22).
+08:37:05 [INFO] 27 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_12("str_18", "str_19", "str_20", 11645952619562425315, c_27, c_28).
+08:37:05 [INFO] 28 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_48("str_21", c_29, 13817837602211878408).
+08:37:05 [INFO] 29 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_57(c_24, "str_22", 10340761626893837032, c_19).
+08:37:05 [INFO] 30 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_56(4056967731917836724).
+08:37:05 [INFO] 31 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_22("str_23", c_5).
+08:37:05 [INFO] 32 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_22("str_12", "str_12").
+08:37:05 [INFO] 33 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_14(c_9, 13556976538723263706, c_17, c_11, c_30).
+08:37:05 [INFO] 34 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_6(c_31, "str_17", "str_18", c_1, c_32, c_33).
+08:37:05 [INFO] 35 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_33(c_34, c_35, 4056967731917836724).
+08:37:05 [INFO] 36 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_37("str_12", c_1, c_36, c_19).
+08:37:05 [INFO] 37 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_49(4056967731917836724).
+08:37:05 [INFO] 38 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_66(c_37, "str_6", 100477327729202166, "str_24").
+08:37:05 [INFO] 39 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_61(4056967731917836724).
+08:37:05 [INFO] 40 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_4(c_38, c_16, c_13, c_39, 11180809196014188203, c_40).
+08:37:05 [INFO] 41 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_93(c_3, c_41, 5942805139002263082, c_36).
+08:37:05 [INFO] 42 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_12(c_30, c_42, c_1, 13556976538723263706, c_2, c_24).
+08:37:05 [INFO] 43 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_18(2542982394981499277, c_30).
+08:37:05 [INFO] 44 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_34(c_43, c_11).
+08:37:05 [INFO] 45 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_27(1417021445912141129, "str_21", "str_25", c_44, "str_15").
+08:37:05 [INFO] 46 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_36("str_26", c_11, c_25, c_45).
+08:37:05 [INFO] 47 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_18(16727178631848027189, c_17).
+08:37:05 [INFO] 48 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_43(c_22, 14149330880740896222, c_38, c_46, c_47, 12003785719978257311).
+08:37:05 [INFO] 49 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_53(c_40).
+08:37:05 [INFO] 50 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_59(c_48, 16751331940190899589, c_20, c_27, 9300315840778896951, c_1).
+08:37:05 [INFO] 51 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_51(c_18, 13444824233138637087, c_49, 9383065464051971994, c_50).
+08:37:05 [INFO] 52 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_85(c_51, c_52, c_32, 13556976538723263706, 1417021445912141129).
+08:37:05 [INFO] 53 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_97("str_27", c_9, "str_28", "str_5", c_31, "str_7").
+08:37:05 [INFO] 54 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_14("str_24", "str_29", "phi-assign", c_53, c_54).
+08:37:05 [INFO] 55 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_1("str_17", 8965633648347159679, 6074931638769194368, 9891681522566679016, "str_21", c_37).
+08:37:05 [INFO] 56 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_87(c_55, c_49, 2236319695254678246, "str_6").
+08:37:05 [INFO] 57 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_97(c_56, "str_30", "str_31", c_57, "str_32", "str_33").
+08:37:05 [INFO] 58 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_56(1777483525323208129).
+08:37:05 [INFO] 59 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_94("str_28", c_23, 1417021445912141129).
+08:37:05 [INFO] 60 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_93(c_58, c_59, 9891681522566679016, c_60).
+08:37:05 [INFO] 61 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_64(c_61, "str_22", c_62, c_63).
+08:37:05 [INFO] 62 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_28(13817837602211878408, "str_34", c_64, c_18).
+08:37:05 [INFO] 63 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_56("str_35").
+08:37:05 [INFO] 64 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_96(c_65, c_2, c_66, c_67).
+08:37:05 [INFO] 65 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_79("str_24", c_68, c_69, 5942805139002263082, "str_36", "str_37").
+08:37:05 [INFO] 66 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_86(c_5, 15101694986567637164, 15101694986567637164, c_1, c_70, "str_28").
+08:37:05 [INFO] 67 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_85(c_23, c_71, c_72, 14718835325032462823, c_63).
+08:37:05 [INFO] 68 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_84(c_73, 11180809196014188203, c_74, c_36, "str_29", c_25).
+08:37:05 [INFO] 69 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_81("str_3", 8269053689872236255).
+08:37:05 [INFO] 70 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_13("str_31", c_75, "str_19", c_76, "str_38").
+08:37:05 [INFO] 71 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_57(9058569955803202785, c_77, "str_32", c_13).
+08:37:05 [INFO] 72 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_35(c_78).
+08:37:05 [INFO] 73 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_42(2236319695254678246, c_79, c_22, 14149330880740896222, "str_21", "str_39").
+08:37:05 [INFO] 74 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_36(c_33, "str_17", "str_5", "str_29").
+08:37:05 [INFO] 75 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_64(c_80, c_81, c_63, c_82).
+08:37:05 [INFO] 76 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_80(c_16, 4718859419716385302, 8269053689872236255, 8030878857575358840, c_83).
+08:37:05 [INFO] 77 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_54(c_84, c_22).
+08:37:05 [INFO] 78 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_39("str_40", 13920061547290709729, c_85, 7389316646152527174, 12722506931458053469, 3835168578103929795).
+08:37:05 [INFO] 79 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_45(c_7).
+08:37:05 [INFO] 80 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_93(1777483525323208129, "str_41", 1777483525323208129, "str_20").
+08:37:05 [INFO] 81 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_50(c_82, "str_42", c_86, "str_36").
+08:37:05 [INFO] 82 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_78(c_82, c_69, "str_43", "str_44").
+08:37:05 [INFO] 83 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_16("str_22", c_21).
+08:37:05 [INFO] 84 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_40("str_45", 7389316646152527174, c_87, c_88, c_6, c_59).
+08:37:05 [INFO] 85 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_39(c_89, 9300315840778896951, 15934856814343582054, c_46, 16433237192340179609, "str_18").
+08:37:05 [INFO] 86 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_95(c_90, "str_46", 12722506931458053469, "str_47", "str_43", c_80).
+08:37:05 [INFO] 87 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_43(c_35, "str_48", c_73, "str_49", c_91, c_21).
+08:37:05 [INFO] 88 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_11(c_48, c_30, c_92, c_93, c_73, c_10).
+08:37:05 [INFO] 89 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_57("str_43", "str_17", "str_47", 13556976538723263706).
+08:37:05 [INFO] 90 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_20("str_50", c_16, "str_51", c_94).
+08:37:05 [INFO] 91 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_81(c_95, "str_52").
+08:37:05 [INFO] 92 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_95(c_40, c_92, c_96, "str_15", "str_38", "str_53").
+08:37:05 [INFO] 93 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_20(3835168578103929795, c_97, "str_54", "str_22").
+08:37:05 [INFO] 94 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_12("str_2", c_98, c_99, 9058569955803202785, c_100, 2616821950877740346).
+08:37:05 [INFO] 95 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_7("false"^^<http://www.w3.org/2001/XMLSchema#boolean>, c_34, 18175317882156791988, c_101, "str_39", c_67).
+08:37:05 [INFO] 96 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_82(c_102, 3133856124367087420, "str_5", c_103, 13920061547290709729, c_104).
+08:37:05 [INFO] 97 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_1("str_55", 1840774382888635688, c_63, "str_56", "str_57", 279875226020636911).
+08:37:05 [INFO] 98 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_1(c_105, c_53, c_61, "str_53", "str_58", c_106).
+08:37:05 [INFO] 
+08:37:05 [INFO] ----------------------------------------------
+08:37:05 [INFO] ----------- Program Generation Done ----------
+08:37:05 [INFO] ----------------------------------------------
+08:37:05 [INFO] 
+08:37:05 [INFO] ----------- Generated ADG Summary: -----------
+08:37:05 [INFO] ADG Fact Nodes:                  98
+08:37:05 [INFO] ADG Relational Nodes:            108
+08:37:05 [INFO] ADG Fact Edges:                  98
+08:37:05 [INFO] ADG Relational Edges:            251
+08:37:05 [INFO] Number of inv. Strata:           11
+08:37:05 [INFO] 
+08:37:05 [INFO] Nodes with None Ancestry:        106
+08:37:05 [INFO] Nodes with Positive Ancestry:    2
+08:37:05 [INFO] Nodes with Negative Ancestry:    0
+08:37:05 [INFO] Nodes with Unknown Ancestry:     0
+08:37:05 [INFO] 
+08:37:05 [INFO] Next rule name would be:         r_EQU_99
+08:37:05 [INFO] Next predicate name would be:    R_98
+08:37:05 [INFO] Next constant name would be:     c_107
+08:37:05 [INFO] Next string would be:            "str_59"
+08:37:05 [INFO] 
+08:37:05 [INFO] Output predicate:                R_OUT
+08:37:05 [INFO] Generated rule count:            98
+08:37:05 [INFO] Rule count:                      116
+08:37:05 [INFO] Average rel. arity:              3.8796296296296298
+08:37:05 [INFO] Arity calc. may be inaccurate if arity > f64
+08:37:05 [INFO] ----------------------------------------------
+08:37:05 [INFO] 
+08:37:05 [INFO] ------ Performed Gen. Transformations: -------
+08:37:05 [INFO]  #      Type
+08:37:05 [INFO]  98      Generate New Rule with Probably Single Lit
+08:37:05 [INFO]  107      Generating an Outgoing Relational Edge
+08:37:05 [INFO]  97      I     Add Relational Node
+08:37:05 [INFO]  98      II    Add Fact Node and Edge
+08:37:05 [INFO] ----------------------------------------------
+08:37:05 [INFO] 
+08:37:05 [INFO] Storing input ADG and input program
+08:37:05 [INFO] 
+08:37:05 [INFO] ----------------------------------------------
+08:37:05 [INFO] --------- Beginning Transformations ----------
+08:37:05 [INFO] --------  Oracle: EQU    Number: 98
+08:37:05 [INFO] ----------------------------------------------
+08:37:05 [INFO] 1 / 98
+08:37:05 [INFO]   IV Add Relational Edge - New Literal
+08:37:05 [INFO]   Generated literal ~R_21("str_58", ?X_4, ?X_6, ?X_5) for rule r_GEN_8
+08:37:05 [INFO] 2 / 98
+08:37:05 [INFO]   III Add Relational edges - New Rule
+08:37:05 [INFO]   Added new rule of name r_EQU_101
+08:37:05 [INFO]   R_1(?X_6, ?X_5, ?X_2, ?X_3, c_94, ?X_2) :- R_56(?X_6), R_37(?X_5, ?X_2, ?X_3, c_94), R_56(?X_2) .
+08:37:05 [INFO] 3 / 98
+08:37:05 [INFO]   IV Add Relational Edge - New Literal
+08:37:05 [INFO]   Generated literal ~R_51(?Y_1, ?X_1, ?X_4, ?X_4, ?X_1) for rule r_GEN_86
+08:37:05 [INFO] 4 / 98
+08:37:05 [INFO]   I Add Relational Node
+08:37:05 [INFO]   Added new relation R_100
+08:37:05 [INFO] 5 / 98
+08:37:05 [INFO]   XI Add Contradictory Rule
+08:37:05 [INFO]   Added new contradictory rule of name r_EQU_102
+08:37:05 [INFO]   R_62(?X_2, ?X_1) :- R_27(c_81, ?X_1, ?X_2, ?X_2, ?X_2), ~R_27(c_81, ?X_1, ?X_2, ?X_2, ?X_2) .
+08:37:05 [INFO] 6 / 98
+08:37:05 [INFO]   Xa Remove Relational Node - Rule Variant
+08:37:05 [INFO]   Removing relational node R_24
+08:37:05 [INFO]   Removing the Rule of the name r_GEN_25
+08:37:05 [INFO]   Removing the Rule of the name r_GEN_48
+08:37:05 [INFO]   Removing the Rule of the name r_GEN_88
+08:37:05 [INFO]   Removing at least 7 relational edges.
+08:37:05 [INFO] 7 / 98
+08:37:05 [INFO]   V Remove Relational Edges - Whole Rule
+08:37:05 [INFO]   Removing the Rule of the name r_EQU_102
+08:37:05 [INFO] 8 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_42("str_61", 2236319695254678246, 14363113177929416155, 542063951651030911, c_84, 7389316646152527174).
+08:37:05 [INFO] 9 / 98
+08:37:05 [INFO]   Xa Remove Relational Node - Rule Variant
+08:37:05 [INFO]   Removing relational node R_65
+08:37:05 [INFO]   Removing the Rule of the name r_GEN_18
+08:37:05 [INFO]   Removing the Rule of the name r_GEN_66
+08:37:05 [INFO]   Removing the Rule of the name r_GEN_20
+08:37:05 [INFO]   Removing at least 7 relational edges.
+08:37:05 [INFO] 10 / 98
+08:37:05 [INFO]   III Add Relational edges - New Rule
+08:37:05 [INFO]   Assigned relation R_100 the artiy 4
+08:37:05 [INFO]   Added new rule of name r_EQU_103
+08:37:05 [INFO]   R_18(?X_1, 3133856124367087420) :- R_100(?Y_1, 8269053689872236255, 3133856124367087420, ?X_1), R_55(?Y_1, ?Y_1, ?X_1), R_42(3133856124367087420, ?X_1, 3133856124367087420, 8269053689872236255, 3133856124367087420, ?X_1), R_21(?Y_1, 8269053689872236255, ?X_1, 8269053689872236255), R_14(?Y_1, ?Y_1, 8269053689872236255, ?X_1, 8269053689872236255), R_23(?X_1, 8269053689872236255, 8269053689872236255), ~R_74(?Y_1, ?Y_1), ~R_7(?X_1, 3133856124367087420, ?X_1, 3133856124367087420, ?Y_1, ?X_1), ~R_78(8269053689872236255, 8269053689872236255, 8269053689872236255, 3133856124367087420) .
+08:37:05 [INFO] 11 / 98
+08:37:05 [INFO]   I Add Relational Node
+08:37:05 [INFO]   Added new relation R_101
+08:37:05 [INFO] 12 / 98
+08:37:05 [INFO]   V Remove Relational Edges - Whole Rule
+08:37:05 [INFO]   Removing the Rule of the name r_EQU_103
+08:37:05 [INFO] 13 / 98
+08:37:05 [INFO]   I Add Relational Node
+08:37:05 [INFO]   Added new relation R_102
+08:37:05 [INFO] 14 / 98
+08:37:05 [INFO]   XI Add Contradictory Rule
+08:37:05 [INFO]   Added new contradictory rule of name r_EQU_104
+08:37:05 [INFO]   R_19(c_76) :- R_42("str_31", c_76, c_76, ?Y_1, "str_31", c_76), ~R_42("str_31", c_76, c_76, ?Y_1, "str_31", c_76) .
+08:37:05 [INFO] 15 / 98
+08:37:05 [INFO]   VIII Modify Rule - Remove Equality
+08:37:05 [INFO]   Replaced a random number of var Z_2 with var Z_2_new_1 in the rule r_GEN_69
+08:37:05 [INFO] 16 / 98
+08:37:05 [INFO]   Xa Remove Relational Node - Rule Variant
+08:37:05 [INFO]   Removing relational node R_4
+08:37:05 [INFO]   Removing the Rule of the name r_GEN_5
+08:37:05 [INFO]   Removing the Rule of the name r_GEN_34
+08:37:05 [INFO]   Removing at least 7 relational edges.
+08:37:05 [INFO] 17 / 98
+08:37:05 [INFO]   III Add Relational edges - New Rule
+08:37:05 [INFO]   Added new rule of name r_EQU_105
+08:37:05 [INFO]   R_96(c_105, ?X_3, ?X_2, ?X_1) :- AssignBinop(c_105, ?X_2, ?Y_1, ?X_1), R_5(?X_2, ?X_3, c_105), ~R_87(?X_2, c_105, ?X_3, ?Y_1), ~R_52(?X_2, c_105, c_105, c_105, ?X_1, c_105), ~R_84(?X_2, ?X_1, "str_61", ?X_1, ?Y_1, ?X_3), ~R_17(c_105, ?Y_1, ?X_2, c_105, ?X_3, ?X_2) .
+08:37:05 [INFO] 18 / 98
+08:37:05 [INFO]   VII Modify Rule - Add Equality
+08:37:05 [INFO]   Replaced var ?X_4 with var ?X_2 in the rule r_GEN_21
+08:37:05 [INFO] 19 / 98
+08:37:05 [INFO]   Xa Remove Relational Node - Rule Variant
+08:37:05 [INFO]   Removing relational node R_39
+08:37:05 [INFO]   Removing the Rule of the name r_GEN_40
+08:37:05 [INFO]   Removing the Rule of the name r_GEN_6
+08:37:05 [INFO]   Removing at least 8 relational edges.
+08:37:05 [INFO] 20 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_68("str_62", "str_61", 10416720445451757249).
+08:37:05 [INFO] 21 / 98
+08:37:05 [INFO]   I Add Relational Node
+08:37:05 [INFO]   Added new relation R_103
+08:37:05 [INFO] 22 / 98
+08:37:05 [INFO]   III Add Relational edges - New Rule
+08:37:05 [INFO]   Added new rule of name r_EQU_106
+08:37:05 [INFO]   R_85(11180809196014188203, ?X_4, ?X_3, ?X_1, ?X_5) :- R_OUT(11180809196014188203, ?X_4), OperatorAt(?X_3, ?X_1), R_OUT(?X_5, c_88), ~R_97(c_88, ?X_1, ?X_4, ?X_4, c_88, ?X_1), ~R_88(?X_1, ?X_3, "str_45", ?X_1, 11180809196014188203, 11180809196014188203) .
+08:37:05 [INFO] 23 / 98
+08:37:05 [INFO]   VIII Modify Rule - Remove Equality
+08:37:05 [INFO]   Replaced a random number of var X_2 with var X_2_new_1 in the rule r_GEN_19
+08:37:05 [INFO] 24 / 98
+08:37:05 [INFO]   VIII Modify Rule - Remove Equality
+08:37:05 [INFO]   Replaced a random number of var X_1 with var X_1_new_1 in the rule r_GEN_59
+08:37:05 [INFO] 25 / 98
+08:37:05 [INFO]   XI Add Contradictory Rule
+08:37:05 [INFO]   Added new contradictory rule of name r_EQU_107
+08:37:05 [INFO]   R_5(?X_3, c_25, ?X_1) :- R_19(?X_3), R_19(c_25), R_19(?X_1), ~R_19(?X_3) .
+08:37:05 [INFO] 26 / 98
+08:37:05 [INFO]   VII Modify Rule - Add Equality
+08:37:05 [INFO]   Replaced var ?Y_2 with var ?X_2 in the rule r_GEN_80
+08:37:05 [INFO] 27 / 98
+08:37:05 [INFO]   VIII Modify Rule - Remove Equality
+08:37:05 [INFO]   Replaced a random number of var X_6 with var X_6_new_1 in the rule r_GEN_84
+08:37:05 [INFO] 28 / 98
+08:37:05 [INFO]   III Add Relational edges - New Rule
+08:37:05 [INFO]   Assigned relation R_100 the artiy 2
+08:37:05 [INFO]   Added new rule of name r_EQU_108
+08:37:05 [INFO]   R_50(?X_4, ?X_2, ?X_3, c_105) :- R_20(?Y_1, ?X_4, ?X_3, ?Y_1), R_46(c_105, ?X_4, ?X_2), R_53(?X_3), R_44(?X_4, c_105, ?X_3, ?X_4, ?X_3, ?Y_1), R_58(c_105, ?X_2, ?X_2, ?X_3), ~R_70(?X_4), ~R_100(c_105, ?X_3), ~R_75(c_105, ?X_3, ?X_4, ?X_3) .
+08:37:05 [INFO] 29 / 98
+08:37:05 [INFO]   XI Add Contradictory Rule
+08:37:05 [INFO]   Added new contradictory rule of name r_EQU_109
+08:37:05 [INFO]   R_76(?X_4, ?X_3, 13444824233138637087, ?X_1, ?X_5) :- R_26(?X_4, ?X_3), R_26(13444824233138637087, ?X_1), R_26(?X_5, "str_51"), ~R_26(?X_4, ?X_3) .
+08:37:05 [INFO] 30 / 98
+08:37:05 [INFO]   II Add Fact Node and Edge
+08:37:05 [INFO]   Added new fact R_11("str_58", c_40, "str_42", c_63, c_79, "str_63").
+08:37:05 [INFO] 31 / 98
+08:37:05 [INFO]   XI Add Contradictory Rule
+08:37:05 [INFO]   Added new contradictory rule of name r_EQU_110
+08:37:05 [INFO]   R_54(?X_2, ?X_1) :- R_28(?X_2, ?X_1, ?X_2, c_58), ~R_28(?X_2, ?X_1, ?X_2, c_58) .
+08:37:05 [INFO] 32 / 98
+08:37:05 [INFO]   IX Remove Fact Node and Edge
+08:37:05 [INFO]   Removed fact R_91(c_9, 5942805139002263082, "str_16", c_25, c_26, c_15). from the program
+08:37:05 [INFO]   Removed fact R_91(c_9, 5942805139002263082, "str_16", c_25, c_26, c_15). from the ADG.
+08:37:05 [INFO] 33 / 98
+08:37:05 [INFO]   VIII Modify Rule - Remove Equality
+08:37:05 [INFO]   Replaced a random number of var X_2 with var X_2_new_1 in the rule r_GEN_82
+08:37:05 [INFO] 34 / 98
+08:37:05 [INFO]   III Add Relational edges - New Rule
+08:37:05 [INFO]   Added new rule of name r_EQU_111
+08:37:05 [INFO]   R_30(c_84, ?X_3, ?X_2) :- R_42(c_84, ?X_2, ?Y_1, ?X_2, ?Y_1, c_84), R_33(?X_2, ?X_2, ?X_3), AssignNumConstant("str_41", "str_41", ?X_2, c_84, "str_41"), AssignOperFrom(?X_3, ?Y_1, ?X_2), R_17(?X_3, ?X_3, ?X_2, ?X_2, ?X_3, ?X_2), R_55(c_84, ?Y_1, ?Y_1), ~R_1(?Y_1, ?X_2, c_3, c_84, ?Y_1, ?X_3), ~R_95(?Y_1, ?X_3, ?X_2, ?Y_1, ?X_3, ?Y_1), ~AssignOperFromConstant(?X_3, ?X_3, ?Y_1) .
+08:37:05 [INFO] 35 / 98
+08:37:05 [INFO]   I Add Relational Node
+08:37:05 [INFO]   Added new relation R_104
+08:37:05 [INFO] 36 / 98
+08:37:05 [INFO]   III Add Relational edges - New Rule
+08:37:05 [INFO]   Added new rule of name r_EQU_112
+08:37:05 [INFO]   R_27(?X_5, ?X_2, ?X_4, ?X_3, ?X_5) :- R_28(?X_5, ?X_2, ?X_4, ?Y_1), R_28(?X_5, ?X_5, ?X_3, ?X_2), ~AssignUnop(?X_4, ?X_2, ?X_3, ?X_2), ~AssignLocal(?X_4, ?X_2, ?X_2, ?X_2, ?X_5), ~R_91(?X_5, ?X_5, ?X_3, c_54, ?X_5, ?X_2) .
+08:37:05 [INFO] 37 / 98
+08:37:05 [INFO]   VIII Modify Rule - Remove Equality
+08:37:05 [INFO]   Replaced a random number of var X_4 with var X_4_new_1 in the rule r_GEN_59
+08:37:05 [INFO] 38 / 98
+08:37:05 [INFO]   VII Modify Rule - Add Equality
+08:37:05 [INFO]   Replaced var ?X_1 with var ?X_3 in the rule r_GEN_94
+08:37:05 [INFO] 39 / 98
+08:37:05 [INFO]   IX Remove Fact Node and Edge
+08:37:05 [INFO]   Removed fact R_23("str_1", "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, 13444824233138637087). from the program
+08:37:05 [INFO]   Removed fact R_23("str_1", "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, 13444824233138637087). from the ADG.
+08:37:05 [INFO] 40 / 98
+08:37:06 [INFO]   VIII Modify Rule - Remove Equality
+08:37:06 [INFO]   Replaced a random number of var Y_1 with var Y_1_new_1 in the rule r_GEN_75
+08:37:06 [INFO] 41 / 98
+08:37:06 [INFO]   Xa Remove Relational Node - Rule Variant
+08:37:06 [INFO]   Removing relational node R_52
+08:37:06 [INFO]   Removing the Rule of the name r_GEN_64
+08:37:06 [INFO]   Removing the Rule of the name r_GEN_53
+08:37:06 [INFO]   Removing the Rule of the name r_GEN_11
+08:37:06 [INFO]   Removing the Rule of the name r_EQU_105
+08:37:06 [INFO]   Removing at least 19 relational edges.
+08:37:06 [INFO] 42 / 98
+08:37:06 [INFO]   Xa Remove Relational Node - Rule Variant
+08:37:06 [INFO]   Removing relational node R_96
+08:37:06 [INFO]   Removing the Rule of the name r_GEN_97
+08:37:06 [INFO]   Removing at least 3 relational edges.
+08:37:06 [INFO] 43 / 98
+08:37:06 [INFO]   VII Modify Rule - Add Equality
+08:37:06 [INFO]   Replaced var ?X_1 with var ?Z_1 in the rule r_GEN_62
+08:37:06 [INFO] 44 / 98
+08:37:06 [INFO]   IV Add Relational Edge - New Literal
+08:37:06 [INFO]   Generated literal AssignOperFromConstant(?X_3, ?Z_4, 16727178631848027189) for rule r_GEN_78
+08:37:06 [INFO] 45 / 98
+08:37:06 [INFO]   VII Modify Rule - Add Equality
+08:37:06 [INFO]   Replaced var ?Z_2 with var ?X_6 in the rule r_GEN_42
+08:37:06 [INFO] 46 / 98
+08:37:06 [INFO]   VII Modify Rule - Add Equality
+08:37:06 [INFO]   Replaced var ?Z_4 with var ?X_3 in the rule r_GEN_32
+08:37:06 [INFO] 47 / 98
+08:37:06 [INFO]   IX Remove Fact Node and Edge
+08:37:06 [INFO]   Removed fact R_66(c_37, "str_6", 100477327729202166, "str_24"). from the program
+08:37:06 [INFO]   Removed fact R_66(c_37, "str_6", 100477327729202166, "str_24"). from the ADG.
+08:37:06 [INFO] 48 / 98
+08:37:06 [INFO]   V Remove Relational Edges - Whole Rule
+08:37:06 [INFO]   Removing the Rule of the name r_GEN_2
+08:37:06 [INFO] 49 / 98
+08:37:06 [INFO]   I Add Relational Node
+08:37:06 [INFO]   Added new relation R_105
+08:37:06 [INFO] 50 / 98
+08:37:06 [INFO]   IX Remove Fact Node and Edge
+08:37:06 [INFO]   Removed fact R_57("str_43", "str_17", "str_47", 13556976538723263706). from the program
+08:37:06 [INFO]   Removed fact R_57("str_43", "str_17", "str_47", 13556976538723263706). from the ADG.
+08:37:06 [INFO] 51 / 98
+08:37:06 [INFO]   XI Add Contradictory Rule
+08:37:06 [INFO]   Added new contradictory rule of name r_EQU_113
+08:37:06 [INFO]   R_OUT(?X_1, ?X_2) :- R_48(?X_1, ?X_2, ?Y_1), ~R_48(?X_1, ?X_2, ?Y_1) .
+08:37:06 [INFO] 52 / 98
+08:37:06 [INFO]   VIII Modify Rule - Remove Equality
+08:37:06 [INFO]   Replaced a random number of var X_4 with var X_4_new_1 in the rule r_GEN_15
+08:37:06 [INFO] 53 / 98
+08:37:06 [INFO]   Xa Remove Relational Node - Rule Variant
+08:37:06 [INFO]   Removing relational node R_8
+08:37:06 [INFO]   Removing the Rule of the name r_GEN_9
+08:37:06 [INFO]   Removing the Rule of the name r_GEN_12
+08:37:06 [INFO]   Removing the Rule of the name r_GEN_57
+08:37:06 [INFO]   Removing the Rule of the name r_GEN_78
+08:37:06 [INFO]   Removing at least 16 relational edges.
+08:37:06 [INFO] 54 / 98
+08:37:06 [INFO]   V Remove Relational Edges - Whole Rule
+08:37:06 [INFO]   Removing the Rule of the name r_EQU_111
+08:37:06 [INFO] 55 / 98
+08:37:06 [INFO]   V Remove Relational Edges - Whole Rule
+08:37:06 [INFO]   Removing the Rule of the name r_EQU_112
+08:37:06 [INFO] 56 / 98
+08:37:06 [INFO]   II Add Fact Node and Edge
+08:37:06 [INFO]   Added new fact R_59("str_11", 16433237192340179609, c_78, "str_23", "str_64", "str_41").
+08:37:06 [INFO] 57 / 98
+08:37:06 [INFO]   IX Remove Fact Node and Edge
+08:37:06 [INFO]   Removed fact R_1("str_17", 8965633648347159679, 6074931638769194368, 9891681522566679016, "str_21", c_37). from the program
+08:37:06 [INFO]   Removed fact R_1("str_17", 8965633648347159679, 6074931638769194368, 9891681522566679016, "str_21", c_37). from the ADG.
+08:37:06 [INFO] 58 / 98
+08:37:06 [INFO]   VII Modify Rule - Add Equality
+08:37:06 [INFO]   Replaced var ?X_1 with var ?X_2 in the rule r_GEN_21
+08:37:06 [INFO] 59 / 98
+08:37:06 [INFO]   IX Remove Fact Node and Edge
+08:37:06 [INFO]   Removed fact R_34(c_43, c_11). from the program
+08:37:06 [INFO]   Removed fact R_34(c_43, c_11). from the ADG.
+08:37:06 [INFO] 60 / 98
+08:37:06 [INFO]   Xa Remove Relational Node - Rule Variant
+08:37:06 [INFO]   Removing relational node R_32
+08:37:06 [INFO]   Removing the Rule of the name r_GEN_33
+08:37:06 [INFO]   Removing at least 4 relational edges.
+08:37:06 [INFO] 61 / 98
+08:37:06 [INFO]   I Add Relational Node
+08:37:06 [INFO]   Added new relation R_106
+08:37:06 [INFO] 62 / 98
+08:37:06 [INFO]   IV Add Relational Edge - New Literal
+08:37:06 [INFO]   Generated literal ~R_92(?X_1, ?X_1) for rule r_GEN_28
+08:37:06 [INFO] 63 / 98
+08:37:06 [INFO]   Xa Remove Relational Node - Rule Variant
+08:37:06 [INFO]   Removing relational node R_40
+08:37:06 [INFO]   Removing the Rule of the name r_GEN_41
+08:37:06 [INFO]   Removing the Rule of the name r_GEN_35
+08:37:06 [INFO]   Removing at least 7 relational edges.
+08:37:06 [INFO] 64 / 98
+08:37:06 [INFO]   XI Add Contradictory Rule
+08:37:06 [INFO]   Added new contradictory rule of name r_EQU_114
+08:37:06 [INFO]   R_30(?X_2, "str_42", ?X_2) :- IntegerConstant(?X_2, "str_42", ?X_2), ~IntegerConstant(?X_2, "str_42", ?X_2) .
+08:37:06 [INFO] 65 / 98
+08:37:06 [INFO]   II Add Fact Node and Edge
+08:37:06 [INFO]   Added new fact R_22(c_49, c_109).
+08:37:06 [INFO] 66 / 98
+08:37:06 [INFO]   I Add Relational Node
+08:37:06 [INFO]   Added new relation R_107
+08:37:06 [INFO] 67 / 98
+08:37:06 [INFO]   III Add Relational edges - New Rule
+08:37:06 [INFO]   Added new rule of name r_EQU_115
+08:37:06 [INFO]   R_83(?X_4, ?X_2, ?X_6, ?X_1, ?X_3, 15934856814343582054) :- R_48(?X_4, ?X_2, ?Y_1), R_53(?X_1), R_48(?X_3, 15934856814343582054, ?X_6), ~R_100(15934856814343582054, ?X_2), ~R_29(?X_3, ?X_2, 15934856814343582054, 15934856814343582054), ~R_78(?X_1, ?X_6, ?X_2, ?X_1) .
+08:37:06 [INFO] 68 / 98
+08:37:06 [INFO]   IX Remove Fact Node and Edge
+08:37:06 [INFO]   Removed fact R_12(c_8, c_5, 13444824233138637087, "str_3", c_8, c_7). from the program
+08:37:06 [INFO]   Removed fact R_12(c_8, c_5, 13444824233138637087, "str_3", c_8, c_7). from the ADG.
+08:37:06 [INFO] 69 / 98
+08:37:06 [INFO]   XI Add Contradictory Rule
+08:37:06 [INFO]   Added new contradictory rule of name r_EQU_116
+08:37:06 [INFO]   R_9(?X_5, ?X_3, ?X_2, ?X_1, ?X_4) :- R_48(?X_5, ?X_3, ?X_2), R_48(?X_1, ?X_4, ?X_5), ~R_48(?X_5, ?X_3, ?X_2) .
+08:37:06 [INFO] 70 / 98
+08:37:06 [INFO]   I Add Relational Node
+08:37:06 [INFO]   Added new relation R_108
+08:37:06 [INFO] 71 / 98
+08:37:06 [INFO]   Xa Remove Relational Node - Rule Variant
+08:37:06 [INFO]   Removing relational node R_9
+08:37:06 [INFO]   Removing the Rule of the name r_GEN_65
+08:37:06 [INFO]   Removing the Rule of the name r_GEN_10
+08:37:06 [INFO]   Removing the Rule of the name r_EQU_116
+08:37:06 [INFO]   Removing at least 6 relational edges.
+08:37:06 [INFO] 72 / 98
+08:37:06 [INFO]   IX Remove Fact Node and Edge
+08:37:06 [INFO]   Removed fact R_35(c_78). from the program
+08:37:06 [INFO]   Removed fact R_35(c_78). from the ADG.
+08:37:06 [INFO] 73 / 98
+08:37:06 [INFO]   Xa Remove Relational Node - Rule Variant
+08:37:06 [INFO]   Removing relational node R_72
+08:37:06 [INFO]   Removing the Rule of the name r_GEN_73
+08:37:06 [INFO]   Removing at least 2 relational edges.
+08:37:06 [INFO] 74 / 98
+08:37:06 [INFO]   Xa Remove Relational Node - Rule Variant
+08:37:06 [INFO]   Removing relational node R_93
+08:37:06 [INFO]   Removing the Rule of the name r_GEN_94
+08:37:06 [INFO]   Removing at least 4 relational edges.
+08:37:06 [INFO] 75 / 98
+08:37:06 [INFO]   III Add Relational edges - New Rule
+08:37:06 [INFO]   Added new rule of name r_EQU_117
+08:37:06 [INFO]   R_67(c_19, ?X_2, ?X_3, ?X_1) :- AssignOperFromConstant(c_39, ?X_2, ?X_3), R_63(?X_1, c_19), R_5(?X_1, ?X_1, c_19), false(?X_2), ~R_37(?X_1, ?X_3, ?X_2, ?X_1), ~R_35(?X_2), ~R_31(?X_1, c_35, c_19, ?X_3) .
+08:37:06 [INFO] 76 / 98
+08:37:06 [INFO]   VII Modify Rule - Add Equality
+08:37:06 [INFO]   Replaced var ?X_6 with var ?X_3 in the rule r_GEN_7
+08:37:06 [INFO] 77 / 98
+08:37:06 [INFO]   III Add Relational edges - New Rule
+08:37:06 [INFO]   Added new rule of name r_EQU_118
+08:37:06 [INFO]   R_34(?X_1, c_29) :- R_49(?X_1), R_49(c_29) .
+08:37:06 [INFO] 78 / 98
+08:37:06 [INFO]   I Add Relational Node
+08:37:06 [INFO]   Added new relation R_109
+08:37:06 [INFO] 79 / 98
+08:37:06 [INFO]   XI Add Contradictory Rule
+08:37:06 [INFO]   Added new contradictory rule of name r_EQU_119
+08:37:06 [INFO]   R_10(c_11, ?X_1, ?X_4, ?X_2) :- ConstFolding(c_11, ?X_1, ?X_4, ?X_2), ~ConstFolding(c_11, ?X_1, ?X_4, ?X_2) .
+08:37:06 [INFO] 80 / 98
+08:37:06 [INFO]   IX Remove Fact Node and Edge
+08:37:06 [INFO]   Removed fact R_54(c_84, c_22). from the program
+08:37:06 [INFO]   Removed fact R_54(c_84, c_22). from the ADG.
+08:37:06 [INFO] 81 / 98
+08:37:06 [INFO]   XI Add Contradictory Rule
+08:37:06 [INFO]   Added new contradictory rule of name r_EQU_120
+08:37:06 [INFO]   R_50(?X_3, ?X_3, ?X_4, ?X_2) :- R_75(?X_3, ?X_3, ?X_4, ?X_2), ~R_75(?X_3, ?X_3, ?X_4, ?X_2) .
+08:37:06 [INFO] 82 / 98
+08:37:06 [INFO]   IV Add Relational Edge - New Literal
+08:37:06 [INFO]   Generated literal R_1(?X_6, ?X_3, "str_14", ?X_6, ?X_4, ?X_1) for rule r_GEN_83
+08:37:06 [INFO] 83 / 98
+08:37:06 [INFO]   V Remove Relational Edges - Whole Rule
+08:37:06 [INFO]   Removing the Rule of the name r_GEN_55
+08:37:06 [INFO] 84 / 98
+08:37:06 [INFO]   V Remove Relational Edges - Whole Rule
+08:37:06 [INFO]   Removing the Rule of the name r_EQU_108
+08:37:06 [INFO] 85 / 98
+08:37:06 [INFO]   Xa Remove Relational Node - Rule Variant
+08:37:06 [INFO]   Removing relational node R_41
+08:37:06 [INFO]   Removing the Rule of the name r_GEN_37
+08:37:06 [INFO]   Removing the Rule of the name r_GEN_95
+08:37:06 [INFO]   Removing the Rule of the name r_GEN_42
+08:37:06 [INFO]   Removing at least 6 relational edges.
+08:37:06 [INFO] 86 / 98
+08:37:06 [INFO]   II Add Fact Node and Edge
+08:37:06 [INFO]   Assigned relation R_47 the artiy 5
+08:37:06 [INFO]   Added new fact R_47(c_103, "str_4", "str_1", c_110, c_111).
+08:37:06 [INFO] 87 / 98
+08:37:06 [INFO]   XI Add Contradictory Rule
+08:37:06 [INFO]   Added new contradictory rule of name r_EQU_121
+08:37:06 [INFO]   R_79(?X_1, ?X_6, ?X_5, ?X_4, ?X_2, "str_44") :- R_29(?X_1, ?X_6, ?X_5, ?X_4), R_29(?X_4, c_25, "str_44", ?X_2), ~R_29(?X_1, ?X_6, ?X_5, ?X_4) .
+08:37:06 [INFO] 88 / 98
+08:37:06 [INFO]   III Add Relational edges - New Rule
+08:37:06 [INFO]   Added new rule of name r_EQU_122
+08:37:06 [INFO]   R_28(?X_3, ?X_1, ?X_2, "str_10") :- R_OUT(?X_3, ?X_1), R_53(?X_2), R_53("str_10"), ~R_37(?X_3, ?X_2, "str_24", ?X_3), ~R_64(?X_3, "str_10", ?X_2, ?X_2), ~R_22(?X_1, ?X_2) .
+08:37:06 [INFO] 89 / 98
+08:37:06 [INFO]   I Add Relational Node
+08:37:06 [INFO]   Added new relation R_110
+08:37:06 [INFO] 90 / 98
+08:37:06 [INFO]   IV Add Relational Edge - New Literal
+08:37:06 [INFO]   Generated literal R_95(?X_2, ?X_2, 13444824233138637087, ?X_2, ?X_2, ?Z_1) for rule r_GEN_63
+08:37:06 [INFO] 91 / 98
+08:37:06 [INFO]   VI Remove Relational Edge - Single Literal
+08:37:06 [INFO]   Found the rule of the name r_GEN_19
+08:37:06 [INFO]   Removed relational edge NodeIndex(64): (R_54 -> R_18)
+08:37:06 [INFO]   Attempting to remove the literal +R_54(, "phi-assign", ?X_2_new_1) from the rule r_GEN_19
+08:37:06 [INFO] 92 / 98
+08:37:06 [INFO]   I Add Relational Node
+08:37:06 [INFO]   Added new relation R_111
+08:37:06 [INFO] 93 / 98
+08:37:06 [INFO]   IX Remove Fact Node and Edge
+08:37:06 [INFO]   Removed fact R_15("str_17", c_22). from the program
+08:37:06 [INFO]   Removed fact R_15("str_17", c_22). from the ADG.
+08:37:06 [INFO] 94 / 98
+08:37:06 [INFO]   XI Add Contradictory Rule
+08:37:06 [INFO]   Added new contradictory rule of name r_EQU_123
+08:37:06 [INFO]   R_92(?X_1, ?X_2) :- false(?X_1), false(?X_2), ~false(?X_1) .
+08:37:06 [INFO] 95 / 98
+08:37:06 [INFO]   II Add Fact Node and Edge
+08:37:06 [INFO]   Added new fact R_76(6258835730456345467, 17488980218192684441, "str_40", c_8, "str_65").
+08:37:06 [INFO] 96 / 98
+08:37:06 [INFO]   V Remove Relational Edges - Whole Rule
+08:37:06 [INFO]   Removing the Rule of the name r_EQU_120
+08:37:06 [INFO] 97 / 98
+08:37:06 [INFO]   I Add Relational Node
+08:37:06 [INFO]   Added new relation R_112
+08:37:06 [INFO] 98 / 98
+08:37:06 [INFO]   V Remove Relational Edges - Whole Rule
+08:37:06 [INFO]   Removing the Rule of the name r_EQU_114
+08:37:06 [INFO] ----------------------------------------------
+08:37:06 [INFO] ------------ Transformations Done ------------
+08:37:06 [INFO] ----------------------------------------------
+08:37:06 [INFO]  Ressources required: 
+                data/AssignNumConstant.tsv.gz
+                data/AssignLocal.tsv.gz
+                data/OperatorAt.tsv.gz
+                data/AssignUnop.tsv.gz
+                data/AssignBinop.tsv.gz
+                data/AssignOperFrom.tsv.gz
+                data/AssignOperFromConstant.tsv.gz
+                
+08:37:06 [INFO] ---------- Transformed ADG Summary: ----------
+08:37:06 [INFO] ADG Fact Nodes:                  85
+08:37:06 [INFO] ADG Relational Nodes:            108
+08:37:06 [INFO] ADG Fact Edges:                  85
+08:37:06 [INFO] ADG Relational Edges:            217
+08:37:06 [INFO] Number of inv. Strata:           13
+08:37:06 [INFO] 
+08:37:06 [INFO] Nodes with None Ancestry:        82
+08:37:06 [INFO] Nodes with Positive Ancestry:    2
+08:37:06 [INFO] Nodes with Negative Ancestry:    0
+08:37:06 [INFO] Nodes with Unknown Ancestry:     11
+08:37:06 [INFO] 
+08:37:06 [INFO] Next rule name would be:         r_EQU_124
+08:37:06 [INFO] Next predicate name would be:    R_113
+08:37:06 [INFO] Next constant name would be:     c_112
+08:37:06 [INFO] Next string would be:            "str_66"
+08:37:06 [INFO] 
+08:37:06 [INFO] Output predicate:                R_OUT
+08:37:06 [INFO] Rule count:                      100
+08:37:06 [INFO] Average rel. arity:              3.8627450980392157
+08:37:06 [INFO] Arity calc. may be inaccurate if arity > f64
+08:37:06 [INFO] ----------------------------------------------
+08:37:06 [INFO] 
+08:37:06 [INFO] --------- Performed Transformations: ---------
+08:37:06 [INFO]  #      Type
+08:37:06 [INFO]  6      Failed Transformation Attempts
+08:37:06 [INFO]  13      I     Add Relational Node
+08:37:06 [INFO]  7      II    Add Fact Node and Edge
+08:37:06 [INFO]  11      III   Add Relational edges - New Rule
+08:37:06 [INFO]  6      IV    Add Relational Edge - New Literal
+08:37:06 [INFO]  10      IX    Remove Fact Node and Edge
+08:37:06 [INFO]  9      V     Remove Relational Edges - Whole Rule
+08:37:06 [INFO]  1      VI    Remove Relational Edge - Single Literal
+08:37:06 [INFO]  8      VII   Modify Rule - Add Equality
+08:37:06 [INFO]  8      VIII  Modify Rule - Remove Equality
+08:37:06 [INFO]  12      XI   Add Contradictory Rule
+08:37:06 [INFO]  13      Xa     Remove Relational Node Rule Variant - None anc only
+08:37:06 [INFO] ----------------------------------------------
+08:37:06 [INFO] 
+08:37:06 [INFO] Writing output ADG and file.
+08:37:06 [INFO] 
+08:37:06 [INFO] ----------------------------------------------
+08:37:06 [INFO] -- Beginning Nemo Execution - Input Program --
+08:37:06 [INFO] ----------------------------------------------
+08:37:06 [INFO] Loading source DsvReader { read: "<unspecified std::io::Read>", delimiter: 9, escape: None, value formats: DsvValueFormats([Anything, Anything]) }
+08:37:06 [INFO] Starting data import
+08:37:11 [INFO] Finished import: processed 100922 lines (dropped 1)
+08:37:11 [INFO] Loading source SimpleTable { arity: 2, data: [AnyDataValue(PlainString(StringDataValue("str_6"))), AnyDataValue(PlainString(StringDataValue("str_7")))] }
+08:37:11 [INFO] Execution step: Combining Tables
+08:37:11 [INFO] Trie does not contain any elements
+08:37:11 [INFO] Execution step: Combining Tables
+08:37:11 [INFO] Trie does not contain any elements
+08:37:11 [INFO] ----------------------------------------------
+08:37:11 [INFO] --- Finished Nemo Execution - Input Program --
+08:37:11 [INFO] Output size: 0
+08:37:11 [INFO] ----------------------------------------------
+08:37:11 [INFO] 
+08:37:11 [INFO] ----------------------------------------------
+08:37:11 [INFO] Beginning Nemo Execution - Transformed Program
+08:37:11 [INFO] ----------------------------------------------
+08:37:11 [INFO] Stratified program: [[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 24], [21, 22, 23, 25], [26]]
+08:37:11 [INFO] Loading source SimpleTable { arity: 2, data: [AnyDataValue(PlainString(StringDataValue("str_6"))), AnyDataValue(PlainString(StringDataValue("str_7")))] }
+08:37:11 [INFO] Execution step: Combining Tables
+08:37:11 [INFO] Saved permanent table R_OUT (0-1) Permutation { idx_to_val: [], val_to_idx: [] } with 1 entries (6904)
+08:37:11 [INFO] <<< STEP 1: APPLYING RULE 2 IntegerConstant(?var, ?_HEAD_3, ?meth), ConstFolding(?ins, ?var, ?_HEAD_4, ?meth) :- AssignUnop(?ins, ?_BODY_1, ?var, ?meth), OperatorAt(?ins, ?op), AssignOperFromConstant(?ins, ?_BODY_2, ?val1), Equal(?op, "~"), Equal(?_HEAD_3, NumericSubtraction(0, ?val1)), Equal(?_HEAD_4, NumericSubtraction(0, ?val1)) >>>
+08:37:11 [INFO] Loading source DsvReader { read: "<unspecified std::io::Read>", delimiter: 9, escape: None, value formats: DsvValueFormats([Anything, Anything, Anything, Anything]) }
+08:37:11 [INFO] Starting data import
+08:37:12 [INFO] Finished import: processed 4313 lines (dropped 1)
+08:37:12 [INFO] Loading source DsvReader { read: "<unspecified std::io::Read>", delimiter: 9, escape: None, value formats: DsvValueFormats([Anything, Anything]) }
+08:37:12 [INFO] Starting data import
+08:37:18 [INFO] Finished import: processed 100922 lines (dropped 1)
+08:37:18 [INFO] Loading source DsvReader { read: "<unspecified std::io::Read>", delimiter: 9, escape: None, value formats: DsvValueFormats([Anything, Anything, Anything]) }
+08:37:18 [INFO] Starting data import
+08:37:19 [INFO] Finished import: processed 16261 lines (dropped 1)
+08:37:19 [INFO] Loading source DsvReader { read: "<unspecified std::io::Read>", delimiter: 9, escape: None, value formats: DsvValueFormats([Anything, Anything, Anything, Anything, Anything]) }
+08:37:19 [INFO] Starting data import
+08:37:24 [INFO] Finished import: processed 42404 lines (dropped 1)
+08:37:25 [INFO] Execution step: Body
+08:37:25 [INFO] Trie does not contain any elements
+08:37:25 [INFO] Trie does not contain any elements
+08:37:25 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:37:25 [INFO] Trie does not contain any elements
+08:37:25 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:37:25 [INFO] Trie does not contain any elements
+08:37:25 [INFO] Rule duration: 1568 ms
+08:37:25 [INFO] <<< STEP 2: APPLYING RULE 4 IntegerConstant(?var, ?_HEAD_2, ?meth), ConstFolding(?ins, ?var, ?_HEAD_3, ?meth) :- AssignBinop(?ins, ?_BODY_1, ?var, ?meth), OperatorAt(?ins, ?op), AssignOperFromConstant(?ins, ?pos1, ?val1), AssignOperFromConstant(?ins, ?pos2, ?val2), Equal(?op, "+"), NumericLessthan(?pos1, ?pos2), Equal(?_HEAD_2, NumericSum(?val1, ?val2)), Equal(?_HEAD_3, NumericSum(?val1, ?val2)) >>>
+08:37:25 [INFO] Loading source DsvReader { read: "<unspecified std::io::Read>", delimiter: 9, escape: None, value formats: DsvValueFormats([Anything, Anything, Anything, Anything]) }
+08:37:25 [INFO] Starting data import
+08:37:27 [INFO] Finished import: processed 26551 lines (dropped 1)
+08:37:28 [INFO] Execution step: Body
+08:37:28 [INFO] Trie does not contain any elements
+08:37:29 [INFO] Trie does not contain any elements
+08:37:29 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:37:30 [INFO] Trie does not contain any elements
+08:37:31 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:37:31 [INFO] Trie does not contain any elements
+08:37:31 [INFO] Rule duration: 571 ms
+08:37:31 [INFO] <<< STEP 3: APPLYING RULE 8 IntegerConstant(?var, ?_HEAD_2, ?meth), ConstFolding(?ins, ?var, ?_HEAD_3, ?meth) :- AssignBinop(?ins, ?_BODY_1, ?var, ?meth), OperatorAt(?ins, ?op), AssignOperFromConstant(?ins, ?pos1, ?val1), AssignOperFromConstant(?ins, ?pos2, ?val2), Equal(?op, "-"), NumericLessthan(?pos1, ?pos2), Equal(?_HEAD_2, NumericSubtraction(?val1, ?val2)), Equal(?_HEAD_3, NumericSubtraction(?val1, ?val2)) >>>
+08:37:31 [INFO] Execution step: Body
+08:37:31 [INFO] Trie does not contain any elements
+08:37:31 [INFO] Trie does not contain any elements
+08:37:31 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:37:31 [INFO] Trie does not contain any elements
+08:37:31 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:37:31 [INFO] Trie does not contain any elements
+08:37:31 [INFO] Rule duration: 16 ms
+08:37:31 [INFO] <<< STEP 4: APPLYING RULE 11 IntegerConstant(?var, ?_HEAD_2, ?meth), ConstFolding(?ins, ?var, ?_HEAD_3, ?meth) :- AssignBinop(?ins, ?_BODY_1, ?var, ?meth), OperatorAt(?ins, ?op), AssignOperFromConstant(?ins, ?pos1, ?val1), AssignOperFromConstant(?ins, ?pos2, ?val2), Equal(?op, "*"), NumericLessthan(?pos1, ?pos2), Equal(?_HEAD_2, NumericProduct(?val1, ?val2)), Equal(?_HEAD_3, NumericProduct(?val1, ?val2)) >>>
+08:37:31 [INFO] Execution step: Body
+08:37:31 [INFO] Trie does not contain any elements
+08:37:31 [INFO] Trie does not contain any elements
+08:37:31 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:37:31 [INFO] Trie does not contain any elements
+08:37:31 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:37:31 [INFO] Trie does not contain any elements
+08:37:31 [INFO] Rule duration: 14 ms
+08:37:31 [INFO] <<< STEP 5: APPLYING RULE 15 IntegerConstant(?var, ?_HEAD_2, ?meth), ConstFolding(?ins, ?var, ?_HEAD_3, ?meth) :- AssignBinop(?ins, ?_BODY_1, ?var, ?meth), OperatorAt(?ins, ?op), AssignOperFromConstant(?ins, ?pos1, ?val1), AssignOperFromConstant(?ins, ?pos2, ?val2), Equal(?op, "/"), NumericLessthan(?pos1, ?pos2), Equal(?_HEAD_2, NumericDivision(?val1, ?val2)), Equal(?_HEAD_3, NumericDivision(?val1, ?val2)) >>>
+08:37:31 [INFO] Execution step: Body
+08:37:31 [INFO] Trie does not contain any elements
+08:37:31 [INFO] Trie does not contain any elements
+08:37:31 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:37:31 [INFO] Trie does not contain any elements
+08:37:31 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:37:31 [INFO] Trie does not contain any elements
+08:37:31 [INFO] Rule duration: 16 ms
+08:37:32 [INFO] <<< STEP 6: APPLYING RULE 0 IntegerConstant(?var_to, ?val, ?meth), ConstFolding(?ins, ?var_to, ?val, ?meth) :- AssignLocal(?ins, ?_BODY_1, ?var_from, ?var_to, ?meth), false(?_BODY_2), IntegerConstant(?var_from, ?val, ?meth), Equal(?_BODY_2, StringContains(?ins, "phi-assign")) >>>
+08:37:32 [INFO] Loading source DsvReader { read: "<unspecified std::io::Read>", delimiter: 9, escape: None, value formats: DsvValueFormats([Anything, Anything, Anything, Anything, Anything]) }
+08:37:32 [INFO] Starting data import
+08:38:13 [INFO] Finished import: processed 287461 lines (dropped 1)
+08:38:21 [INFO] Loading source SimpleTable { arity: 1, data: [AnyDataValue(Boolean(BooleanDataValue(false)))] }
+08:38:21 [INFO] Execution step: Body
+08:38:23 [INFO] Saved temporary table: 2139 entries (108344)
+08:38:23 [INFO] Saved temporary table: 2139 entries (96000)
+08:38:23 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:23 [INFO] Saved permanent table ConstFolding (6) Permutation { idx_to_val: [], val_to_idx: [] } with 2139 entries (108392)
+08:38:23 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:23 [INFO] Saved permanent table IntegerConstant (6) Permutation { idx_to_val: [], val_to_idx: [] } with 2139 entries (96048)
+08:38:23 [INFO] Rule duration: 5821 ms
+08:38:23 [INFO] <<< STEP 7: APPLYING RULE 0 IntegerConstant(?var_to, ?val, ?meth), ConstFolding(?ins, ?var_to, ?val, ?meth) :- AssignLocal(?ins, ?_BODY_1, ?var_from, ?var_to, ?meth), false(?_BODY_2), IntegerConstant(?var_from, ?val, ?meth), Equal(?_BODY_2, StringContains(?ins, "phi-assign")) >>>
+08:38:23 [INFO] Execution step: Body
+08:38:24 [INFO] Saved temporary table: 609 entries (43018)
+08:38:24 [INFO] Saved temporary table: 609 entries (36794)
+08:38:24 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:24 [INFO] Saved permanent table ConstFolding (7) Permutation { idx_to_val: [], val_to_idx: [] } with 609 entries (43066)
+08:38:24 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:24 [INFO] Saved permanent table IntegerConstant (7) Permutation { idx_to_val: [], val_to_idx: [] } with 609 entries (36842)
+08:38:24 [INFO] Rule duration: 49 ms
+08:38:24 [INFO] <<< STEP 8: APPLYING RULE 0 IntegerConstant(?var_to, ?val, ?meth), ConstFolding(?ins, ?var_to, ?val, ?meth) :- AssignLocal(?ins, ?_BODY_1, ?var_from, ?var_to, ?meth), false(?_BODY_2), IntegerConstant(?var_from, ?val, ?meth), Equal(?_BODY_2, StringContains(?ins, "phi-assign")) >>>
+08:38:24 [INFO] Execution step: Body
+08:38:24 [INFO] Saved temporary table: 227 entries (20326)
+08:38:24 [INFO] Saved temporary table: 227 entries (25022)
+08:38:24 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:24 [INFO] Saved permanent table IntegerConstant (8) Permutation { idx_to_val: [], val_to_idx: [] } with 227 entries (20374)
+08:38:24 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:24 [INFO] Saved permanent table ConstFolding (8) Permutation { idx_to_val: [], val_to_idx: [] } with 227 entries (25070)
+08:38:24 [INFO] Rule duration: 14 ms
+08:38:24 [INFO] <<< STEP 9: APPLYING RULE 0 IntegerConstant(?var_to, ?val, ?meth), ConstFolding(?ins, ?var_to, ?val, ?meth) :- AssignLocal(?ins, ?_BODY_1, ?var_from, ?var_to, ?meth), false(?_BODY_2), IntegerConstant(?var_from, ?val, ?meth), Equal(?_BODY_2, StringContains(?ins, "phi-assign")) >>>
+08:38:24 [INFO] Execution step: Body
+08:38:24 [INFO] Saved temporary table: 118 entries (20154)
+08:38:24 [INFO] Saved temporary table: 118 entries (15894)
+08:38:24 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:24 [INFO] Saved permanent table ConstFolding (9) Permutation { idx_to_val: [], val_to_idx: [] } with 118 entries (20202)
+08:38:24 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:24 [INFO] Saved permanent table IntegerConstant (9) Permutation { idx_to_val: [], val_to_idx: [] } with 118 entries (15942)
+08:38:24 [INFO] Rule duration: 7 ms
+08:38:24 [INFO] <<< STEP 10: APPLYING RULE 0 IntegerConstant(?var_to, ?val, ?meth), ConstFolding(?ins, ?var_to, ?val, ?meth) :- AssignLocal(?ins, ?_BODY_1, ?var_from, ?var_to, ?meth), false(?_BODY_2), IntegerConstant(?var_from, ?val, ?meth), Equal(?_BODY_2, StringContains(?ins, "phi-assign")) >>>
+08:38:24 [INFO] Execution step: Body
+08:38:24 [INFO] Saved temporary table: 83 entries (18614)
+08:38:24 [INFO] Saved temporary table: 83 entries (14494)
+08:38:24 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:24 [INFO] Saved permanent table ConstFolding (10) Permutation { idx_to_val: [], val_to_idx: [] } with 83 entries (18662)
+08:38:24 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:24 [INFO] Saved permanent table IntegerConstant (10) Permutation { idx_to_val: [], val_to_idx: [] } with 83 entries (14542)
+08:38:24 [INFO] Rule duration: 4 ms
+08:38:24 [INFO] <<< STEP 11: APPLYING RULE 0 IntegerConstant(?var_to, ?val, ?meth), ConstFolding(?ins, ?var_to, ?val, ?meth) :- AssignLocal(?ins, ?_BODY_1, ?var_from, ?var_to, ?meth), false(?_BODY_2), IntegerConstant(?var_from, ?val, ?meth), Equal(?_BODY_2, StringContains(?ins, "phi-assign")) >>>
+08:38:24 [INFO] Execution step: Body
+08:38:24 [INFO] Saved temporary table: 64 entries (13482)
+08:38:24 [INFO] Saved temporary table: 64 entries (17526)
+08:38:24 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:24 [INFO] Saved permanent table IntegerConstant (11) Permutation { idx_to_val: [], val_to_idx: [] } with 64 entries (13530)
+08:38:24 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:24 [INFO] Saved permanent table ConstFolding (11) Permutation { idx_to_val: [], val_to_idx: [] } with 64 entries (17574)
+08:38:24 [INFO] Rule duration: 4 ms
+08:38:24 [INFO] <<< STEP 12: APPLYING RULE 0 IntegerConstant(?var_to, ?val, ?meth), ConstFolding(?ins, ?var_to, ?val, ?meth) :- AssignLocal(?ins, ?_BODY_1, ?var_from, ?var_to, ?meth), false(?_BODY_2), IntegerConstant(?var_from, ?val, ?meth), Equal(?_BODY_2, StringContains(?ins, "phi-assign")) >>>
+08:38:24 [INFO] Execution step: Body
+08:38:24 [INFO] Saved temporary table: 47 entries (21292)
+08:38:24 [INFO] Saved temporary table: 47 entries (15448)
+08:38:24 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:24 [INFO] Saved permanent table ConstFolding (12) Permutation { idx_to_val: [], val_to_idx: [] } with 47 entries (21340)
+08:38:24 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:24 [INFO] Saved permanent table IntegerConstant (12) Permutation { idx_to_val: [], val_to_idx: [] } with 47 entries (15496)
+08:38:24 [INFO] Rule duration: 3 ms
+08:38:24 [INFO] <<< STEP 13: APPLYING RULE 0 IntegerConstant(?var_to, ?val, ?meth), ConstFolding(?ins, ?var_to, ?val, ?meth) :- AssignLocal(?ins, ?_BODY_1, ?var_from, ?var_to, ?meth), false(?_BODY_2), IntegerConstant(?var_from, ?val, ?meth), Equal(?_BODY_2, StringContains(?ins, "phi-assign")) >>>
+08:38:24 [INFO] Execution step: Body
+08:38:24 [INFO] Saved temporary table: 33 entries (19004)
+08:38:24 [INFO] Saved temporary table: 33 entries (13888)
+08:38:24 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:24 [INFO] Saved permanent table ConstFolding (13) Permutation { idx_to_val: [], val_to_idx: [] } with 33 entries (19052)
+08:38:24 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:24 [INFO] Saved permanent table IntegerConstant (13) Permutation { idx_to_val: [], val_to_idx: [] } with 33 entries (13936)
+08:38:24 [INFO] Rule duration: 2 ms
+08:38:24 [INFO] Execution step: Combining Tables
+08:38:24 [INFO] Saved permanent table ConstFolding (0-15) Permutation { idx_to_val: [], val_to_idx: [] } with 3320 entries (159992)
+08:38:24 [INFO] Execution step: Combining Tables
+08:38:25 [INFO] Saved permanent table IntegerConstant (0-15) Permutation { idx_to_val: [], val_to_idx: [] } with 45724 entries (1830048)
+08:38:25 [INFO] <<< STEP 14: APPLYING RULE 0 IntegerConstant(?var_to, ?val, ?meth), ConstFolding(?ins, ?var_to, ?val, ?meth) :- AssignLocal(?ins, ?_BODY_1, ?var_from, ?var_to, ?meth), false(?_BODY_2), IntegerConstant(?var_from, ?val, ?meth), Equal(?_BODY_2, StringContains(?ins, "phi-assign")) >>>
+08:38:25 [INFO] Execution step: Body
+08:38:25 [INFO] Saved temporary table: 25 entries (12992)
+08:38:25 [INFO] Saved temporary table: 25 entries (17692)
+08:38:25 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:25 [INFO] Saved permanent table IntegerConstant (14) Permutation { idx_to_val: [], val_to_idx: [] } with 25 entries (13040)
+08:38:25 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:25 [INFO] Saved permanent table ConstFolding (14) Permutation { idx_to_val: [], val_to_idx: [] } with 25 entries (17740)
+08:38:26 [INFO] Rule duration: 4 ms
+08:38:26 [INFO] <<< STEP 15: APPLYING RULE 0 IntegerConstant(?var_to, ?val, ?meth), ConstFolding(?ins, ?var_to, ?val, ?meth) :- AssignLocal(?ins, ?_BODY_1, ?var_from, ?var_to, ?meth), false(?_BODY_2), IntegerConstant(?var_from, ?val, ?meth), Equal(?_BODY_2, StringContains(?ins, "phi-assign")) >>>
+08:38:26 [INFO] Execution step: Body
+08:38:26 [INFO] Saved temporary table: 19 entries (12320)
+08:38:26 [INFO] Saved temporary table: 19 entries (16708)
+08:38:26 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:26 [INFO] Saved permanent table IntegerConstant (15) Permutation { idx_to_val: [], val_to_idx: [] } with 19 entries (12368)
+08:38:26 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:26 [INFO] Saved permanent table ConstFolding (15) Permutation { idx_to_val: [], val_to_idx: [] } with 19 entries (16756)
+08:38:26 [INFO] Rule duration: 2 ms
+08:38:26 [INFO] <<< STEP 16: APPLYING RULE 0 IntegerConstant(?var_to, ?val, ?meth), ConstFolding(?ins, ?var_to, ?val, ?meth) :- AssignLocal(?ins, ?_BODY_1, ?var_from, ?var_to, ?meth), false(?_BODY_2), IntegerConstant(?var_from, ?val, ?meth), Equal(?_BODY_2, StringContains(?ins, "phi-assign")) >>>
+08:38:26 [INFO] Execution step: Body
+08:38:26 [INFO] Saved temporary table: 15 entries (11872)
+08:38:26 [INFO] Saved temporary table: 15 entries (16052)
+08:38:26 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:26 [INFO] Saved permanent table IntegerConstant (16) Permutation { idx_to_val: [], val_to_idx: [] } with 15 entries (11920)
+08:38:26 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:26 [INFO] Saved permanent table ConstFolding (16) Permutation { idx_to_val: [], val_to_idx: [] } with 15 entries (16100)
+08:38:26 [INFO] Rule duration: 1 ms
+08:38:26 [INFO] <<< STEP 17: APPLYING RULE 0 IntegerConstant(?var_to, ?val, ?meth), ConstFolding(?ins, ?var_to, ?val, ?meth) :- AssignLocal(?ins, ?_BODY_1, ?var_from, ?var_to, ?meth), false(?_BODY_2), IntegerConstant(?var_from, ?val, ?meth), Equal(?_BODY_2, StringContains(?ins, "phi-assign")) >>>
+08:38:26 [INFO] Execution step: Body
+08:38:26 [INFO] Saved temporary table: 12 entries (11544)
+08:38:26 [INFO] Saved temporary table: 12 entries (15568)
+08:38:26 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:26 [INFO] Saved permanent table IntegerConstant (17) Permutation { idx_to_val: [], val_to_idx: [] } with 12 entries (11592)
+08:38:26 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:26 [INFO] Saved permanent table ConstFolding (17) Permutation { idx_to_val: [], val_to_idx: [] } with 12 entries (15616)
+08:38:26 [INFO] Rule duration: 1 ms
+08:38:26 [INFO] <<< STEP 18: APPLYING RULE 0 IntegerConstant(?var_to, ?val, ?meth), ConstFolding(?ins, ?var_to, ?val, ?meth) :- AssignLocal(?ins, ?_BODY_1, ?var_from, ?var_to, ?meth), false(?_BODY_2), IntegerConstant(?var_from, ?val, ?meth), Equal(?_BODY_2, StringContains(?ins, "phi-assign")) >>>
+08:38:26 [INFO] Execution step: Body
+08:38:26 [INFO] Saved temporary table: 10 entries (11320)
+08:38:26 [INFO] Saved temporary table: 10 entries (15240)
+08:38:26 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:26 [INFO] Saved permanent table IntegerConstant (18) Permutation { idx_to_val: [], val_to_idx: [] } with 10 entries (11368)
+08:38:26 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:26 [INFO] Saved permanent table ConstFolding (18) Permutation { idx_to_val: [], val_to_idx: [] } with 10 entries (15288)
+08:38:26 [INFO] Rule duration: 1 ms
+08:38:26 [INFO] <<< STEP 19: APPLYING RULE 0 IntegerConstant(?var_to, ?val, ?meth), ConstFolding(?ins, ?var_to, ?val, ?meth) :- AssignLocal(?ins, ?_BODY_1, ?var_from, ?var_to, ?meth), false(?_BODY_2), IntegerConstant(?var_from, ?val, ?meth), Equal(?_BODY_2, StringContains(?ins, "phi-assign")) >>>
+08:38:26 [INFO] Execution step: Body
+08:38:26 [INFO] Saved temporary table: 8 entries (11096)
+08:38:26 [INFO] Saved temporary table: 8 entries (14912)
+08:38:26 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:26 [INFO] Saved permanent table IntegerConstant (19) Permutation { idx_to_val: [], val_to_idx: [] } with 8 entries (11144)
+08:38:26 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:26 [INFO] Saved permanent table ConstFolding (19) Permutation { idx_to_val: [], val_to_idx: [] } with 8 entries (14960)
+08:38:26 [INFO] Rule duration: 2 ms
+08:38:26 [INFO] <<< STEP 20: APPLYING RULE 0 IntegerConstant(?var_to, ?val, ?meth), ConstFolding(?ins, ?var_to, ?val, ?meth) :- AssignLocal(?ins, ?_BODY_1, ?var_from, ?var_to, ?meth), false(?_BODY_2), IntegerConstant(?var_from, ?val, ?meth), Equal(?_BODY_2, StringContains(?ins, "phi-assign")) >>>
+08:38:26 [INFO] Execution step: Body
+08:38:26 [INFO] Saved temporary table: 2 entries (10424)
+08:38:26 [INFO] Saved temporary table: 2 entries (13928)
+08:38:26 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:26 [INFO] Saved permanent table IntegerConstant (20) Permutation { idx_to_val: [], val_to_idx: [] } with 2 entries (10472)
+08:38:26 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:26 [INFO] Saved permanent table ConstFolding (20) Permutation { idx_to_val: [], val_to_idx: [] } with 2 entries (13976)
+08:38:26 [INFO] Rule duration: 1 ms
+08:38:26 [INFO] <<< STEP 21: APPLYING RULE 0 IntegerConstant(?var_to, ?val, ?meth), ConstFolding(?ins, ?var_to, ?val, ?meth) :- AssignLocal(?ins, ?_BODY_1, ?var_from, ?var_to, ?meth), false(?_BODY_2), IntegerConstant(?var_from, ?val, ?meth), Equal(?_BODY_2, StringContains(?ins, "phi-assign")) >>>
+08:38:26 [INFO] Execution step: Body
+08:38:26 [INFO] Saved temporary table: 2 entries (13928)
+08:38:26 [INFO] Saved temporary table: 2 entries (10424)
+08:38:26 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:26 [INFO] Saved permanent table ConstFolding (21) Permutation { idx_to_val: [], val_to_idx: [] } with 2 entries (13976)
+08:38:26 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:26 [INFO] Saved permanent table IntegerConstant (21) Permutation { idx_to_val: [], val_to_idx: [] } with 2 entries (10472)
+08:38:26 [INFO] Rule duration: 1 ms
+08:38:26 [INFO] Execution step: Combining Tables
+08:38:26 [INFO] Saved permanent table IntegerConstant (15-23) Permutation { idx_to_val: [], val_to_idx: [] } with 68 entries (13690)
+08:38:26 [INFO] Execution step: Combining Tables
+08:38:26 [INFO] Saved permanent table ConstFolding (15-23) Permutation { idx_to_val: [], val_to_idx: [] } with 68 entries (17750)
+08:38:26 [INFO] <<< STEP 22: APPLYING RULE 0 IntegerConstant(?var_to, ?val, ?meth), ConstFolding(?ins, ?var_to, ?val, ?meth) :- AssignLocal(?ins, ?_BODY_1, ?var_from, ?var_to, ?meth), false(?_BODY_2), IntegerConstant(?var_from, ?val, ?meth), Equal(?_BODY_2, StringContains(?ins, "phi-assign")) >>>
+08:38:26 [INFO] Execution step: Body
+08:38:26 [INFO] Saved temporary table: 2 entries (10424)
+08:38:26 [INFO] Saved temporary table: 2 entries (13928)
+08:38:26 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:26 [INFO] Saved permanent table IntegerConstant (22) Permutation { idx_to_val: [], val_to_idx: [] } with 2 entries (10472)
+08:38:26 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:26 [INFO] Saved permanent table ConstFolding (22) Permutation { idx_to_val: [], val_to_idx: [] } with 2 entries (13976)
+08:38:26 [INFO] Rule duration: 1 ms
+08:38:26 [INFO] <<< STEP 23: APPLYING RULE 0 IntegerConstant(?var_to, ?val, ?meth), ConstFolding(?ins, ?var_to, ?val, ?meth) :- AssignLocal(?ins, ?_BODY_1, ?var_from, ?var_to, ?meth), false(?_BODY_2), IntegerConstant(?var_from, ?val, ?meth), Equal(?_BODY_2, StringContains(?ins, "phi-assign")) >>>
+08:38:26 [INFO] Execution step: Body
+08:38:26 [INFO] Saved temporary table: 2 entries (13928)
+08:38:26 [INFO] Saved temporary table: 2 entries (10424)
+08:38:26 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:26 [INFO] Saved permanent table ConstFolding (23) Permutation { idx_to_val: [], val_to_idx: [] } with 2 entries (13976)
+08:38:26 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:26 [INFO] Saved permanent table IntegerConstant (23) Permutation { idx_to_val: [], val_to_idx: [] } with 2 entries (10472)
+08:38:26 [INFO] Rule duration: 1 ms
+08:38:26 [INFO] <<< STEP 24: APPLYING RULE 0 IntegerConstant(?var_to, ?val, ?meth), ConstFolding(?ins, ?var_to, ?val, ?meth) :- AssignLocal(?ins, ?_BODY_1, ?var_from, ?var_to, ?meth), false(?_BODY_2), IntegerConstant(?var_from, ?val, ?meth), Equal(?_BODY_2, StringContains(?ins, "phi-assign")) >>>
+08:38:26 [INFO] Execution step: Body
+08:38:26 [INFO] Saved temporary table: 1 entries (10312)
+08:38:26 [INFO] Saved temporary table: 1 entries (13764)
+08:38:26 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:26 [INFO] Saved permanent table IntegerConstant (24) Permutation { idx_to_val: [], val_to_idx: [] } with 1 entries (10360)
+08:38:26 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:26 [INFO] Saved permanent table ConstFolding (24) Permutation { idx_to_val: [], val_to_idx: [] } with 1 entries (13812)
+08:38:26 [INFO] Rule duration: 2 ms
+08:38:26 [INFO] <<< STEP 25: APPLYING RULE 0 IntegerConstant(?var_to, ?val, ?meth), ConstFolding(?ins, ?var_to, ?val, ?meth) :- AssignLocal(?ins, ?_BODY_1, ?var_from, ?var_to, ?meth), false(?_BODY_2), IntegerConstant(?var_from, ?val, ?meth), Equal(?_BODY_2, StringContains(?ins, "phi-assign")) >>>
+08:38:26 [INFO] Execution step: Body
+08:38:26 [INFO] Trie does not contain any elements
+08:38:26 [INFO] Trie does not contain any elements
+08:38:26 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:26 [INFO] Trie does not contain any elements
+08:38:26 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:26 [INFO] Trie does not contain any elements
+08:38:26 [INFO] Rule duration: 1 ms
+08:38:26 [INFO] <<< STEP 26: APPLYING RULE 1 IntegerConstant(?var, ?_HEAD_3, ?meth), ConstFolding(?ins, ?var, ?_HEAD_4, ?meth) :- AssignUnop(?ins, ?_BODY_1, ?var, ?meth), OperatorAt(?ins, ?op), AssignOperFrom(?ins, ?_BODY_2, ?var1), IntegerConstant(?var1, ?val1, ?meth), Equal(?op, "~"), Equal(?_HEAD_3, NumericSubtraction(0, ?val1)), Equal(?_HEAD_4, NumericSubtraction(0, ?val1)) >>>
+08:38:26 [INFO] Loading source DsvReader { read: "<unspecified std::io::Read>", delimiter: 9, escape: None, value formats: DsvValueFormats([Anything, Anything, Anything]) }
+08:38:26 [INFO] Starting data import
+08:38:29 [INFO] Finished import: processed 41154 lines (dropped 1)
+08:38:30 [INFO] Execution step: Body
+08:38:31 [INFO] Trie does not contain any elements
+08:38:31 [INFO] Trie does not contain any elements
+08:38:31 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:31 [INFO] Trie does not contain any elements
+08:38:31 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:31 [INFO] Trie does not contain any elements
+08:38:31 [INFO] Rule duration: 553 ms
+08:38:31 [INFO] <<< STEP 27: APPLYING RULE 3 IntegerConstant(?var, ?_HEAD_4, ?meth), ConstFolding(?ins, ?var, ?_HEAD_5, ?meth) :- AssignBinop(?ins, ?_BODY_1, ?var, ?meth), OperatorAt(?ins, ?op), AssignOperFromConstant(?ins, ?_BODY_2, ?val1), AssignOperFrom(?ins, ?_BODY_3, ?var2), IntegerConstant(?var2, ?val2, ?meth), Equal(?op, "+"), Equal(?_HEAD_4, NumericSum(?val1, ?val2)), Equal(?_HEAD_5, NumericSum(?val1, ?val2)) >>>
+08:38:32 [INFO] Execution step: Body
+08:38:32 [INFO] Trie does not contain any elements
+08:38:32 [INFO] Trie does not contain any elements
+08:38:32 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:32 [INFO] Trie does not contain any elements
+08:38:32 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:32 [INFO] Trie does not contain any elements
+08:38:32 [INFO] Rule duration: 76 ms
+08:38:32 [INFO] <<< STEP 28: APPLYING RULE 5 IntegerConstant(?var, ?_HEAD_2, ?meth), ConstFolding(?ins, ?var, ?_HEAD_3, ?meth) :- AssignBinop(?ins, ?_BODY_1, ?var, ?meth), OperatorAt(?ins, ?op), AssignOperFrom(?ins, ?pos1, ?var1), AssignOperFrom(?ins, ?pos2, ?var2), IntegerConstant(?var1, ?val1, ?meth), IntegerConstant(?var2, ?val2, ?meth), Equal(?op, "+"), NumericLessthan(?pos1, ?pos2), Equal(?_HEAD_2, NumericSum(?val1, ?val2)), Equal(?_HEAD_3, NumericSum(?val1, ?val2)) >>>
+08:38:32 [INFO] Execution step: Body
+08:38:33 [INFO] Trie does not contain any elements
+08:38:33 [INFO] Trie does not contain any elements
+08:38:33 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:33 [INFO] Trie does not contain any elements
+08:38:33 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:33 [INFO] Trie does not contain any elements
+08:38:33 [INFO] Rule duration: 167 ms
+08:38:33 [INFO] <<< STEP 29: APPLYING RULE 6 IntegerConstant(?var, ?_HEAD_2, ?meth), ConstFolding(?ins, ?var, ?_HEAD_3, ?meth) :- AssignBinop(?ins, ?_BODY_1, ?var, ?meth), OperatorAt(?ins, ?op), AssignOperFromConstant(?ins, ?pos1, ?val1), AssignOperFrom(?ins, ?pos2, ?var2), IntegerConstant(?var2, ?val2, ?meth), Equal(?op, "-"), NumericLessthan(?pos1, ?pos2), Equal(?_HEAD_2, NumericSubtraction(?val1, ?val2)), Equal(?_HEAD_3, NumericSubtraction(?val1, ?val2)) >>>
+08:38:33 [INFO] Execution step: Body
+08:38:33 [INFO] Trie does not contain any elements
+08:38:33 [INFO] Trie does not contain any elements
+08:38:33 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:33 [INFO] Trie does not contain any elements
+08:38:33 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:33 [INFO] Trie does not contain any elements
+08:38:33 [INFO] Rule duration: 14 ms
+08:38:33 [INFO] <<< STEP 30: APPLYING RULE 7 IntegerConstant(?var, ?_HEAD_2, ?meth), ConstFolding(?ins, ?var, ?_HEAD_3, ?meth) :- AssignBinop(?ins, ?_BODY_1, ?var, ?meth), OperatorAt(?ins, ?op), AssignOperFrom(?ins, ?pos1, ?var1), IntegerConstant(?var1, ?val1, ?meth), AssignOperFromConstant(?ins, ?pos2, ?val2), Equal(?op, "-"), NumericLessthan(?pos1, ?pos2), Equal(?_HEAD_2, NumericSubtraction(?val1, ?val2)), Equal(?_HEAD_3, NumericSubtraction(?val1, ?val2)) >>>
+08:38:33 [INFO] Execution step: Body
+08:38:33 [INFO] Trie does not contain any elements
+08:38:33 [INFO] Trie does not contain any elements
+08:38:33 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:33 [INFO] Trie does not contain any elements
+08:38:33 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:33 [INFO] Trie does not contain any elements
+08:38:33 [INFO] Rule duration: 12 ms
+08:38:33 [INFO] <<< STEP 31: APPLYING RULE 9 IntegerConstant(?var, ?_HEAD_2, ?meth), ConstFolding(?ins, ?var, ?_HEAD_3, ?meth) :- AssignBinop(?ins, ?_BODY_1, ?var, ?meth), OperatorAt(?ins, ?op), AssignOperFrom(?ins, ?pos1, ?var1), AssignOperFrom(?ins, ?pos2, ?var2), IntegerConstant(?var1, ?val1, ?meth), IntegerConstant(?var2, ?val2, ?meth), Equal(?op, "-"), NumericLessthan(?pos1, ?pos2), Equal(?_HEAD_2, NumericSubtraction(?val1, ?val2)), Equal(?_HEAD_3, NumericSubtraction(?val1, ?val2)) >>>
+08:38:33 [INFO] Execution step: Body
+08:38:34 [INFO] Trie does not contain any elements
+08:38:34 [INFO] Trie does not contain any elements
+08:38:34 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:34 [INFO] Trie does not contain any elements
+08:38:34 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:34 [INFO] Trie does not contain any elements
+08:38:34 [INFO] Rule duration: 101 ms
+08:38:34 [INFO] <<< STEP 32: APPLYING RULE 10 IntegerConstant(?var, ?_HEAD_4, ?meth), ConstFolding(?ins, ?var, ?_HEAD_5, ?meth) :- AssignBinop(?ins, ?_BODY_1, ?var, ?meth), OperatorAt(?ins, ?op), AssignOperFromConstant(?ins, ?_BODY_2, ?val1), AssignOperFrom(?ins, ?_BODY_3, ?var2), IntegerConstant(?var2, ?val2, ?meth), Equal(?op, "*"), Equal(?_HEAD_4, NumericProduct(?val1, ?val2)), Equal(?_HEAD_5, NumericProduct(?val1, ?val2)) >>>
+08:38:34 [INFO] Execution step: Body
+08:38:34 [INFO] Trie does not contain any elements
+08:38:34 [INFO] Trie does not contain any elements
+08:38:34 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:34 [INFO] Trie does not contain any elements
+08:38:34 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:34 [INFO] Trie does not contain any elements
+08:38:34 [INFO] Rule duration: 12 ms
+08:38:34 [INFO] <<< STEP 33: APPLYING RULE 12 IntegerConstant(?var, ?_HEAD_2, ?meth), ConstFolding(?ins, ?var, ?_HEAD_3, ?meth) :- AssignBinop(?ins, ?_BODY_1, ?var, ?meth), OperatorAt(?ins, ?op), AssignOperFrom(?ins, ?pos1, ?var1), AssignOperFrom(?ins, ?pos2, ?var2), IntegerConstant(?var1, ?val1, ?meth), IntegerConstant(?var2, ?val2, ?meth), Equal(?op, "*"), NumericLessthan(?pos1, ?pos2), Equal(?_HEAD_2, NumericProduct(?val1, ?val2)), Equal(?_HEAD_3, NumericProduct(?val1, ?val2)) >>>
+08:38:34 [INFO] Execution step: Body
+08:38:35 [INFO] Trie does not contain any elements
+08:38:35 [INFO] Trie does not contain any elements
+08:38:35 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:35 [INFO] Trie does not contain any elements
+08:38:35 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:35 [INFO] Trie does not contain any elements
+08:38:35 [INFO] Rule duration: 91 ms
+08:38:35 [INFO] <<< STEP 34: APPLYING RULE 13 IntegerConstant(?var, ?_HEAD_2, ?meth), ConstFolding(?ins, ?var, ?_HEAD_3, ?meth) :- AssignBinop(?ins, ?_BODY_1, ?var, ?meth), OperatorAt(?ins, ?op), AssignOperFromConstant(?ins, ?pos1, ?val1), AssignOperFrom(?ins, ?pos2, ?var2), IntegerConstant(?var2, ?val2, ?meth), Equal(?op, "/"), NumericLessthan(?pos1, ?pos2), Equal(?_HEAD_2, NumericDivision(?val1, ?val2)), Equal(?_HEAD_3, NumericDivision(?val1, ?val2)) >>>
+08:38:35 [INFO] Execution step: Body
+08:38:35 [INFO] Trie does not contain any elements
+08:38:35 [INFO] Trie does not contain any elements
+08:38:35 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:35 [INFO] Trie does not contain any elements
+08:38:35 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:35 [INFO] Trie does not contain any elements
+08:38:35 [INFO] Rule duration: 15 ms
+08:38:35 [INFO] <<< STEP 35: APPLYING RULE 14 IntegerConstant(?var, ?_HEAD_2, ?meth), ConstFolding(?ins, ?var, ?_HEAD_3, ?meth) :- AssignBinop(?ins, ?_BODY_1, ?var, ?meth), OperatorAt(?ins, ?op), AssignOperFrom(?ins, ?pos1, ?var1), IntegerConstant(?var1, ?val1, ?meth), AssignOperFromConstant(?ins, ?pos2, ?val2), Equal(?op, "/"), NumericLessthan(?pos1, ?pos2), Equal(?_HEAD_2, NumericDivision(?val1, ?val2)), Equal(?_HEAD_3, NumericDivision(?val1, ?val2)) >>>
+08:38:35 [INFO] Execution step: Body
+08:38:35 [INFO] Trie does not contain any elements
+08:38:35 [INFO] Trie does not contain any elements
+08:38:35 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:35 [INFO] Trie does not contain any elements
+08:38:35 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:35 [INFO] Trie does not contain any elements
+08:38:35 [INFO] Rule duration: 12 ms
+08:38:35 [INFO] <<< STEP 36: APPLYING RULE 16 IntegerConstant(?var, ?_HEAD_2, ?meth), ConstFolding(?ins, ?var, ?_HEAD_3, ?meth) :- AssignBinop(?ins, ?_BODY_1, ?var, ?meth), OperatorAt(?ins, ?op), AssignOperFrom(?ins, ?pos1, ?var1), AssignOperFrom(?ins, ?pos2, ?var2), IntegerConstant(?var1, ?val1, ?meth), IntegerConstant(?var2, ?val2, ?meth), Equal(?op, "/"), NumericLessthan(?pos1, ?pos2), Equal(?_HEAD_2, NumericDivision(?val1, ?val2)), Equal(?_HEAD_3, NumericDivision(?val1, ?val2)) >>>
+08:38:35 [INFO] Execution step: Body
+08:38:36 [INFO] Trie does not contain any elements
+08:38:36 [INFO] Trie does not contain any elements
+08:38:36 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:36 [INFO] Trie does not contain any elements
+08:38:36 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:36 [INFO] Trie does not contain any elements
+08:38:36 [INFO] Rule duration: 90 ms
+08:38:36 [INFO] <<< STEP 37: APPLYING RULE 17 R_OUT("phi-assign", ?X_2) :- OperatorAt(?_BODY_1, ?X_2), Equal(?_BODY_1, "phi-assign") >>>
+08:38:36 [INFO] Execution step: Body
+08:38:36 [INFO] Trie does not contain any elements
+08:38:36 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:36 [INFO] Trie does not contain any elements
+08:38:36 [INFO] Rule duration: 0 ms
+08:38:36 [INFO] <<< STEP 38: APPLYING RULE 18 R_16(?X_1, ?X_2) :- false(?X_1), false(?X_2) >>>
+08:38:36 [INFO] Loading source SimpleTable { arity: 2, data: [AnyDataValue(PlainString(StringDataValue("str_22"))), AnyDataValue(Iri(IriDataValue("c_21")))] }
+08:38:36 [INFO] Execution step: Body
+08:38:36 [INFO] Saved temporary table: 1 entries (6856)
+08:38:36 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:36 [INFO] Saved permanent table R_16 (38) Permutation { idx_to_val: [], val_to_idx: [] } with 1 entries (6904)
+08:38:36 [INFO] Rule duration: 0 ms
+08:38:36 [INFO] <<< STEP 39: APPLYING RULE 18 R_16(?X_1, ?X_2) :- false(?X_1), false(?X_2) >>>
+08:38:36 [INFO] Execution step: Body
+08:38:36 [INFO] Trie does not contain any elements
+08:38:36 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:36 [INFO] Trie does not contain any elements
+08:38:36 [INFO] Rule duration: 0 ms
+08:38:36 [INFO] <<< STEP 40: APPLYING RULE 19 R_23("phi-assign", ?X_2, ?X_1) :- false(?_BODY_1), false(?X_2), false(?X_1), Equal(?_BODY_1, "phi-assign") >>>
+08:38:36 [INFO] Execution step: Body
+08:38:36 [INFO] Trie does not contain any elements
+08:38:36 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:36 [INFO] Trie does not contain any elements
+08:38:36 [INFO] Rule duration: 6 ms
+08:38:36 [INFO] <<< STEP 41: APPLYING RULE 20 R_53("false"^^<http://www.w3.org/2001/XMLSchema#boolean>) :- R_23(?_BODY_1, ?_BODY_2, ?_BODY_3), Equal(?_BODY_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>), Equal(?_BODY_2, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>), Equal(?_BODY_3, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>) >>>
+08:38:36 [INFO] Loading source SimpleTable { arity: 1, data: [AnyDataValue(PlainString(StringDataValue("str_5"))), AnyDataValue(Iri(IriDataValue("c_40")))] }
+08:38:36 [INFO] Execution step: Body
+08:38:36 [INFO] Trie does not contain any elements
+08:38:36 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:36 [INFO] Trie does not contain any elements
+08:38:36 [INFO] Rule duration: 0 ms
+08:38:36 [INFO] <<< STEP 42: APPLYING RULE 24 R_21(?X_3, ?X_4, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>, ?X_1) :- R_16(?X_3, ?X_4), R_16(?_BODY_1, ?X_1), R_53(?X_4), Equal(?_BODY_1, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>) >>>
+08:38:36 [INFO] Execution step: Body
+08:38:36 [INFO] Trie does not contain any elements
+08:38:36 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:36 [INFO] Trie does not contain any elements
+08:38:36 [INFO] Rule duration: 0 ms
+08:38:36 [INFO] <<< STEP 43: APPLYING RULE 25 R_7(?X_4, ?X_1, ?X_5, ?X_6, ?X_3, ?X_2) :- R_17(?X_4, ?X_1, ?X_5, ?X_6, ?X_3, ?X_2), R_21(?_BODY_1, ?X_4, ?X_6, ?X_5), Equal(?_BODY_1, "str_58") >>>
+08:38:36 [INFO] Loading source SimpleTable { arity: 6, data: [AnyDataValue(Iri(IriDataValue("c_9"))), AnyDataValue(Iri(IriDataValue("c_7"))), AnyDataValue(UnsignedLong(UnsignedLongDataValue(1381492320630534425))), AnyDataValue(PlainString(StringDataValue("str_4"))), AnyDataValue(UnsignedLong(UnsignedLongDataValue(8269053689872236255))), AnyDataValue(PlainString(StringDataValue("phi-assign")))] }
+08:38:36 [INFO] Loading source SimpleTable { arity: 6, data: [AnyDataValue(Iri(IriDataValue("c_13"))), AnyDataValue(PlainString(StringDataValue("str_8"))), AnyDataValue(Iri(IriDataValue("c_13"))), AnyDataValue(Iri(IriDataValue("c_9"))), AnyDataValue(UnsignedLong(UnsignedLongDataValue(279875226020636911))), AnyDataValue(Iri(IriDataValue("c_14"))), AnyDataValue(Boolean(BooleanDataValue(false))), AnyDataValue(Iri(IriDataValue("c_34"))), AnyDataValue(UnsignedLong(UnsignedLongDataValue(18175317882156791988))), AnyDataValue(Iri(IriDataValue("c_101"))), AnyDataValue(PlainString(StringDataValue("str_39"))), AnyDataValue(Iri(IriDataValue("c_67")))] }
+08:38:36 [INFO] Execution step: Project/Reorder
+08:38:36 [INFO] Trie does not contain any elements
+08:38:36 [INFO] Execution step: Body
+08:38:36 [INFO] Saved temporary table: 1 entries (20672)
+08:38:36 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:36 [INFO] Saved permanent table R_7 (43) Permutation { idx_to_val: [], val_to_idx: [] } with 1 entries (20720)
+08:38:36 [INFO] Rule duration: 1 ms
+08:38:36 [INFO] <<< STEP 44: APPLYING RULE 25 R_7(?X_4, ?X_1, ?X_5, ?X_6, ?X_3, ?X_2) :- R_17(?X_4, ?X_1, ?X_5, ?X_6, ?X_3, ?X_2), R_21(?_BODY_1, ?X_4, ?X_6, ?X_5), Equal(?_BODY_1, "str_58") >>>
+08:38:36 [INFO] Execution step: Project/Reorder
+08:38:36 [INFO] Trie does not contain any elements
+08:38:36 [INFO] Execution step: Body
+08:38:36 [INFO] Trie does not contain any elements
+08:38:36 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:36 [INFO] Trie does not contain any elements
+08:38:36 [INFO] Rule duration: 4 ms
+08:38:36 [INFO] <<< STEP 45: APPLYING RULE 21 R_55(?X_1, "phi-assign", ?X_3) :- R_7(?X_3, ?X_1, ?_BODY_1, ?_BODY_2, ?_BODY_3, ?_BODY_4), Equal(?_BODY_1, ?X_3), Equal(?_BODY_2, ?X_3), Equal(?_BODY_3, ?X_1), Equal(?_BODY_4, "phi-assign") >>>
+08:38:36 [INFO] Loading source SimpleTable { arity: 3, data: [AnyDataValue(Iri(IriDataValue("c_5"))), AnyDataValue(PlainString(StringDataValue("phi-assign"))), AnyDataValue(UnsignedLong(UnsignedLongDataValue(5942805139002263082)))] }
+08:38:36 [INFO] Execution step: Body
+08:38:36 [INFO] Trie does not contain any elements
+08:38:36 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:36 [INFO] Trie does not contain any elements
+08:38:36 [INFO] Rule duration: 0 ms
+08:38:36 [INFO] <<< STEP 46: APPLYING RULE 22 R_84(?X_5, ?X_2, ?X_3, ?X_6, ?X_1, ?X_3) :- R_55(?X_5, ?X_2, ?X_3), R_55(?X_6, ?X_1, ?X_3) >>>
+08:38:36 [INFO] Loading source SimpleTable { arity: 6, data: [AnyDataValue(PlainString(StringDataValue("str_12"))), AnyDataValue(PlainString(StringDataValue("str_13"))), AnyDataValue(PlainString(StringDataValue("str_4"))), AnyDataValue(Iri(IriDataValue("c_12"))), AnyDataValue(PlainString(StringDataValue("str_6"))), AnyDataValue(UnsignedLong(UnsignedLongDataValue(2253707289063559652))), AnyDataValue(Iri(IriDataValue("c_73"))), AnyDataValue(UnsignedLong(UnsignedLongDataValue(11180809196014188203))), AnyDataValue(Iri(IriDataValue("c_74"))), AnyDataValue(Iri(IriDataValue("c_36"))), AnyDataValue(PlainString(StringDataValue("str_29"))), AnyDataValue(Iri(IriDataValue("c_25")))] }
+08:38:36 [INFO] Execution step: Body
+08:38:36 [INFO] Saved temporary table: 1 entries (17216)
+08:38:36 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:36 [INFO] Saved permanent table R_84 (46) Permutation { idx_to_val: [], val_to_idx: [] } with 1 entries (20720)
+08:38:36 [INFO] Rule duration: 1 ms
+08:38:36 [INFO] <<< STEP 47: APPLYING RULE 22 R_84(?X_5, ?X_2, ?X_3, ?X_6, ?X_1, ?X_3) :- R_55(?X_5, ?X_2, ?X_3), R_55(?X_6, ?X_1, ?X_3) >>>
+08:38:36 [INFO] Execution step: Body
+08:38:36 [INFO] Trie does not contain any elements
+08:38:36 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:36 [INFO] Trie does not contain any elements
+08:38:36 [INFO] Rule duration: 0 ms
+08:38:36 [INFO] <<< STEP 48: APPLYING RULE 23 R_48(?X_1, "phi-assign", ?X_1) :- R_84(?X_1, ?_BODY_1, ?_BODY_2, ?Y_1, ?_BODY_3, ?_BODY_4), ConstFolding(?Y_1, ?X_1, ?_BODY_5, ?_BODY_6), Equal(?_BODY_1, "phi-assign"), Equal(?_BODY_2, ?X_1), Equal(?_BODY_3, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>), Equal(?_BODY_4, ?X_1), Equal(?_BODY_5, "phi-assign"), Equal(?_BODY_6, ?X_1) >>>
+08:38:36 [INFO] Loading source SimpleTable { arity: 3, data: [AnyDataValue(PlainString(StringDataValue("str_21"))), AnyDataValue(Iri(IriDataValue("c_29"))), AnyDataValue(UnsignedLong(UnsignedLongDataValue(13817837602211878408)))] }
+08:38:36 [INFO] Execution step: Body
+08:38:36 [INFO] Trie does not contain any elements
+08:38:36 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:36 [INFO] Trie does not contain any elements
+08:38:36 [INFO] Rule duration: 8 ms
+08:38:36 [INFO] <<< STEP 49: APPLYING RULE 26 R_OUT(?X_1, ?X_2) :- R_48(?X_1, ?X_2, ?Y_1), R_48(?X_1, ?X_2, ?Y_1) >>>
+08:38:36 [INFO] Execution step: Project/Reorder
+08:38:36 [INFO] Saved temporary table: 1 entries (10356)
+08:38:36 [INFO] Execution step: Body
+08:38:36 [INFO] Trie does not contain any elements
+08:38:36 [INFO] Execution step: Duplicate Elimination (Datalog)
+08:38:36 [INFO] Trie does not contain any elements
+08:38:36 [INFO] Rule duration: 0 ms
+08:38:36 [INFO] Execution step: Combining Tables
+08:38:36 [INFO] Saved permanent table R_OUT (0-1) Permutation { idx_to_val: [], val_to_idx: [] } with 1 entries (6904)
+08:38:36 [INFO] ----------------------------------------------
+08:38:36 [INFO]  Finished Nemo Execution - Transformed Program
+08:38:36 [INFO] Output size: 1
+08:38:36 [INFO] ----------------------------------------------
+08:38:36 [INFO] 
+08:38:36 [INFO] ----------------------------------------------
+08:38:36 [INFO] ------------ Asserting Oracle EQU ------------
+08:38:36 [INFO] ----------------------------------------------
+08:38:37 [WARN] Potentially found Nemo Bug - Output is not equivalent

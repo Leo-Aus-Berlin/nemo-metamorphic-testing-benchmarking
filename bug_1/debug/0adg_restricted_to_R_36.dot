@@ -1,0 +1,5 @@
+digraph {
+    46 [ label = "(R_36, None, None)" ]
+    51 [ label = "(R_41, None, None)" ]
+    51 -> 46 [ label = "(r_GEN_37, +, (?X_1, ?X_4, ?X_2, ?X_1, ?X_1, ?Y_1, ))" ]
+}
